@@ -1,0 +1,1201 @@
+PRINCE2 V PRAXI
+Pro Vysokou školu ekonomickou
+
+© GlideVision, s.r.o.
+
+Confidential
+
+ZAHÁJENÍ - ROMAN ALBRECHT
+Roman Albrecht
+
+V roce 1990 začal pracovat pro firmu Autodesk jako ředitel pro východní Evropu. V
+pozdějších letech se zabýval mimo jiné konzultacemi v oblasti managementu (Altron,
+Chemopetrol). V roce 1998 se stal Head of IT v Tesco ČR a SR, posléze i Maďarsko. Zde se
+prvně setkal s metodikou ITIL a Prince2.
+V Českém Telecomu v letech 2002 a 2003 řídil implementaci Service Managementu,
+Service Desku a ITIL pro podporu uživatelů Veřejné správy (projekt e-Governmentu).
+Od roku 2004 v DHL spravoval projektove portfolio ve vysi 2.6 mld Kc, posleze jako Head of
+Solutions Support zodpovídal za podporu aplikaci s tymem170ti pracovniku. Posléze řídíl
+mezinárodní tým po celé Evropě jako Senior Director a v evropském vedení DHL zodpovídal
+za oblast Support Services. Do jeho působnosti spadala mimo jiné kompletní správa
+interního projektového portfolia.
+Je předsedou představenstva itSMF Czech republic (organizace zastřešující normu ITIL vedle
+OGC/Axelos).
+V současnosti pracuje jako Director of Consulting Services ve firmě GlideVision a také je
+profesionálním fotografem – Hudební divadlo v Karlíně, divadlo Palace a další. Je osobním
+fotografem kardinála Duky.
+
+© GlideVision, s.r.o.
+
+Confidential
+
+2
+
+MARKETINGOVÉ NOVINY, 3.7.2006,
+ERNST & YOUNG:
+
+„..projekty často vedou lidé, kteří jsou sice odborníky na obsah daného
+projektu, ale chybí jim znalosti z oblasti projektového řízení, které jsou pro
+úspěšnou realizaci klíčové..“
+- Jan Fanta, Partner Ernst & Young
+5 % projektů bylo zmařeno nebo zrušeno před plánovaným dokončením. Ze
+všech dokončených projektů: 46% bylo dokončeno se zpožděním a 35%
+překročilo rozpočet.
+Necelých 50% projektů bylo dokončeno včas a související vynaložené náklady
+nepřekročily rozpočet.
+Průměrné zpoždění obvykle činilo 20% z časového rámce (65%). Rozpočet byl
+obvykle překročen o méně než 20% (73%).
+
+© GlideVision, s.r.o.
+
+Confidential
+
+3
+
+MARKETINGOVÉ NOVINY, 3.7.2006,
+ERNST & YOUNG:
+
+Mezi pět nejfrekventovanějších příčin zmaření projektů patří:
+
+•
+
+•
+
+•
+
+•
+
+•
+
+změny rozsahu či zadání
+nedostatečná podpora vrcholového vedení
+nedostatečný či příliš optimistický rozpočet či časový plán
+nemotivující podnikatelský záměr (Business Case)
+problémy v komunikaci
+Petr Knap, Senior Manager Ernst & Young.
+
+© GlideVision, s.r.o.
+
+Confidential
+
+4
+
+DEFINICE PROJEKTU
+
+Co je projekt?..
+“prostředí, které je vytvořeno za úmyslem dodání jednoho nebo více
+obchodních Produktů v návaznosti na konkrétní obchodní případ
+(Business Case)”
+
+nebo
+“dočasná organizace vytvořená za účelem produkce unikátního a
+předem definovaného výstupu nebo procesu”
+
+© GlideVision, s.r.o.
+
+Confidential
+
+5
+
+PROČ?
+Všechny zúčastněné strany by měly udržovat OPRAVDOVÝ závazek k projektu a
+musí mít JASNO o:
+
+–
+
+–
+
+–
+
+–
+
+Proč je projekt potřeba
+Jaká jsou očekávání při dosažení
+Jak bude výstup projektu dosažen
+Jednotlivé zodpovědnosti rolí k dosažení požadovaného výstupu
+projektu
+
+Projekt má jasně definovaný začátek a
+konec
+
+© GlideVision, s.r.o.
+
+Confidential
+
+6
+
+© GlideVision, s.r.o.
+
+Confidential
+
+7
+
+PRINCE 2 Principles
+Management by exception
+
+© GlideVision, s.r.o.
+
+Confidential
+
+8
+
+ŘÍZENÍ VÝJIMKOU
+
+
+
+Řízení výjimkou neboli Management by Exception je základní podmínkou
+pro úspěch projektu
+
+
+
+
+
+Tento princip plně podporuje rozhodovací pravidla Společnosti a Projektu
+Umožňuje zahrnout do rozhodování Top Management/Zákazníka v
+klíčových okamžicích projektu
+
+
+
+
+
+Nepřetěžuje už tak vytížený Top Management Společnosti
+Umožňuje komunikaci vůči Zákazníkovi (internímu či externímu)
+organizovanou cestou v důležitých okamžicích
+
+© GlideVision, s.r.o.
+
+Confidential
+
+9
+
+PRAVIDELNOST A PRINCE2
+
+Prince2 zná jen 2 pravidelné věci:
+
+•
+
+•
+
+Checkpoint report
+Highlight report
+
+Vše ostatní je Event driven (spuštěno událostí)
+Tento princip
+–
+
+–
+
+snižuje zatížení členů Project boardu
+zajišťuje rozhodování na odpovídající úrovni
+
+© GlideVision, s.r.o.
+
+Confidential
+
+10
+
+PRINCE2 Themes
+Organization
+
+© GlideVision, s.r.o.
+
+Confidential
+
+11
+
+ZÁKAZNÍK/DODAVATEL
+
+Prince2™ předpokládá, že úspěšný projekt musí naplnit 3, často
+protichůdné, zájmy:
+Zákazník
+(rozuměj – ten, kdo platí, typicky management firmy, vlastník, externí
+zákazník.. Je vždy JEDEN)
+
+Dodavatel
+(ten kdo dodává, typicky jich může být víc)
+Uživatel
+(ten, kdo bude buď výsledný Produkt používat a nebo je jeho používáním
+ovlivněn, neboli koncový uživatel)
+
+© GlideVision, s.r.o.
+
+Confidential
+
+12
+
+PROJEKTOVÁ ORGANIZACE
+
+Management
+
+Project Board
+Senior User
+
+Executive
+
+Senior Supplier
+
+Project Assurance
+Project Manager
+Team Manager
+
+Project Support (Office)
+
+Team Manager
+
+Configuration Librarian
+
+© GlideVision, s.r.o.
+
+Confidential
+
+13
+
+UŽITEČNÉ TIPY
+
+•
+
+•
+
+Někdy není buď možné, ale ani vhodné určit celý projektový tým
+
+Project Board je rozhodující těleso, ne diskuzní klub. Proto by neměla
+být rozsáhlá.
+
+•
+
+•
+
+Člen Project Boardu nesmí delegovat svou roli
+
+Zvažte zřízení PSO. Může vám zásadně zvýšit kvalitu a úspěšnost
+dodávaných projektů
+
+•
+
+Komunikace mezi členy Project Boardu by měla být v počátku tak častá,
+
+že obvykle nemají smysl pravidelné písemné reporty
+•
+
+Komunikace v rámci projektu – a zvláště neformální předcházející tu
+formální – je klíčová pro úspěch projektu
+
+© GlideVision, s.r.o.
+
+Confidential
+
+14
+
+SHRNUTÍ
+
+•
+
+•
+
+•
+
+Projekt musí mít definované role a zodpovědnosti
+Projekt by rozhodně měl mít minimálně Executive, PM a Senior Supplier
+Konečná zodpovědnost za projekt spočívá na Project Board (žádné
+„hoďte to na projektového managera..“)
+
+•
+
+Projekt musí mít nastavené tolerance – pak je možné snad používat
+Management by Exception
+
+© GlideVision, s.r.o.
+
+Confidential
+
+15
+
+PRINCE2 Themes
+Plans
+
+© GlideVision, s.r.o.
+
+Confidential
+
+16
+
+PLÁNOVÁNÍ PROJEKTU
+
+•
+
+Před svěřením investic do projektu musí být jasně definovaná časová osa a
+
+požadavky na zdroje
+
+•
+
+Tyto informace jsou udržovány v Projektovém plánu
+–
+
+•
+
+Projektový plán je významným elementem Project Initiation Documentu
+
+Jsou nezbytně potřebné pro vytvoření Business Case a proto, aby Project Board
+
+mohl projekt kontrolovat
+
+© GlideVision, s.r.o.
+
+Confidential
+
+17
+
+© GlideVision, s.r.o.
+
+Confidential
+
+18
+
+TECHNIKA - PLÁNOVÁNÍ NA ZÁKLADĚ PRODUKTŮ
+
+(Product based planning)
+
+•
+
+•
+
+Obvyklá praxe = plánování aktivit
+Správné řešení = plánování produktů neboli Product Based Planning
+–
+
+Technika se skládá ze tří základních bodů
+Product Breakdown Structure
+Product Flow Diagram
+Popis produktu
+
+© GlideVision, s.r.o.
+
+Confidential
+
+19
+
+5PRODUCT BREAKDOWN STRUCTURE (PBS)
+
+Vánoční párty
+
+Logistika večera
+Místo
+Catering
+
+Hosté na párty
+
+Nové kontakty
+
+Identifikace hostů
+
+Získání vizitek
+
+Zajištění účasti
+
+Update databáze
+
+Pozvánky
+
+Zábavní program
+
+Follow up
+
+Výběr vín
+Design
+
+© GlideVision, s.r.o.
+
+Tisk
+
+Confidential
+
+Distribuce
+
+20
+
+POPIS PRODUKTU
+
+•
+
+Jasný, kompletní a jednoznačný popis produktu je obrovská pomoc k jeho
+
+úspěšnému vytvoření
+
+•
+
+Dokumentovaný a odsouhlasený popis produktu zajišťuje, že všechny
+
+osoby napojené na produkt
+
+•
+
+Popis produktu by měl být písemný pro všechny signifikantní produkty
+
+© GlideVision, s.r.o.
+
+Confidential
+
+21
+
+UŽITEČNÉ TIPY - PLÁNOVÁNÍ
+
+Nepokoušejte se naplánovat celý projekt – NEJDE TO
+Plánujte po jednotlivých etapách
+Plánujte pouze následující etapu/y detailně a ostatní etapy pouze
+obrysově
+Mějte jednotlivé etapy schválené od Project Boardu
+Podrobte projektový plán změnovému řízení (Change Control)
+Projektový plán NENÍ pouze MS PROJECT GANTTová tabulka
+Snažte se jednotlivé úkoly v plánu rozdělovat na rozumně řiditelné
+subúkoly a části (rozplánujte úkol s trváním 30 dní)
+
+© GlideVision, s.r.o.
+
+Confidential
+
+22
+
+PRINCE2 principles
+Stages
+
+© GlideVision, s.r.o.
+
+Confidential
+
+23
+
+PLÁNOVÁNÍ ETAP
+
+•
+
+Plánování jednotlivých etap projektu zajišťuje:
+–
+
+–
+
+Existenci adekvátního detailu pro denodenní kontrolu činností oproti plánu
+Každý plán etapy musí být dohodnut a odsouhlasen Projekt Boardem a
+
+Projektovým manažerem
+–
+
+•
+
+Projekt Board si je plně vědom co odsouhlasuje při začátku každé nové etapy
+
+Plánování etapy je spuštěno na konci aktuální etapy
+–
+
+–
+
+Hlavní cíl je připravit detailní plán po následující etapu projektu
+Obrys následující etapy je rozpracován do adekvátního deailu, aby byl
+Projekt Manažer schopen řídit a kontrolovat postup na denodenní bázi
+
+© GlideVision, s.r.o.
+
+Confidential
+
+24
+
+PRINCE2 Themes
+Business Case
+
+© GlideVision, s.r.o.
+
+Confidential
+
+25
+
+BUSINESS CASE
+
+Projekt není statické prostředí
+Business case musí reflektovat veškeré změny během projektu a musí být
+revidován/aktualizován aby byl stále relevantní k projektu
+•
+
+–
+
+•
+
+Business Case je žijící dokument
+
+Cílem je revize nákladů, benefitů, klíčových rizik a načasování
+
+Na tyto faktory mohou mít dopad interní nebo externí skutečnosti při začátku
+projektu neodhalitelné
+•
+
+–
+
+–
+
+–
+
+–
+
+Konec projektu může být změněn (k lepšímu i k horšímu), což způsobí
+změnu v benefitech
+
+Náklady na dodání produktů moho být změněny
+Schválené změny mohou mít dopad na náklady a benefity
+Existence Exception plánu má dopad na Business Case
+
+© GlideVision, s.r.o.
+
+Confidential
+
+26
+
+ZÁKLADNÍ PRINCIPY
+
+Projekt, jakkoliv malý nebo velký, musí být zaměřen na dodání užitku pro
+business
+
+Neustálé korigování záměru projektu by mělo být prováděno při každém
+konci etapy
+
+Pokud je nezbytně nutné, projekt by měl být přesměrován nebo
+zastaven z důvodu předejití plýtvání času a investic
+
+© GlideVision, s.r.o.
+
+Confidential
+
+27
+
+PRINCE2 Themes
+Progress
+
+© GlideVision, s.r.o.
+
+Confidential
+
+28
+
+REPORTY
+
+Prince2 užívá tři typy reportů:
+
+Checkpoint report
+–
+
+Pravidelná informace Team Managera/Dodavatele Produktu o postupu
+
+Highlight report
+–
+
+Pravidelná high level informace PM o postupu Projektu pro Project board
+
+Exception report
+–
+
+© GlideVision, s.r.o.
+
+Řešení výjimečné situace
+
+Confidential
+
+29
+
+CHECKPOINT REPORT
+Self-Assessment:
+(provided by Work-Team Leader)
+
+Current Week – Achievements
+[achievement - product]
+[achievement - product]
+[achievement - product]
+
+Reported Milestones
+[Reported Milestone]
+[Reported Milestone]
+
+Planned
+Expected
+[dd/mm/yy]
+[dd/mm/yy]
+
+Next Week – Plans
+[plan - product]
+[plan - product]
+[plan - product]
+
+Issues & Risks for Escalation
+
+Risk Log
+Referen
+ce
+
+© GlideVision, s.r.o.
+
+Description of Issue/Risk
+
+Escalation
+addressee
+
+Confidential
+
+Required escalation action
+
+30
+
+PRINCE2 Themes
+Risks
+
+© GlideVision, s.r.o.
+
+Confidential
+
+31
+
+JAK ŘÍDIT RIZIKA
+
+Definice:
+Riziko může být definováno jako nejistota výsledku (ať pozitivní
+příležitost či negativní hrozba).
+Určitá míra rizika je nevyhnutelná, pokud má Projekt dosáhnout svých cílů.
+
+© GlideVision, s.r.o.
+
+Confidential
+
+32
+
+RIZIKA
+
+•
+
+•
+
+Nová rizika se objevují, stará rizika se aktualizují nebo zanikají
+
+Projektová rizika musí být pravidelně revidovány, aby se je dalo efektivně
+
+řídit
+
+•
+
+Každé riziko by se mělo aktualizovat pro zjištění zda je větší, menší nebo
+
+zmizelo, zda se stalo, nebo se stane
+
+•
+
+Aktualizace Projektového plánu a Business Case může obsahovat změny,
+
+které mají dopad na rizika a řízení rizik
+
+© GlideVision, s.r.o.
+
+Confidential
+
+33
+
+RIZIKA - DIAGRAM
+
+Definice rámce
+Identifikace rizik
+
+Implementace a
+review
+
+Identifikace
+pravděpodobných
+vlastníků
+
+Ověření efektivity
+
+Vyhodnocení rizik
+
+Implementace reakcí
+
+Nastavení
+akceptibilních úrovní
+Identifikace
+vhodných reakcí
+
+© GlideVision, s.r.o.
+
+Confidential
+
+34
+
+KONKRÉTNÍ RIZIKO
+
+Je definováno:
+•
+
+•
+
+•
+
+Popisem
+
+Pravděpodobností
+Dopadem (Impact) na:
+–
+
+–
+
+–
+
+–
+
+•
+
+Čas
+
+Kvalitu
+Benefity
+Lidi/zdroje
+
+Vzdáleností v čase
+
+© GlideVision, s.r.o.
+
+Confidential
+
+35
+
+SHRNUTÍ RISK PROFILE
+
+Pravděpodobnost
+
+Risk tolerance line
+
+R25
+
+I15
+
+High
+
+Medium
+R18
+
+R9, R19
+
+Low
+Low
+
+Medium
+
+High
+
+Dopad
+
+© GlideVision, s.r.o.
+
+Confidential
+
+36
+
+RIZIKA – ZÁKLADNÍ PRAVIDLA
+
+Project Board podporuje a propaguje Management of Risk
+
+Cíle a pravidla MOR jsou komunikovány všem
+
+Řízení rizik musí být zahrnuto v každém procesu Projektu
+
+Proces Řízení rizik má jasnou strukturu, definované postupy a eskalace
+
+© GlideVision, s.r.o.
+
+Confidential
+
+37
+
+MONTE CARLO
+
+Georges-Louis Leclerc, Comte de Buffon
+
+The a needle lies across a line, while the b needle does not.
+
+© GlideVision, s.r.o.
+
+Confidential
+
+38
+
+BUFFONOVA JEHLA
+
+© GlideVision, s.r.o.
+
+Confidential
+
+39
+
+BUFFONOVA JEHLA
+
+¶=2ln/th
+Kde n je pocet hodů a h počet, kolikrát jehla protne čáru
+
+© GlideVision, s.r.o.
+
+Confidential
+
+40
+
+SHRNUTÍ
+
+Formalizované Řízení rizik je základní podmínkou pro úspěch projektu
+Evidujte je a sledujte jejich vývoj = Risk Log
+Snižte klíčová rizika nebo je přeneste jinam
+Připravte Plán B
+Řízení rizik NENÍ činnost PM, ale VŠECH členů projektu
+Podpora procesu Project Boardem je klíčová
+Zamyslete se na vhodným reportingem
+Vhodně použijte matematické metody
+Nezapomeňte:
+
+externí závislost (neboli subdodavatel) = riziko!
+
+© GlideVision, s.r.o.
+
+Confidential
+
+41
+
+© GlideVision, s.r.o.
+
+Confidential
+
+42
+
+PRINCE2 Themes
+Quality
+
+© GlideVision, s.r.o.
+
+Confidential
+
+43
+
+JAKOU KVALITU OČEKÁVÁ ZÁKAZNÍK
+(CUSTOMER QUALITY EXPECTATIONS)
+
+Kvalita v projektu
+Co očekává zákazník
+
+Nepředpokládáte něco automaticky?
+Ptejte se, naslouchejte, naslouchejte a zase se ptejte
+Dobře popište a nechte si odsouhlasit
+
+Úspěch přijde pouze tehdy, pokud očekávání obou stran je ustanoveno a
+dohodnuto na začátku projektu
+Odsouhlasení Očekávání kvality zákazníkem
+Vytvoření Akceptačních kritérií
+
+© GlideVision, s.r.o.
+
+Confidential
+
+44
+
+UŽITEČNÉ TIPY
+
+Projděte si Project Brief neformálně s každým členem Project Board
+Zkuste zjistit, jestli náhodou nenarazíte na konflikt zájmů zaujatých stran
+V malých projektech zvažte přímé vytvoření PID bez Project Brief
+Obráceně – ve velkých projektech to nikdy nedělejte
+Project Brief by měl být krátký, jak jen to je možné – jeho cílem je jen dát
+
+Project boardu dostatek rozhodnutí, jestli přejít do další fáze – a zatím
+neinvestovat do projektu, který není spuštěný.
+
+© GlideVision, s.r.o.
+
+Confidential
+
+45
+
+© GlideVision, s.r.o.
+
+Confidential
+
+46
+
+SHRNUTÍ – STARTING UP A PROJECT
+
+Cílem této fáze je dodat:
+
+Kdo bude rozhodovat (Appoint Management)
+Kdo bude dělat Co (Appoint team)
+Jak projekt zajistíme (vyrobíme sami, objednáme, upravíme existujicí..
+
+Neboli Project Approach)
+Jaká bude kvalita (míšeňské nádobí na zahradní párty -> Customer Quality
+Expectations)
+
+Co to asi bude stát (onen kvalifikovaný odhad -> Outlined Business Case)
+
+Nakonec to zabalíme, dáme správnou formu a máme seriózní
+informaci pro zákazníka, jestli má smysl pokračovat.. (Project Brief)
+
+© GlideVision, s.r.o.
+
+Confidential
+
+47
+
+© GlideVision, s.r.o.
+
+Confidential
+
+48
+
+SHRNUTÍ – INITIATING A PROJECT
+
+Plán Kvality
+Plán Projektu
+Business Case a Rizika
+Plán Komunikace
+
+Nastavení administrativy, řízení, kontroly a management dokumentace
+
+Sestavení Project Initiation Document
+(PID)
+© GlideVision, s.r.o.
+
+Confidential
+
+49
+
+© GlideVision, s.r.o.
+
+Confidential
+
+50
+
+UŽITEČNÉ TIPY – CONTROLLING A STAGE
+
+Dobře nastavený reporting, popis produktů a měření kvality je
+
+zásadní – umožní vám rychle reagovat na výjimečné situace
+Využívejte Exception reportu. Umožní vám to zpravně vyhodnotit situaci
+a zároveň dát Project Boardu dostatek informací pro kvalifikované
+rozhodnutí
+NIKDY neposílejte Exception report jen písemně. VŽDY napřed
+upozorněte osobně či telefonicky
+Issue log je dobrý zdroj pro identifikaci rizik
+Ujistěte se, že kvalita produktů je měřena v souladu s Popisem
+produktu. Pokud přesto není dostačující, zamyslete se nad procesem
+plánování
+
+© GlideVision, s.r.o.
+
+Confidential
+
+51
+
+© GlideVision, s.r.o.
+
+Confidential
+
+52
+
+JAK UZAVŘÍT PROJEKT – CLOSING THE PROJECT
+
+Projekt je konečný proces, ale často se na to zapomíná
+Je třeba jasný konec, nejlépe formou prezentace
+Tento proces uzavře projekt, předá Produkty do provozu a porovná s
+Business case
+Uzavření projektu je zodpovědnost PM
+
+© GlideVision, s.r.o.
+
+Confidential
+
+53
+
+LESSONS LEARNED LOG - DOPORUČENÍ
+
+Integrovaný Lessons Learned
+Log (ILLL) – jednoduchá aplikace
+v Excelu
+
+Jednoduchý přístup a řízení
+Vyhledávání podle kritérií
+
+Typicky benefit, který přináší PSO
+Povinná četba pro PM na novém
+projektu
+
+© GlideVision, s.r.o.
+
+Confidential
+
+54
+
+UŽITEČNÉ TIPY
+
+•
+
+Díky změnám v průběhu by mohl být konečný uživatel nespokojen
+–
+
+–
+
+–
+
+Není schopen zvážit přínosy projektu
+
+End Project Report a hlavně jeho prezentace toto vyřeší.
+Pomáhá zdůraznit dodání obchodních cílů
+
+Lessons learned report pomůže vyhnout se stejným chybám na dalších projektech
+vaší firmy - Jak jsme to udělali dobře a co uděláme příště lépe
+•
+
+Dobře udělaný Follow on Action plan pomůže dodat i to, co nebylo možné v rámci
+ProjektuEnd Project Report – Co jsme dodali a jak dobře neboli oslavujme (se)
+•
+
+Nikdy nepodceňujte „čisté“ uzavření projektu!
+
+© GlideVision, s.r.o.
+
+Confidential
+
+55
+
+10 TIPŮ – 1 ZODPOVĚDNOST
+
+Jasná zodpovědnost managementu za úspěch projektu
+podpořená dobrou informovaností a rozhodováním tam, kde je to
+potřeba
+neboli
+
+angažovanost a zájem zúčastněných stran ve správném čase a
+místě během projektu
+
+© GlideVision, s.r.o.
+
+Confidential
+
+56
+
+10 TIPŮ – 2 PŘÍPRAVA
+
+PID – projekt může být jen tak dobrý, jako je jeho ústava.
+Nepodceňujte přípravu projektu!
+
+© GlideVision, s.r.o.
+
+Confidential
+
+57
+
+10 TIPŮ – 3 RIZIKA
+
+Často se říká, že řízení projektu je v podstatě řízení jeho
+rizik. Proto aktivně řiďte rizika a dokumentujte to.
+
+© GlideVision, s.r.o.
+
+Confidential
+
+58
+
+10 TIPŮ – 4 ETAPY
+
+Etapy – dobré rozdělení projektu do Etap umožní investovat
+zdroje správným směrem i při změně požadavků nebo
+prostředí
+
+© GlideVision, s.r.o.
+
+Confidential
+
+59
+
+10 TIPŮ – 5 REPORTING
+
+Reporting – pravidelný reporting umožňuje vám i Radě vědět,
+jak jste na tom. A nezapomeňte na sílu Exception reportu.
+Používejte jednotnou terminologii a vyučujte svoje zaměstnance
+a kolegy v jednotném procesu
+
+© GlideVision, s.r.o.
+
+Confidential
+
+60
+
+10 TIPŮ – 6 START, PRŮBEH A KONEC
+
+Organizovaný a kontrolovaný start, průběh i konec
+
+© GlideVision, s.r.o.
+
+Confidential
+
+61
+
+10 TIPŮ – 7 BUSINESS CASE II.
+
+Pravidelné revize postupu projektu proti plánu a Business
+Case, kontrola a řízení jakékoliv odchylky z plánu nebo
+kvality
+
+© GlideVision, s.r.o.
+
+Confidential
+
+62
+
+10 TIPŮ – 8 PLANOVANI PRODUKTŮ
+
+Plánujte Produkty a ne Aktivity!
+
+© GlideVision, s.r.o.
+
+Confidential
+
+63
+
+10 TIPŮ – 9 BUSINESS CASE I.
+
+Životaschopnost Business case – to je to, oč tu běží. Musíte si
+být stále jisti, že se projekt ještě vyplatí.
+
+© GlideVision, s.r.o.
+
+Confidential
+
+64
+
+10 TIPŮ – 10 OSLAVUJTE
+
+Organizovany závěr projektu (projekt nevyšumí). Lessons
+learned a Post project review – aneb dodejme opravdu vše,
+oslavujme úspěchy a poučme se z neúspěchů
+
+© GlideVision, s.r.o.
+
+Confidential
+
+65
+
+Q&A
+
+© GlideVision, s.r.o.
+
+Confidential
+
+66
+
+ZÁVĚR
+
+Děkuji za Vaši pozornost
+Roman Albrecht, +420 731 137 271, roman.albrecht@glidevision.cz
+
+© GlideVision, s.r.o.
+
+Confidential
+
+67
+
+

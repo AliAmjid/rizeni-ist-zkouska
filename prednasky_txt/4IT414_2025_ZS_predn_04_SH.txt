@@ -1,0 +1,957 @@
+4IT414 Řízení projektů IS/ICT
+
+Čtvrtá přednáška
+
+Stanislav Hájek, 8.10.2025
+
+Co nás dnes čeká
+Týden
+
+Datum
+
+Program
+
+1.
+
+17.09.2025
+
+Základní pojmy, vlastnosti projektu, vztah k IS/ICT. Vznik projektu. Informační strategie, životní cyklus
+projektu. Příprava projektu.
+
+2.
+
+24.09.2025
+
+Role v projektu a řídící komise. Naplánování projektu – zahájení. Naplánování projektu a techniky - zahájení
+
+3.
+
+01.10.2025
+
+Naplánování projektu a techniky. Automatizované nástroje.
+
+4.
+
+08.10.2025
+
+Kritické faktory a rizika v projektu. Teorie omezení a kritický řetěz v podmínkách řízení projektů.
+
+5.
+
+15.10.2025
+
+Provedení projektu. Ukončení projektu. Metodiky řízení projektů - zahájení
+
+6.
+
+22.10.2025
+
+Metodiky řízení projektů - přehled. Implementace metodiky a nástrojů pro řízení projektů.
+
+7.
+
+29.10.2025
+
+Trendy v projektovém řízení – externí přednáška – povinná účast
+
+8.
+
+05.11.2025
+
+Inovační týden – neprobíhá standardní rozvrhovaná výuka
+
+9.
+
+12.11.2025
+
+Metodika PRINCE2 – externí přednáška – povinná účast.
+
+10.
+
+19.11.2025
+
+Řízení projektů typu příprava nabídky v nadnárodní společnosti – externí přednáška – povinná účast.
+
+11.
+
+26.11.2025
+
+Agilní řízení projektů – externí přednáška – povinná účast
+
+12.
+
+03.12.2025
+
+Řízení komplexních projektů – externí přednáška – povinná účast.
+
+13.
+
+10.12.2025
+
+Projektová kancelář. Pojetí řízení projektů jako služby. Správa a řízení znalostí. Sociální a psychologické
+dimenze řízení projektů IS/ICT. Současnost v projektovém řízení.
+
+Co nás dnes čeká
+Část první:
+o Co jsou úspěšné a neúspěšné projekty (20 min)
+Část druhá:
+o Projektový risk management (30 min)
+
+Část třetí:
+o Kritická cesta a Kritický řetěz (20 min)
+Část čtvrtá:
+o Dotazy a diskuze (15 min)
+Část pátá:
+o Testík (5 min)
+
+Část první:
+
+Úspěšnost projektů (20 min)
+
+(Ne) Úspěšnost projektu - úvod
+• Úspěšnost projektu IS/ICT je v teorii dána
+Scope
+
+o Splněním stanovených cílů
+o Doručení v daném čase
+o V rámci schváleného rozpočtu
+
+Quality
+
+o To celé v definované kvalitě
+• V reálné praxi ale velká část projektů tato kritéria
+neplní
+o Co znamená neplní...?
+
+o Co znamená úspěšný/neúspěšný projekt...?
+
+Budget
+
+Time
+
+(Ne) Úspěšnost projektu - kvíz
+• Usecase 1
+o Projekt se protáhl oproti původnímu zadání o 6 měsíců, protože v mezičase
+vstoupila v platnost regulatorika, která si vyžádala dodatečné změny produktu.
+• Usecase 2
+o Projekt se nasadil dříve v omezeném scopu, protože bylo identifikováno, že
+konkurence dělá na podobném produktu a potřebovali jsme vytěžit výhodu
+
+prvního hráče (first mover advantage).
+• Usecase 3
+o Projekt byl předčasně ukončen kvůli skupinové změně priorit.
+Realita je často barvitější, než projektový záměr.
+
+(Ne) Úspěšnost projektu – studie (1/3)
+• Studie ukazují že významná část projektů nedopadá dle očekávání (50-70%)
+Success of IT project based on various studies
+
+Čím vyšší
+rozpočet, tím
+nižší úspěšnost
+
+Není spíše ale chyba že úspěšnost vztahujeme k trvání, budgetu a cílech nadefinovaných na
+začátku projektů?
+Zdroj: https://www.sciencedirect.com/science/article/pii/S2405844024166509
+Zdroj: https://www.flowlu.com/blog/project-management/project-management-statistics/
+
+(Ne) Úspěšnost projektu – studie (2/3)
+• Dle PMI jsou trendy úspěšnosti jsou podobné přes geografie a industries
+
+Cca „pouze“ 70-75%
+projektů plní své cíle
+
+Zdroj: Beyond Agility: Flex to the Future. In: Project Management Institute [online]. 24 March 2021 [cit. 2022-08-31]. Dostupné z: https://www.pmi.org/learning/library/beyond-agility-gymnastic-enterprises-12973.
+
+(Ne) Úspěšnost projektu – studie (2/3)
+
+Zdá se, že agilní přístup dodávek může mít pozitivní vliv na zvýšení úspěšnosti dodávek
+projektů
+
+Co je tedy úspěšný projekt?
+• Kromě akademické definice existuje několik dalších pohledů.
+o "Úspěšný projekt je takový, který sponzor/SC za úspěšný prohlásí".
+o Úspěšný projekt je takový, který nakonec dodá smysluplný výstup z pohledu
+nákladů/benefitů.
+
+o Úspěšný projekt je takový u něhož jsme průběžně řídili dodávku a výstupy dle aktuálních
+business potřeb.
+• Způsob, jak se "dělají projekty" a také jak se hodnotí je často funkcí firemní kultury a
+
+prostředí.
+Je důležité si uvědomit, že projekty jsou dynamické a fungují v reálném prostředím plném
+nejasností a rizik a musí se přizpůsobovat měnícímu se prostředí.
+
+Koncept VUCA
+• Koncept VUCA world
+• U.S. Army War College zavedla koncept 1987
+• Změna leadership stylu - "Comanders intend"
+• Menší skupiny, propojené týmy, rychlá reakce
+
+• Agilita je jedna z reakcí na fakt VUCA světa
+
+Proč projekty nekončí (vždy) úspěšně
+• Podílí se na tom řada faktorů: technické, ekonomické, organizační, personální, psychologické,
+
+politické atd.
+• Silný vliv na úspěšnost projektů IS/ICT mají rizika vyplývající z oblasti IS/ICT, např.:
+o špatně nastavené předpoklady/očekávání na začátku projektu (pozor na "pet" projekty a wishfull thinking)
+o velký počet uživatelů nebo implementátorů (pozor na to, že různé strany mají různé zájmy)
+o zásadní změny v průběhu projekty (např. změna sponzora, business vlastníků, škrty v rozpočtu)
+o nedostatečná podpora top managementu, uživatelů (pozor na ztrátu podpory managementu)
+o nedostatek zdrojů (lidských, finančních, znalostí)
+o technická složitost a novost (pozor na "first mover trap")
+o nedostatečná zkušenost projektových týmů (pozor na firemní kulturu kdy "nedodávat je normální")
+
+Část první - summary
+1. Poměřovat úspěšnost projektu "jen" podle původního zadání má svá úskalí.
+2. Nadefinujte si na začátku se sponzorem, jak budete měřit úspěšnost projektu.
+
+3. Mějte na paměti, že žijeme v reálném, VUCA světě.
+4. Ze studií vyplývá, že nemalém procento projektů je neúspěšných, trochu lépe na tom jsou
+projekty vedené agilně.
+5. Je mnoho faktorů (politických, ekonomických, technologických atd, které projekty ohrožují.
+
+Část druhá:
+Řízení projektových rizik (projektový risk
+management)
+
+Proč se bavíme o projektových rizicích
+• Rizika jsou nevyhnutelnou součástí života a tudíž i projektů.
+• Události, které mohou ohrozit můj projekt jsou často mimo kontrolu PM.
+
+• Projekty dodávají/řídí změny - každá změna v sobě nevyhnutelně nese riziko.
+• Rizika ovlivňují všechny strany tzv. projektového imperativu.
+• Rizika nemůžeme eliminovat, ale můžeme je řídit.
+
+• Strukturované řízení rizik je jednou ze základních „best practice“ projektového
+managementu.
+• Kdo je připraven, není překvapen.
+
+Projektová rizika - definice
+• PMI definuje riziko projektu jako nejistou událost nebo podmínka, která pokud nastane, má
+negativní vliv na dosažení cíle projektu.
+• PRINCE2 definuje riziko jako nejistou událost, která v případě svého výskytu má pozitivní
+nebo negativní dopad na cíle projektu.
+
+• Riziko může mít negativní dopad (thread), ale může mít i dopad pozitivní (opportunity).
+• Riziko je neodstranitelnou součástí projektů.
+• Riziko je dynamická veličina, která se vyvíjí v čase.
+
+PESTEL framework – klasifikace rizik
+
+PESTEL framework – vlastnosti rizik
+• Neurčitost - výsledek musí být nejistý.
+• Musí existovat alespoň dvě varianty řešení.
+• Riziko souvisí s rozhodnutím.
+• Alespoň jeden z možných výsledků je nežádoucí
+• tj. nepříznivá odchylka od žádoucího výsledku, který očekáváme
+• Změna v čase
+• Riziko se v čase vyvíjí
+
+Projektová rizika - kvíz
+Půjdete do projektu kde:
+• Projekt A:
+o S 20% pravděpodobností projekt, který bude stát 10mil nedokončím?
+▪ Moje EBIDTA je 3 mld a potenciální přínos projektu je 300 mil.
+• Projekt B:
+o S 20% pravděpodobností projekt, který bude stát 10mil nedokončím?
+▪ Moje EBIDTA je 800 mil a potenciální přínos projektu je 50 mil.
+• Projekt C:
+o Riziko nedokončení v čas je výrazně vysoké, ale return on investment (ROI) celého projektu je
+250%.
+• PROJEKT D:
+o Vysoké riziko nejistoty (plán realizace, náklady), nicméně výstup potřebuji, abychom mohli
+do budoucna realizovat jeden z pilířů strategie?
+
+Rizika musím posuzovat vždy v kontextu…
+
+Projektová rizika – definice risk managementu
+• Průběžná činnost za účelem maximalizace úspěchu projektu.
+• Je proces, kterým snižuji pravděpodobnost negativních dopadů do projektů.
+o Pozor neřídím tím rizika jako taková, jen reakci projektu na ně! Rizikům se nejde vyhnout.
+• Risk management zahrnuje několik komponent:
+o Mechanismus práce s riziky (proces)
+
+o Výstupy (plán řízení rizik, risk log, risk report, atd.)
+o Role zapojené do risk managementu
+o Definice veličin (pravděpodobnost, dopad, kategorie rizik, schvalovací úrovně).
+
+Co je projektový risk management
+Risk management proces dle Prince 2
+
+Risk management proces dle PMI
+
+https://www.knowledgehut.com/blog/project-management/prince2-risk-management
+
+Risk management - fáze
+Kontrola a monitoring
+• Implementace
+• Kontrola, zdali je riziko eliminováno
+• Průběžné vyhodnocování stavu rizika
+• Uzavření rizika (SC)
+
+Identifikace
+• Rizika v projektovém záměru
+• Projektovém plánu
+• Lessons learned z minulých
+projektů
+Metody: brainstormingy, diskuze s
+experty, diskuze s risk týmem,
+
+Stanovení plán
+• Vydefinování mitigační akce
+• Plán implementace mitigační akce
+• Schválení plánu realizace
+
+Vyhodnocení
+• přiřazení pravděpodobnosti
+• určení dopadů rizika - upřesnění váhy
+rizika
+• stanovení hodnoty rizika (priority rizika)
+Metody: Delphi, CRAMM and , RiskWatch
+
+Risk management - fáze
+Kontrola a monitoring
+• Implementace
+• Kontrola, zdali je riziko eliminováno
+• Průběžné vyhodnocování stavu rizika
+• Uzavření rizika (SC)
+
+Identifikace
+• Rizika v projektovém záměru
+• Projektovém plánu
+• Lessons learned z minulých
+projektů
+Metody: brainstormingy, diskuze s
+experty, diskuze s risk týmem,
+
+Stanovení plán
+• Vydefinování mitigační akce
+• Plán implementace mitig. Akce
+• Schválení realizace
+
+Vyhodnocení
+• přiřazení pravděpodobnosti
+• určení dopadů rizika - upřesnění váhy
+rizika
+• stanovení hodnoty rizika (priority rizika)
+Metody: Delphi, CRAMM and
+Management Methodology), RiskWatch
+
+Risk management - fáze
+Kontrola a monitoring
+• Implementace
+• Kontrola, zdali je riziko eliminováno
+• Průběžné vyhodnocování stavu rizika
+• Uzavření rizika (SC)
+
+Identifikace
+• Rizika v projektovém záměru
+• Projektovém plánu
+• Lessons learned z minulých
+projektů
+Metody: brainstormingy, diskuze s
+experty, diskuze s risk týmem,
+
+Stanovení plánu
+• Vydefinování mitigační akce
+• Plán implementace mitig. Akce
+• Schválení realizace (nejčastěji na
+úrovní SC, nebo risk committee)
+
+Vyhodnocení
+• přiřazení pravděpodobnosti
+• určení dopadů rizika - upřesnění váhy
+rizika
+• stanovení hodnoty rizika (priority rizika)
+Metody: Delphi, CRAMM and
+Management Methodology), RiskWatch
+
+Risk management - fáze
+Kontrola a monitoring
+• Implementace
+• Kontrola, zdali je riziko eliminováno
+• Průběžné vyhodnocování stavu rizika
+• Uzavření rizika (SC)
+
+Identifikace
+• Rizika v projektovém záměru
+• Projektovém plánu
+• Lessons learned z minulých
+projektů
+Metody: brainstormingy, diskuze s
+experty, diskuze s risk týmem,
+
+Stanovení plán
+• Vydefinování mitigační akce
+• Plán implementace mitig. Akce
+• Schválení realizace
+
+Vyhodnocení
+• přiřazení pravděpodobnosti
+• určení dopadů rizika - upřesnění váhy
+rizika
+• stanovení hodnoty rizika (priority rizika)
+Metody: Delphi, CRAMM and
+Management Methodology), RiskWatch
+
+Risk management – Matice pravděpodobnosti (Risk Matrix)
+• Risk matrix se používá na
+klasifikaci rizik
+• Dva rozměry: Dopad vs
+Pravděpodobnost
+
+• Tyto parametry jsou závislé na
+organizaci (velikost organizace,
+odvětví, risk apetit)
+• Tento assesment nejčastěji
+provádí tým řízení rizik
+• Nutno jasně nastavit na
+začátku projektu!
+
+Risk management – Hodnocení dopadu (impact assessment)
+
+Pásmo dopadu
+
+Charakteristika dopadu do projektu z hlediska
+Nákladů
+Nevýznamné
+
+Času
+
+Rozsahu
+
+Kvality
+
+Nevýznamné
+navýšení
+
+Nevýznamné snížení
+
+Nárůst
+do 10 %
+
+Nárůst
+do 10 %
+
+Omezení v některých
+Snížení indikátorů u dílčích
+dílčích výstupech, které si
+výstupů projektu
+nevyžádá změnu projektu
+
+Nárůst
+
+Nárůst
+11% až 20 %
+
+Omezení dosažení
+Znemožnění akceptace
+hlavního výstupu projektu výstupu projektů
+
+Vysoký 21% až 40 %
+
+Nárůst
+
+Nárůst
+21% až 40 %
+
+Nebude možné dosáhnout Znemožnění dosažení
+některého z cílů projektu některého z cílů projektu
+
+Velmi
+vysoký
+
+Nárůst
+větší než 40 %
+
+Nárůst
+větší než 40 %
+
+Cíle projektu nejsou
+dosažitelné
+
+1
+
+Velmi nízký navýšení
+
+2
+
+Nízký
+
+3
+
+Střední 11% až 20 %
+
+4
+5
+
+Nevýznamné snížení
+
+Cíle projektu nejsou
+dosažitelné
+
+• Matici dopadu je nutné
+nechat schválit na začátku
+projektu
+• Sjednocení očekávání všech
+stran
+• Opět často váže na obecný
+firemní risk management
+
+Risk management – způsoby jak se stavěk k riziku
+Reakce na riziko
+
+Příklady
+
+• Žijeme v reálném světě, kde je
+vždy několik variant jak na
+riziko reagovat
+
+Vyhnout se riziku
+
+Změním něco v naplánovaném postupu
+
+Odstranit příčinu
+
+Identifikuji příčinu a snažím se jí odstranit (často
+dopad do plánu a rozpočtu)
+
+• Od projektového týmu se
+často očekává způsob
+odpovědi vydefinovat
+
+Snížit riziko
+
+Snažím se najít mechanismus jak riziko snížit
+
+Sdílet riziko
+
+Sdílím riziko s další stranou (často se náklady na riziko
+přenášejí na klienta (typicky farma)
+
+• Způsob reakce často
+vyžaduje interakci s ostatními
+částmi organizace (legal, risk,
+compliance, finance)
+
+Akceptovat riziko
+
+Nedělám nic
+
+Přetavit riziko na
+opportunitu
+
+Snažím se měnit přístup k riziku (například first mover
+advange, nebo využití rizikové marže)
+
+Risk management – registr rizik, risk log, risk register
+• Základní operativní dokument přes který PM řídí rizika
+• Diskuze o risk registeru by měl být na agendě každého SC
+• Pozor na rozdíl risk (může nastat) vs. issue (již nastalo)
+•
+
+Issue=riziko nastalo=100% pravděpodobnost – jedná se o omezení projektu!
+Top Risks & Issues
+
+Site
+Impacted
+
+Risk Description
+
+US
+
+Documents SCA and AS documents will not
+be delivered on the requested date
+
+tly
+n
+
+PL
+
+he
+
+CZ
+
+Risk Probability
+VERY HIGH
+(+80%)
+
+Risk potential cost Risk Source
+
+Risk Score
+
+Severity
+rank
+Mitigation Action
+
+Owner
+
+Risk
+Identified
+Date
+
+Status
+
+<10k EUR
+
+Internal
+
+15
+
+Medium
+
+Escalation to managers with a Name
+request to assign a higher
+priority
+
+13.2.25
+
+Closed
+
+Concerns were raised about whether the
+MEDIUM (41internet connection for AL would be fast
+60%)
+enough, as the branch is already experiencing
+problems.
+
+<10k EUR
+
+Internal +
+Supplier
+
+5
+
+Medium
+
+Infrastructure design review
+and discussion with internal
+technical experts and
+suppliers
+
+Name
+
+26.6.25
+
+Work in
+progress
+
+Due to water leakage caused by wrongly
+VERY HIGH
+performed insulation, there is a continuous (+80%)
+water leak into the backup datacenter. It was
+decided on the RO site management level to
+migrate this server room to another
+premises. This DC was expected to host one
+part of the Azure local cluster.
+
+10k EUR - 30k EUR Internal +
+Supplier
+
+5
+
+Medium
+
+The alternative is to use the
+2nd data room in the same
+building
+
+Name
+
+1.8.25
+
+Work in
+progress
+
+Cost if Risk
+Accepted
+
+Risk management – praktická ukázka
+• Pojďme si zkusit nadefinovat dvě rizika na případu Apobell – projekt nového robota
+• Zapojme koncepty o kterých jsme dnes hovořili
+
+Top Risks & Issues
+R.N
+o
+
+Risk
+Probability
+
+Risk potential
+cost
+
+Risk
+Score
+
+Severity
+rank
+
+V důsledku geopolitické situace existuje riziko,
+že nebudeme schopni chipy od tohoto
+výrobce dlouhodobě dodávat
+(Kategorie: P)
+
+MEDIUM (4160%)
+
+<10k EUR
+
+10
+
+Nejasná regulatorika v
+oblasti AI
+
+V současné době je v jednání několik
+regulatorik, které mohou výrazně ovlivnit
+požadavky na nového robota a také pokuty v
+případě problémů
+
+LOW (2040%)
+
+10k EUR - 30k
+EUR
+
+Dodavatelská
+společnost pro
+dodávku komponent se
+ukazuje jako
+nespolehlivá
+
+Na trzích, kde vyrábíme roboty je nedostatek
+expertů se znalostí oblasti AI
+
+VERY HIGH
+(+80%)
+
+10k EUR - 30k
+EUR
+
+Risk/Issue Title
+
+Risk Description
+
+1
+
+Nové AI čipy dodává
+společnost z Taiwanu
+
+2
+
+3
+
+Mitigation Action
+
+Owner
+
+Status
+
+Medium
+
+Objednávka chipů na 2 roky
+dopředu. Plus identifikace
+případného dodavatele z
+EU/US.
+(Reakce: snížení rizika)
+
+Name
+
+New
+
+10
+
+Medium
+
+Akceptovat riziko a podrobně
+sledovat vývoj
+(Reakce: akceptace rizika)
+
+Name
+
+Work in
+progress
+
+20
+
+HIGH
+
+Výměna dodavatele – dle
+úvodní analýzy máme 2-3
+rovnocenné nabídky
+(Reakce: eliminace příčiny)
+
+Name
+
+Work in
+progress
+
+Část druhá - summary
+1. Rizika nemohu eliminovat, ale mohu je řídit.
+2. Projektové řízení rizik se skládá z procesu, výstupů, definice veličin a projektových rolí.
+
+3. Sledování rizik je průběžná aktivita, která má základní kroky: identifikuji, ohodnocuji,
+plánuji, implementuji opatření.
+4. Základní dokument je projektový registr rizik.
+5. Rizika vyhodnocuji dle pravděpodobnosti a dopadu.
+6. Existuje několik možností jak se k riziku postavit.
+
+Část TŘETÍ:
+
+KRITICKÝ ŘETĚZ
+
+Kritický řetěz - kritická cesta
+• Na úvod si vysvětlíme co je kritická cesta
+• Hlavním úkolem CPM (critical path method) je identifikovat nejdelší sekvenci úkolů v
+projektu, aby se určil minimální čas potřebný k dokončení projektu a dosažení
+požadovaného výsledku.
+• Zpoždění aktivity na kritické cestě vede ke zpoždění celkové dodávky.
+• Nejdelší cesta s aktivitami s nulovou rezervou.
+Activity 1
+Activity 2
+Activity 3
+Activity 4
+Activity 5
+Activity 6
+
+Kritický řetěz - kritická cesta
+• Hlavním úkolem CPM (critical path method) je identifikovat nejdelší sekvenci úkolů v
+projektu, aby se určil minimální čas potřebný k dokončení projektu a dosažení
+požadovaného výsledku.
+• Zpoždění aktivity na kritické cestě vede ke zpoždění celkové dodávky.
+• Nejdelší cesta s aktivitami s nulovou rezervou.
+Activity 1
+Activity 2
+Activity 3
+Activity 4
+Activity 5
+Activity 6
+
+minimální trvání projektu
+
+Kritický řetěz - odhady
+Activity 1
+
+Odhad s 50%
+pností
+
+Rezerva
+
+Odhad s 98%
+pností
+
+• Ďábel odhadování pracnosti je
+skrytý v detailu odhadů – beta
+rozdělení.
+• Odhad pracnosti je rozsah
+pravděpodobností.
+• Mezi relativně agresivním odhadem
+s 50% pravděpodobností (PERT) a
+bezpečným odhadem je až 2x rozdíl
+v trvání.
+• Odhady nám v plánování vzniká
+systematické zkreslení.
+
+Máte za sebou 100 „5-ti“ minutových schůzek s kolegou. Kolikrát schůzka trvala 5 minut?
+Zdroj: Hajdu, Miklos & Bokor, Orsolya. (2014). The Effects of Different Activity Distributions on Project Duration in PERT Networks. Procedia - Social and Behavioral Sciences. 119. 766-775. 10.1016/j.sbspro.2014.03.086.
+
+Kritický řetěz – CCPM
+• Reálně máme tedy v projektu dost rezerv.
+• Nicméně díky Parkinsonovu efektu je stejně
+nevyužiji a pří zdržení aktivity na kritické cestě
+natahuji dodávku.
+• Celková doba trvání projektu nezávisí pouze
+na kritické cestě, ale i na dostupnosti
+jednotlivých zdrojů a jejich chování
+(například multitasking).
+• Projekty ve většině případů překročí stanovený
+čas nebo rozpočet. To vše navzdory značným
+časovým rezervám.
+Tyto „nedokonalosti plánování se snaží řešit“
+metoda Critical Chain Project Management
+(CCPM)
+
+Kritický řetěz - principy
+• Metoda kritického řetězce, na rozdíl od metody kritické cesty, vychází z předpokladu, že pro
+včasné dokončení projektu je potřeba zajistit v první řadě co nejrychlejší průběh prací na
+kritickém řetězu.
+• Odhaduje časy potřebné na dokončení činnosti obvykle na 50% hladině spolehlivosti
+• Časové rezervy v projektu mají být umístěny pouze tam, kde budou chránit před
+nepředvídatelnými okolnostmi kritický řetěz.
+• Kritický řetěz definice 1
+• V teorii omezení jde o nejdelší cestu v síti projektu (v Ganttově grafu), která bere do úvahy
+jak technologické návaznosti a délku jednotlivých aktivit, tak i kapacity zdrojů. Pokud by
+neexistovala žádná omezení zdrojů, pak by byl kritický řetěz totožný s kritickou cestou
+• Kritický řetěz definice 2
+•
+
+Kritický řetěz projektu je taková sekvence závislých událostí, která nedovolí, aby projekt byl
+naplánován s kratším odhadem, než je celková doba trvání!
+
+Dobrý zdroj: Bakalářská práce: Porovnání metody kritické cesty a metody kritického řetězce: https://insis.vse.cz/zp/28783
+
+Kritický řetěz - nárazníky
+• Metoda kritického řetězu pro tyto rezervy zavádí pojem ’nárazníky’
+• Projektový nárazník - časová rezerva umístěná na konci projektu (na konci kritického
+řetězu).
+• Přípojné nárazníky - časové rezervy umístěné všude tam, kde se nekritické větve napojují
+na kritický řetěz.
+• Zdrojové nárazníky - časové rezervy zdrojů umístěné tam, kde zdroj přechází od práce na
+nekritické činnosti k práci na kritické činnosti.
+
+Dobrý zdroj: Bakalářská práce: Porovnání metody kritické cesty a metody kritického řetězce: https://insis.vse.cz/zp/28783
+
+Kritický řetěz – vizualizace a principy
+Activity 1
+Activity 2
+Activity 3
+
+Activity 4
+Zdrojový
+nárazník
+
+Přípojný
+Projektový
+
+Activity 5
+Přípojný
+nárazník
+
+•
+•
+•
+•
+
+Nekritické činností startovat systémem ALAP (nejpozději možný termín) – „As Late As Possible“
+Začít pracovat na úkolu okamžitě po jeho předání předchůdcem (ASAP) – „As Soon As Possible“
+Princip štafetového běžce (předat práci dál ihned po jejím ukončení)
+Žádný multitasking (100% času věnovat jenom zadanému úkolu)
+
+Kritický řetěz – doporučená literatura
+LEACH, L. P. Critical chain project management
+[online]. Third edition. Boston, [Massachusetts]: Artech
+House, 2014, Artech House Project Management
+Library [cit. 2020-01-16]. ISBN 9781608077359.
+Dostupné z:
+https://ebookcentral.proquest.com/lib/vsep/detail.acti
+on?docID=1641591
+
+GOLDRATT, E M. Kritický řetěz. Praha: InterQuality, 1999.
+ISBN 80-902770-0-4.
+
+Část Třetí - summary
+1. Odhady pracnosti jsou statistickou veličinou.
+2. Aktivity mají tendenci zkonzumovat všechen přidělený čas (Parkinsonův zákon).
+
+3. Máme několik metod plánování – dnes jsme probírali kritickou cestu a kritický řetěz.
+4. Kritická cesta=nejdelší cesta síťovým grafem po aktivitách s nulovou rezervou.
+5. CCPM se snaží na eliminovat rezervy na jednotlivých aktivitách a přidávat je formou tzv
+nárazníků (bufferů). Ty máme tři typy.
+
+Prostor pro dotazy
+
+Test
+• 19:25 - 19:35
+
+• 4 otázky
+• Max 2 body
+
+

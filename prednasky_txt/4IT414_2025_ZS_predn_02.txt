@@ -1,0 +1,1507 @@
+4IT414 Řízení projektů IS/ICT
+
+Druhá přednáška
+• Role v projektu a řídící komise.
+• Naplánování projektu – zahájení.
+• Naplánování projektu a techniky - zahájení
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Program přednášek
+Týden
+1.
+2.
+
+Datum
+
+Program
+
+Základní pojmy, vlastnosti projektu, vztah k IS/ICT. Vznik projektu. Informační strategie,
+životní cyklus projektu. Příprava projektu.
+Role v projektu a řídící komise. Naplánování projektu – zahájení. Naplánování projektu a
+24.09.2025
+techniky - zahájení
+17.09.2025
+
+3.
+
+01.10.2025 Naplánování projektu a techniky. Automatizované nástroje.
+
+4.
+
+08.10.2025
+
+5.
+
+15.10.2025 Provedení projektu. Ukončení projektu. Metodiky řízení projektů - zahájení
+
+6.
+
+22.10.2025 Metodiky řízení projektů - přehled. Implementace metodiky a nástrojů pro řízení projektů.
+
+7.
+
+29.10.2025 Trendy v projektovém řízení – externí přednáška – povinná účast
+
+8.
+
+05.11.2025 Inovační týden – neprobíhá standardní rozvrhovaná výuka
+
+9.
+
+11.
+
+12.11.2025 Řízení komplexních projektů – externí přednáška – povinná účast.
+Řízení projektů typu příprava nabídky v nadnárodní společnosti – externí přednáška –
+19.11.2025
+povinná účast.
+26.11.2025 Agilní řízení projektů – externí přednáška – povinná účast
+
+12.
+
+03.12.2025 Metodika PRINCE2 – externí přednáška – povinná účast.
+
+13.
+
+10.12.2025
+
+10.
+
+Chlapek, D.: 4IT218 Databáze
+
+Kritické faktory a rizika v projektu. Teorie omezení a kritický řetěz v podmínkách řízení
+projektů.
+
+Projektová kancelář. Pojetí řízení projektů jako služby. Správa a řízení znalostí. Sociální a
+psychologické dimenze řízení projektů IS/ICT. Současnost v projektovém řízení.
+
+Projekt
+Klíčové vlastnosti
+je vždy unikátní
+ potřeba otevřeného a tvůrčího přístupu
+ potřeba použití metodik
+a standardů
+
+má přesné cíle
+ zainteresování vrcholového vedení (určuje
+cíle a odpovídá za ně)
+ stanovení a sledování metrik cílů
+
+má dané termíny
+ Potřeba plánování, určení rozkladu
+prací, včetně zahrnutí příslušných
+rezerv
+
+má danou cenu
+ sledování průběhu projektu v určených
+kontrolních bodech
+ cíle – výstupy – kvalita – cena - pracnost
+
+má omezené zdroje
+ řada účastníků projektu (vzhledem k
+interdisciplinárnímu charakteru projektu)
+musí ještě plnit své běžné úkoly
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Stadia řídícího postupu projektu
+Příprava projektu
+
+Naplánování projektu
+
+Provedení projektu
+
+Ukončení projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Řídicí postup projektu versus věcný postup
+Projekt A
+Příprava projektu
+
+Definování cílů a kritérií
+výběrového řízení
+Poptávkové řízení
+
+Naplánování projektu
+
+Zpracování a vyhodnocení
+úvodní studie
+
+Provedení projektu
+
+Vyhlášení výsledků VŘ
+
+Ukončení projektu
+Řídící postup
+
+Příprava projektu
+
+Věcný postup: Výběr IS/ICT
+
+Projekt B
+
+Příprava projektu
+Cílový koncept
+Realizace
+
+Naplánování projektu
+
+Příprava produktivního provozu
+Provedení projektu
+Ukončení projektu
+
+Zahájení produktivního provozu
+Věcný postup: Implementace typového IS dle
+ASAP
+
+Řídící postup
+
+Příprava projektu
+Naplánování projektu
+
+Projekt C
+
+Úvodní studie
+Globální analýza a návrh
+Detailní analýza a návrh
+Implementace
+
+Provedení projektu
+
+Ukončení projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Zavedení
+Věcný postup: Vývoj a implementace IS na míru
+
+Řídící postup
+
+5
+
+Výbava účastníků
+řízení a koordinace projektů
+Metodika koordinace projektů
+Kategorizace projektů a nástroje správy portfolia projektů
+
+činnosti
+
+role
+
+role
+
+dokumenty
+
+šablony,
+vzory
+
+Znalosti a zkušenosti
+
+Chlapek, D.: IT_579 Řízení projektů IS/ICT
+
+Metody
+
+dokumenty
+
+Metodika řízení projektu
+činnosti
+
+Metody a nástroje
+
+Nástroje
+plánování
+
+Techniky
+
+Nástroje
+řízení
+
+MMDIS ŘÍP
+Dokumenty v postupu projektu
+• Podnět ke zpracování
+projektového záměru
+
+Příprava projektu
+• Projektový záměr
+• Pověřovací dekret
+
+Naplánování projektu
+• Plán projektu
+• Plán etapy
+
+Věcné výstupy
+•
+•
+•
+•
+•
+•
+
+Zápis z jednání
+Předávací protokol
+Akceptační protokol
+Deník projektu
+Projektová změna
+Zpráva z průběžného
+hodnocení etapy
+• Zpráva o čerpání zdrojů projektu
+• Protokol o ukončení etapy
+• Protokol o ukončení
+prací na projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Provedení projektu
+
+Ukončení projektu
+• Závěrečná zpráva
+z projektu
+
+Organizace a řízení projektu a odpovědnost
+2 roviny projektu
+platforma pro komunikaci, řešení problémů a rozhodování
+
+účastníci životního cyklu projektu
+problémy
+
+řídící komise
+
+INVESTOR
+f
+i
+n
+a
+n
+c
+e
+
+požadavek
+
+p
+ř
+í
+n
+o
+s
+y
+
+finance
+rozhodnutí
+
+p
+o
+ž
+a
+d
+a
+v
+e
+k
+
+v
+ý
+s
+l
+e
+d
+k
+y
+
+přínos
+
+výrobek
+
+UŽIVATEL
+
+Zdroj: doc. ing. Řepa Václav, CSc.
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+v
+ý
+r
+o
+b
+e
+k
+
+v
+ý
+d
+ě
+l
+e
+k
+
+DODAVATEL
+
+ROLE:
+INVESTOR:
+
+Platí a spotřebovává konečný výsledek,
+
+předsedá rozhodčí komisi
+Iniciuje celý projekt, přebírá konečný výrobek
+UŽIVATEL:
+a odpovídá za jeho použití (i kvalitu)
+DODAVATEL: Produkuje a vydělává
+
+Organizace projektu
+Řídící komise projektu
+Zástupce
+sponzora
+Zástupce
+dodavatele
+
+Vedení
+projektu
+
+vedoucí
+týmu 1
+člen týmu
+
+Uživatelé
+
+člen týmu
+člen týmu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Sekretář
+projektu
+
+vedoucí
+týmu n
+
+Řešitelé
+
+Vedoucí
+projektu
+
+Tým
+akceptace
+
+Tým řízení
+změn
+
+Tým kvality
+
+Zástupce
+uživatele
+
+Vedoucí
+etapy
+
+vedoucí
+týmu 2
+člen týmu
+člen týmu
+
+člen týmu
+člen týmu
+
+člen týmu
+člen týmu
+
+člen týmu
+
+Zástupce sponzora
+ organizuje a řídí schůzky kontrolní komise projektu
+ schvaluje návrh koordinátora skupiny projektů na
+vedoucího projektu a návrh vedoucího projektu na
+vedoucího etapy
+ rozhoduje o změnách základních parametrů projektu ze
+strany sponzora
+ schvaluje rozpočet a stanovuje povolené odchylky
+ schvaluje dokončení průběžného nebo závěrečného
+hodnocení etapy
+ schvaluje výsledek jednání k uzavření projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Zástupce uživatele
+ zajišťuje účast uživatelů v řešitelských týmech (včetně
+jejich jmenování do jednotlivých rolí řešitelských týmů)
+ vypracovává podklady o průběhu a dokončení projektu a
+předkládá je zástupci sponzora k odsouhlasení
+ rozhoduje o změnách základních parametrů projektu ze
+strany uživatele
+ podílí se na akceptačním řízení
+• navrhuje vzájemné přizpůsobení věcných procesů,
+organizačního zajištění a informačních systémů
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Zástupce dodavatele
+ zajišťuje dodržování povinností dodavatele projektu
+IS/ICT
+ zastupuje zájmy dodavatele IS/ICT
+• rozhoduje o změnách základních parametrů projektu ze
+strany dodavatele
+• informování koordinátora skupiny projektů o problémech
+projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Vedoucí projektu
+ vytváří plán projektu
+ navrhuje a řídí práci vedoucí etap
+ určuje odpovědnosti, přiděluje a kontroluje úkoly podřízeným
+zaměstnancům na projektu
+ řídí postup projektu a sleduje jej věcně a finančně
+ sleduje postup prací, jejich kvalitu a vnější vlivy
+ informuje řídící komisi projektu
+ kompletuje požadavky na změny
+ zajišťování potřebné kvalifikace členů týmu
+ analyzuje postup projektu a práci vedoucích a členů týmů
+ zajišťuje úpravy plánu postupu projektu ve styku se zástupcem
+sponzora a vedoucími týmů
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Vedoucí etapy
+ vytváří plán etapy
+ určuje odpovědnosti, přiděluje a kontroluje úkoly
+podřízeným zaměstnancům v rámci jím řízené etapy
+projektu
+ řídí postup etapy
+ sleduje postup prací, jejich kvalitu a vnější vlivy
+ informuje vedoucího projektu
+ připravuje požadavky na změny
+ zajišťování potřebné kvalifikace členů týmu
+ analyzuje postup projektu a práci vedoucích a členů týmů
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Vedoucí týmu
+ informuje členy týmu o jejich úkolech v rámci realizace
+výstupů projektu projektu
+ organizuje a řídí práci členů týmu projektu
+ komunikuje s vedoucím etapy, vedoucím projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Sekretář projektu
+ vykonává administrativní práce na úrovni vedení projektu
+ udržuje kompletní dokumentaci celého projektu
+ podílí se dle pokynů vedoucího projektu na přípravě
+podkladů pro řídící komisi projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Tým kvality
+ vedoucího a členy týmu kvality schvaluje řídící komise
+ tým kvality vypracovává plán kontroly kvality
+ zodpovídá za průběžnou kontrolu kvality jednotlivých
+výstupů projektu
+ tým kvality se schází v období přípravy milníků projektu
+(před odevzdáním jednotlivých výstupů) a provádí
+kontrolu jejich kvality
+ zpráva o výsledcích kontroly kvality je předávána
+vedoucímu projektu, řídící komisi projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Tým akceptace
+ vedoucího a členy týmu akceptace schvaluje řídící komise
+ tým akceptace musí být tvořen zástupci všech tří skupin
+rolí (sponzor, dodavatel, uživatel)
+ vypracovává plán akceptace
+ zodpovídá za provedení akceptačního řízení jednotlivých
+výstupů projektu
+ předání zprávy o výsledcích akceptačního řízení
+vedoucímu projektu, řídící komisi projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Tým řízení změn
+ pro některé projekty je sestavován zvláštní tým pro řízení
+změn v projektu
+ vedoucího a členy týmu schvaluje řídící komise
+ tým řízení změn musí být tvořen zástupci všech tří skupin
+rolí (sponzor, dodavatel, uživatel)
+ jednání týmu je vyvoláno potřebou připravit a projednat
+projektovou změnu
+ výsledky práce jsou ve formě standardního dokumentu
+projektová změna předávány vedoucímu projektu, který je
+zapracovává do zpráv z průběhu projektu (etapy)
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+4IT414 Řízení projektů IS/ICT
+
+• Řídicí postup projektu – Naplánování projektu.
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+MMDIS ŘÍP
+Dokumenty v postupu projektu
+• Podnět ke zpracování
+projektového záměru
+
+Příprava projektu
+• Projektový záměr
+• Pověřovací dekret
+
+Naplánování projektu
+• Plán projektu
+• Plán etapy
+
+Věcné výstupy
+•
+•
+•
+•
+•
+•
+
+Zápis z jednání
+Předávací protokol
+Akceptační protokol
+Deník projektu
+Projektová změna
+Zpráva z průběžného
+hodnocení etapy
+• Zpráva o čerpání zdrojů projektu
+• Protokol o ukončení etapy
+• Protokol o ukončení
+prací na projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Provedení projektu
+
+Ukončení projektu
+• Závěrečná zpráva
+z projektu
+
+Plán projektu není pouze úsečkový diagram
+(Gantt Chart)
+ID
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+
+Kód
+WBS
+
+Task Name
+
+Doba trvání
+
+Zahájení
+
+Dokončení
+
+Předchůdci
+I 2010
+II 2010
+4. 11. 18. 25. 1. 8.
+
+1 Zahájení projektu
+6 dny 4.1. 10 11.1. 10
+1.1
+Koncepce tvorby informační strategie
+5 dny 4.1. 10 8.1. 10
+1.2
+Formování týmu
+5 dny 4.1. 10 8.1. 10
+1.3
+Oficiální zahájení projektu
+1 den 11.1. 10 11.1. 10
+3
+2 Analýza současného stavu IS/ICT
+18 dny 12.1. 10 4.2. 10
+4
+2.1
+Formulace strategických problémů
+5 dny 12.1. 10 18.1. 10
+2.2
+Stávající architektura IS/ICT
+10 dny 12.1. 10 25.1. 10
+4
+2.3
+Současné pokrytí vybraných procesů fcemi IS/ICT
+5 dny 26.1. 10 1.2. 10
+7
+2.4
+Vliv předpokládaných změn na IS/ICT
+3 dny 2.2. 10 4.2. 10
+6;7;8
+3 Návrh koncepce rozvoje a cílového stavu IS/ICT
+25 dny 5.2. 10 11.3. 10
+3.1
+Návrh globální architektury
+5 dny 5.2. 10 11.2. 10
+5
+3.2
+Návrh funkční a procesní architektury
+10 dny 12.2. 10 25.2. 10
+11
+3.3
+Návrh datové architektury
+5 dny 12.2. 10 18.2. 10
+11
+3.4
+Návrh technické a systémové architektury
+5 dny 26.2. 10 4.3. 10 11;12;13
+3.5
+Návrh aplikační architektury
+5 dny 5.3. 10 11.3. 10
+14;12
+4 Finalizace Informační strategie
+12 dny 12.3. 10 29.3. 10
+10
+4.1
+Vytvoření a kompletace Informační strategie
+5 dny 12.3. 10 18.3. 10
+15
+4.2
+Prezentace IST
+1 den 19.3. 10 19.3. 10
+17
+4.3
+Připomínkování IST
+5 dny 22.3. 10 26.3. 10
+18
+4.4
+Schválení IST
+1 den 29.3. 10 29.3. 10
+19
+5 Návrh postupu realizace Informační strategie 33 dny 13.4. 10 27.5. 10
+5.1
+Vytvoření seznamu projektů
+5 dny 13.4. 10 19.4.16FS+10
+10
+dny
+5.2
+Specifikace projektů
+20 dny 20.4. 10 17.5. 10
+22
+5.3
+Kategorizace projektů
+2 dny 20.4. 10 21.4. 10
+22
+5.4
+Definování priorit a vazeb projektů
+2 dny 20.4. 10 21.4. 10
+22
+5.5
+Prezentace postupu realizace
+2 dny 18.5. 10 19.5. 10 25;23;24
+5.6
+Připomínkování
+5 dny 20.5. 10 26.5. 10
+26
+5.7
+Schválení postupu realizace IST
+1 den 27.5. 10 27.5. 10
+27
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+15. 22.
+
+III 2010
+1. 8.
+
+IV 2010
+V 2010
+VI 2010
+VII 2010
+15. 22. 29. 5. 12. 19. 26. 3. 10. 17. 24. 31. 7. 14. 21. 28. 5. 12.
+
+11.1.
+
+29.3.
+
+27.5.
+
+Plán projektu – nové pojmy
+•
+
+•
+
+•
+
+•
+
+•
+
+Milník projektu
+– Naplánované místo v postupu projektu, ve kterém se rozhoduje o dalším
+postupu projektu
+Etapa projektu
+– Rozdělení postupu projektu do časových a věcných úseků podle metodikou
+předpokládané povahy prací s cílem umožnit řízení projektu prostřednictvím
+jeho milníků
+WBS
+– Hierarchické uspořádání činností projektu s přiřazením jejích základních
+charakteristik
+Rezerva projektu
+– Přijatelné odchylky základních parametrů projektu od stanovené hodnoty, aby
+ještě nebylo nutné tuto odchylku považovat za kritickou (tj. ohrožující splnění
+cíle a dosažení požadované kvality výsledku projektu
+Rizika projektu
+–
+
+Nejistá událost nebo podmínka, která má vliv na cíl projektu – viz další přednáška
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Plán projektu - obsah
+0. Identifikační údaje o projektu
+1. Struktura plánu projektu
+1.1 Plán všech hlavních a dílčích výstupů projektu
+1.2 Plán etap
+1.3 Plán činností a potřeby zdrojů (po etapách)
+1.4 Plán potřebných dovedností, znalostí, nástrojů, vybavení
+1.5 Přehled plánované potřeby řešitelské kapacity během celého projektu
+1.6 Plán nákladů projektu
+1.7 Přehled rizik projektu
+2. Organizování projektu
+2.1 Organizace projektu
+2.2 Obsazení rolí pracovníky
+2.3 Komunikační pravidla a procedury
+2.4 Součinnost odborných útvarů odběratele s dodavatelem
+2.6 Plán kvality
+Samostatné přílohy
+•
+Příloha A: Plán projektu vypracovaný v nástroji MS Project.
+•
+Příloha B: Sestava plánované práce v členění dle jednotlivých zdrojů a měsíců doby trvání projektu ve
+formátu MS Excel. (volitelná)
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Techniky a nástroje
+plánování pracnosti projektu
+
+25
+Chlapek, D.: IT414 Řízení projektů IS/ICT
+
+Techniky a nástroje odhadování
+a plánování pracnosti projektu
+•
+
+Návrh harmonogramu projektu a odhadu pracnosti - typy metod:
+–
+–
+–
+–
+–
+
+•
+
+Odhady provádíme
+–
+–
+–
+
+•
+
+kvalifikovaný odhad
+analogické projekty
+znalostní databáze organizace
+metody založené na modelech
+speciální techniky odhadu pracnosti s daným typem přesnosti odhadu
+
+v průběhu analýzy procesů, tj. při přípravě poptávky či nabídky
+v úvodních fázích projektu (dle MMDIS ŘÍP) ve stadiu příprava projektu a naplánování projektu
+odhady se dále upřesňují v dalších fázích (stadiích) projektu, čím více znalostí o vyvíjeném (upravovaném) systému máme tím
+přesnější mohou odhady být.
+
+Typy přesnosti odhadu:
+–
+
+–
+
+•
+
+Řádová:
+• odhady na začátku projektu, kdy je k dispozici projektový záměr a představa o hrubém rozsahu prací. Přesnost této první
+kategorie je v rozmezí -25%/+75%.
+Předběžná
+• přesnosti lze dosáhnout po specifikaci požadavků, které poměrně přesně ukazují požadovaný rozsah projektu. Typicky lze
+takovýto odhad provést na konci etapy úvodní studie.
+Přesnost této druhé kategorie je v rozmezí -10%/+25%.
+Realistická
+• Nejpřesnější jsou odhady prováděné s podrobnou znalostí výstupů projektu.
+Přesnost této třetí kategorie je v rozmezí -5%/+10%.
+
+26
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Techniky a nástroje odhadování
+a plánování pracnosti projektu
+•
+
+Techniky
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+•
+
+WBS
+úsečkové diagramy (GANTT),
+CPM
+síťové diagramy (PERT, uzlově a hranově orientované grafy)
+Delfská věštírna
+Analogie
+Odhady založené na objektech
+Funkční body (FPA)
+COCOMO
+Use Case Points (UCP)
+
+Nástroje pro tvorbu plánu projektu
+–
+–
+
+ruční
+automatizované (např. MS Excel, MS Project, Oracle Primavera)
+
+27
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Diagram rozkladu prací (WBS)
+Cílem techniky Work Breakdown Structure je dekomponovat cíle projektu nebo dodávané řešení na
+jednotlivé dodávané produkty a s nimi spojenou dekompozici etap, skupin činností až elementárních
+činnosti pomocí hierarchického diagramu. Hierarchie úkolů (činností) odpovídá hierarchickému rozkladu
+výstupů (výsledkem každé činnosti je určitý výstup či jeho část). Výstupy je třeba verifikovat i oproti
+cílům projektu.
+Rámcový postup:
+• ke každému cíli se přiřadí výstupy, které se mohou členit do dílčích výstupů
+• ke každému výstupu na nejnižší úrovni hierarchie se provede odhad pracnosti a doby trvání
+• odhady se nasčítají na vyšší úrovně hierarchické dekompozice
+• od výstupů je následně možno odvodit úkoly v projektu (fáze, skupiny činností, činnosti)
+Podrobněji viz výklad v Moodle. https://moodle.vse.cz/mod/page/view.php?id=422359
+
+28
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Úsečkové diagramy (Gantt Chart)
+•
+•
+
+Nazývány dle inženýra H.L.Gantta.
+Výhody: Snadné a přehledné zobrazení délek trvání jednotlivých
+činností projektu, předstihu či zpoždění jednotlivých činností oproti
+výchozím plánům, možnost zobrazení kritické cesty a přiřazených rolí
+• Nevýhody: Nepřehledné zobrazení závislostí jednotlivých činností,
+sporná využitelnost při sledování průběhu projektu, procentuální
+zobrazení stavu dokončenosti činnosti
+ID
+1
+2
+3
+
+Ta s k N a m e
+Z a h á je n í p ro je k tu
+K o m p le ta c e p o d k lad u
+A n a lý z a a n á vrh
+
+D u ra tio n
+15d
+
+a n u a ry
+F e b ru a ry
+1 0 17 2 4 3 1 7 1 4 2 1
+S ta rt
+1 3 .1 .9 3
+
+15d
+
+1 3 .1.9 3
+
+29d
+
+2 8 .1 .9 3
+
+28
+
+M a rc h
+7 14 21
+
+28
+
+4
+
+A p ril
+11 1 8
+
+25
+
+2
+
+D a to v a an a lyza
+
+15d
+
+2 8 .1.9 3
+
+P rvn í a n a ly tik
+
+5
+
+F u n k c n i a na lyza
+
+15d
+
+3 .2.9 3
+
+D ru h ý a n a ly tik
+
+6
+
+R e v ize d ato v eh o m o d e lu
+
+5d
+
+2 4 .2.9 3
+
+E x te rn i ko n z u lta n t
+
+7
+
+Tra n s a k c n i a n a lyz a F 1
+
+5d
+
+2 4 .2.9 3
+
+D ru h ý a n a ly tik ;P ro g r am a to r
+
+8
+
+Tra n s a k c n i a n a lyz a F 2
+
+10d
+
+2 4 .2.9 3
+
+9
+
+P ro g ra m o v á n í a te s to vá n í
+
+20d
+
+3 .3 .9 3
+
+10
+
+P ro g ra m o va n i F 1
+
+10d
+
+3 .3.9 3
+
+11
+
+P ro g ra m o va n i F 2
+
+8d
+
+1 0 .3.9 3
+
+P ro g ra m a to r
+
+12
+
+Te s to v a n i F 1
+
+5d
+
+1 7 .3 .9 3
+
+P rvn í a n a ly tik
+
+13
+
+Te s to v a n i F 2
+
+5d
+
+2 4 .3 .9 3
+
+3d
+
+3 1 .3.9 3
+
+D o k o n č o va c í p rá ce n a p ro je k tu
+
+23
+
+P rvn í a n aly tik
+
+4
+
+14
+
+M ay
+9 16
+
+P rvn í
+a n a ly tik ; P ro g ra m a to r
+P ro g ra m a to r
+
+D ru h ý a n aly tik
+
+15
+
+K o m p le ta c e v ys led k u
+
+2d
+
+3 1 .3.9 3
+
+P rvn í a n a ly tik
+
+16
+
+P re ze ntac e ap ře d á v á n í
+
+1d
+
+2 .4 .93
+
+2 .4
+
+29
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Vztahy mezi činnostmi (Task Relationship)
+
+Finish-to-start (FS)
+- činnost B nemůže začít, dokud činnost A neskončí
+
+Finish-to-finish (FF)
+- činnost B nemůže skončit, dokud neskončí činnost A
+
+A
+
+A
+B
+Start-to-start (SS)
+- činnost B nemůže začít, dokud není zahájena činnost A
+
+B
+Start-to-finish (SF)
+- činnost B nemůže skončit, dokud nezačne činnost A
+
+A
+
+A
+B
+
+B
+
+30
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Omezení jednotlivých úkolů - činností projektů
+
+Obecná:
+• as soon as possible (default)
+• as late as possible
+další:
+• finish no earlier than - činnost nesmí končit před nějakým datem
+• finish no later than - činnost nesmí končit po jistém datu
+• must finish on - činnost musí končit v jistém termínu
+• must start on - činnost musí začínat v jistém termínu
+• start no earlier than - činnost nesmí začínat před určeným datem.
+• start no later than - činnost nebude začínat po jistém datu
+
+31
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Critical Path Method
+Metoda kritické cesty pomáhá určit činnosti, které jsou kritické pro úspěšné dokončení
+projektu v rámci plánovaného časového harmonogramu. Začíná časovou analýzou trvání
+každé činnosti. Čas začátku události 1 je nula a časy začátku následujících událostí jsou
+určeny přičítáním časů trvání následných činností v síti až po konečnou událost.
+1:5
+
+4:8
+
+3
+
+6
+
+2
+0:0
+
+1
+
+1
+
+3:5
+
+4:7
+
+8:8
+
+10:10
+
+3
+
+5
+
+8
+
+9
+
+3
+4
+
+2
+
+1
+
+1
+3
+
+4:4
+4
+
+3
+
+7:7
+
+2
+
+1
+
+7
+32
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Odhady pracnosti projektu
+Delfská věštírna
+•
+•
+•
+
+•
+
+expertní odhad. Tato metoda patří do první kategorie přesnosti a používá se při zahájení
+projektu, kdy ještě není známa přesná vnitřní struktura výstupů projektu a rozsah je
+stanoven velmi přibližně.
+Odhad se provádí na úrovni celého projektu. Odhadnutou hodnotu celkové pracnosti je
+proto potřeba rozdělit mezi jednotlivé etapy. K tomu je třeba také definovat poměry, ve
+kterých se celková hodnota na jednotlivé etapy a fáze rozdělí.
+Odhad se provádí tak, že:
+– skupině expertů (zaměstnanců, kteří již v minulosti řídili nějaké projekty) je
+prezentován Projektový záměr: rozsah a další předpoklady
+– po zhodnocení všech předpokladů, sdělí každý expert svůj odhad pracnosti (v
+člověkodnech)
+– pokud se odhady příliš liší, znovu se diskutují předpoklady a provedou se nové
+odhady
+– postup se opakuje tak dlouho, dokud se odhady neliší o stanovenou míru (např. 25%)
+– z odhadů se vypočte průměr (aritmetický nebo vážený)
+Veškeré předpoklady a odhadnuté hodnoty je třeba dokumentovat. Jedině tak lze metodu
+využít jako základ pro další zpřesňování odhadů.
+33
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Odhady pracnosti projektu
+Analogie
+•
+•
+•
+
+•
+
+patří do první nebo druhé kategorie přesnosti, podle toho, jak přesné podklady jsou k dispozici.
+Používá se v úvodu projektu, pokud je již známa vnitřní struktura zadávaného systému.
+je třeba mít k dispozici srovnávací projekt, u kterého existují záznamy o pracnosti jednotlivých částí
+vytvářeného systému.
+Odhad se provádí na úrovni celého projektu. Odhadnutou hodnotu celkové pracnosti je třeba rozdělit
+mezi jednotlivé etapy a fáze na základě definovaných poměrů.
+
+Postup odhadování je založen na srovnávání rozsahu plánovaného projektu s rozsahem již
+realizovaného projektu. Srovnání může být založeno na srovnávání počtu úloh, počtu podporovaných
+agend, velikosti databáze či počtu požadovaných funkcí. Kromě velikosti nového a realizovaného
+projektu je známa i pracnost realizovaného projektu. Pracnost nového projektu se vypočte běžnou
+trojčlenkou. Pro zpřesnění odhadu je možno zohlednit např. i různou pracnost jednotlivých úloh či
+funkcí.
+
+34
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Odhady pracnosti projektu
+založené na objektech
+•
+•
+
+•
+
+Tuto metodu lze zařadit do druhé až třetí kategorie přesnosti podle zvolených
+objektů, na jejichž základě se odhad provádí.
+Výsledkem každé činnosti je výstup složený z určitých prvků, např. entit,
+objektů, procesů nebo programů. Pokud existují dlouhodobě vysledované
+průměrné hodnoty pracnosti jednoho prvku, lze z odhadu počtu prvků, jako
+výsledku určité činnosti v projektu, odhadnout celkovou pracnost projektu.
+Odhad se provádí na úrovni jednotlivých výstupů a k jejich vytvoření
+naplánovaných činností. Celkovou pracnost projektu získáme sečtením
+pracností všech naplánovaných činností
+
+35
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Odhady pracnosti projektu
+metoda FUNCTION POINTS ANALYSIS - FPA
+•
+•
+•
+
+Tato metoda patří do třetí kategorie přesnosti.
+Lze ji uplatnit na konci detailního návrhu, kdy jsou již specifikovány transakce v budovaném systému a je jasná struktura a
+obsah databáze.
+vznikla v roce 1979 (IBM, A. Albrecht)
+
+•
+
+Metoda standardizovaná v rámci ISO
+–
+–
+–
+
+ISO/IEC 24570:2005 Software engineering -- NESMA functional size measurement method version 2.1 -- Definitions and counting
+guidelines for the application of Function Point Analysis
+ISO/IEC 20968:2002 Software engineering -- Mk II Function Point Analysis -- Counting Practices Manual
+ISO/IEC 20926:2009 Software and systems engineering -- Software measurement -- IFPUG functional size measurement method 2009
+
+•
+
+Metoda se skládá ze dvou základních kroků.
+– specifikace složitosti systému.
+– převod tzv. funkčních bodů definujících složitost systému na člověkodny.
+
+•
+
+Odhad se provádí na úrovni celého projektu (výstupů projektu). Odhadnutou hodnotu celkové pracnosti třeba rozdělit mezi
+jednotlivé etapy, fáze a činnosti na základě definice poměrů, ve kterých se celková hodnota na jednotlivé etapy, fáze a
+činnosti rozpustí.
+
+•
+
+Postup:
+– v prvním kroku se hodnotí 5 typů funkcí: vstupní transakce, dotazy, výstupní transakce, externí vazby a logické
+datové soubory. Každý typ funkce je buď jednoduchý, průměrný nebo složitý. Pro hodnocení jsou dány tzv. matice
+složitosti. Každému prvku je podle složitosti přiřazen určitý váhový počet bodů. Celkový počet bodů je nazýván
+součtem tzv. neupravených funkčních bodů
+– ve druhém kroku se zjišťují hodnoty "opravných faktorů". Tyto faktory charakterizují prostředí, ve kterém je projekt
+realizován, např. distribuovanost systému, interaktivita dialogů apod. Na jejich základě je vypočítán "upravující
+koeficient", kterým se neupravené funkční body vynásobí
+– vypočítané upravené funkční body se pak podle koeficientu produktivity převedou na pracnost. Jedné člověkohodině
+odpovídá určitý počet bodů.
+
+36
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Odhady pracnosti projektu
+metoda Constructive Cost Model - COCOMO II
+•
+•
+•
+•
+
+Tato metoda patří do třetí kategorie přesnosti. Umožňuje odhadovat pracnost, náklady vyvíjeného výstupu
+projektu, dobu vývoje.
+1981, B. Boehm, úpravy provedeny na konci 90. let, v roce 2000 publikována COCOMO II, vychází z
+empirických dat z řady vývojářských projektů.
+odkaz na stránky Center for Systems and Software Engineering
+COCOMO 81
+–
+
+rozlišuje tři kategorie projektů:
+•
+•
+•
+
+–
+–
+
+•
+
+"Organic projects" - malé týmy s dobrou zkušeností, dobré porozumění požadavkům, minimální potřeba nových algoritmů, méně
+striktní požadavky uživatelů
+"Semi-detached projects" - střední velikost, dobrá zkušenost týmu, střední potřeba nových algoritmů, tlak na termín, omezující
+pravidla uživ. rozhraní
+"Embedded projects" - všechny typy velikosti týmu, silná omezení ze strany technologie, vysoké požadavky na použití nových
+algoritmů, architektury, vysoký tlak na základní parametry projektu.
+
+Vypočtené hodnoty se upravují řadou kooeficientů a korekčních faktorů SW produktu (složitost, velikost databáze,
+spolehlivost), HW vlastností (např. využití paměti, disku), vývojového týmu (poměřují se např. schopnosti v analýze,
+programování), vlastnosti projektu (např. typy nástrojů, moderní metody)
+následně se určí úsilí a vypočte doba vývoje
+
+COCOMO II
+–
+
+pracuje se třemi dílčími modely, které odpovídají úrovni upřesnění znalostí o vyvíjeném systému, které používá místo
+3 kategorií projektů:
+•
+•
+•
+
+–
+
+APM (Application Composition Model)
+EDM (Early Design Model)
+PAM (Post Architecture Model)
+
+používá nové upravující faktory: znovupoužitelnost, modularitu sw, souběžnou úpravu dokumentace při vývoji,
+složitost a spolehlivost produktu, proměnlivost (virtuálních strojů, hw platformy), personální schopnosti a zkušenosti,
+personální kontinuitu na produktu projektu, zkušenost s platformou, zkušenost s vývojovým prostředím, bezpečnost,
+distribuovanost týmu
+
+37
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Odhady pracnosti projektu
+metoda USE CASE POINTS - UCP
+•
+•
+•
+
+Tato metoda patří do třetí kategorie přesnosti. Lze ji uplatnit při znalostech na úrovni úvodní studie, nebo detailního návrhu, kdy
+jsou již specifikovány use case modely budovaného systému.
+1993, G. Karner - rozvinul metody COCOMO a FPA pro objektově vyvíjené systémy
+odkazy
+– http://www.codeproject.com/KB/architecture/usecasep.aspx
+–
+
+•
+
+diplomová práce VŠE, Bc. M. Pokorný: Metody pro odhady náročnosti pracnosti při plánování projektů, 2009.
+
+Metoda vychází z modelů "případů užití" - use case (viz 4IT215) a rozlišuje několik základních kroků.
+– určení neupraveného počtu bodů (Unadjusted Use Case Points - UUCP) vypočtené ze součtu vážených počtů aktérů a
+vážených počtů činností uvedených v use case modelech (3 kategorie složitosti); např. aktéři se dělí na 3 kategorie
+"Jednoduchou" - reprezentuje další systém s definovaným API, "Průměrnou" - Aktér je systém komunikující
+prostřednictvím protokolu, např. TCP/IP, "Složitou" - Aktér je člověk, úrovni odpovídají váhy 1 až 3. Počty v jednotlivých
+kategoriích se vynásobí váhou a sečtou.
+– určení a výpočet technických faktorů (Technical Complexity Factor - TCF), v jednotlivých vážených faktorech (např.
+distribuovanost, výkonnost, přenositelnost, znovupožitelnost kódu, snadnost změn) se posuzuje míra vlivu faktoru
+budovaným systémem - pásmové hodnocení 0-5 každého z faktorů, pro určení hodnot se vliv vynásobí váhou faktoru a
+spočte celkový TCF = (0,6 * (0,01 *celková hodnota Tfakorů)
+– určení a výpočet faktorů prostředí (Environment Complexity Factor - ECF), v jednotlivých vážených faktorech (např.
+znalost UML, znalost oblasti, práce na částečný úvazek, znalost objektově orientovaného přístupu, motivace pracovníků)
+se opět pásmově (0-5) hodnotí míra vlivu na budovaný systém, pro určení hodnot se vliv vynásobí váhou faktoru a spočte
+celkový ECF = (1,4 * (- 0,03 *celková hodnota Efakorů)
+– určení faktoru produktivity (Productivity Factor - PF), počtu člověkohodin připadajících na jeden vypočtený bod.
+Vychází se ze zkušeností z minulých projektů. Expertní odhad je mezi 15 až 30 člověkohodinami na jeden bod.
+– Celkový výpočet (Use Case Points - UCP)
+
+UCP = TCF * ECF * UUCP *PF
+–
+
+UCP udává celkový počet člověkohodin.
+
+38
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Doporučený způsob tvorby odhadů
+ Doba trvání
+ Odhad doby trvání etap
+ Odhad doby trvání projektu
+
+ Pracnost
+ Odhady pracnosti na tvorbě výstupů
+ Odhad pracnosti nesouvisející s výstupy
+
+ Náklady
+ Odhad personálních nákladů
+ Odhad nepersonálních nákladů
+
+ Rezervy projektu
+ Přístup k odhadům a metoda PERT
+39
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Základní struktura financování projektu
+Cena projektu – cena kontraktu (z projektového záměru)
+Částka pro projekt
+Částka pro směrný plán
+Rozpočty
+etap
+
+REŽIE
+
+ZISK
+
+Rezerva
+
+Společné
+výdaje
+
+40
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Rezervy v projektu
+•
+•
+•
+
+•
+
+•
+
+Průběh projektu nejsme schopni odhadnout či předvídat se stoprocentní spolehlivostí.
+Veškeré odhady jsou tak zatíženy určitou mírou neurčitosti.
+Odchylka skutečného průběhu projektu od plánovaného průběhu může mít za následek
+– zvýšený objem práce,
+– zvýšené náklady
+– nebo delší průběh, než bylo plánováno.
+Rozlišujeme následující rezervy:
+– Rezerva práce.
+– Časová rezerva.
+– Finanční rezerva – tato rezerva se pak může dále rozpadat dle jednotlivých druhů nákladů:
+• Rezerva personálních nákladů.
+• Rezerva nákladů na investice.
+• Rezerva nákladů na materiál.
+• Rezerva nákladů na nakupované služby.
+• Rezerva ostatních nákladů.
+Zatímco čerpání rezervy personálních nákladů bude zpravidla souviset s čerpáním rezervy práce, resp.
+časové rezervy, čerpání ostatních druhů finanční rezervy nemusí být závislé na tom, zda je vynakládána
+nějaká práce. Např. čerpání rezervy nákladů na investice nebo rezervy nákladů na materiál může být
+zapříčiněno potřebou pokrýt zvýšení těchto nákladů dané ku příkladu nepříznivým vývojem kurzů měn.
+41
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+

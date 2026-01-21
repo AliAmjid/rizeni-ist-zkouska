@@ -1,0 +1,907 @@
+Vodopádové vs. Agilní
+
+projektové řízení
+
+03.12.2025 | Projektové řízení | FIG | David Žid
+
+Co je nového ve Škodovce
+
+2
+
+03.12.2025 | Projektové řízení | FIG | David Žid.
+
+Škoda Elroq (2025)
+
+Závod společnosti Škoda Auto v Mladé Boleslavi opustilo od
+zahájení sériové výroby na začátku letošního roku již
+100 000.
+Plně elektrické kompaktní SUV Elroq. Jubilejním vozidlem se
+stal Elroq RS v zelené barvě Mamba.
+(28.11.2025)
+
+3
+
+03.12.2025 | Projektové řízení | FIG | David Žid.
+
+2026
+
+Škoda Epiq (2026)
+Délka 4,1 m, dojezd na jedno nabití přes 400 km a zavazadlový
+prostor o objemu až 490 l a cenou od 25 000 Eur
+
+4
+
+03.12.2025 | Projektové řízení | FIG | David Žid.
+
+Škoda Vision O (2030+)
+5
+
+03.12.2025 | Projektové řízení | FIG | David Žid.
+
+Projektové řízení
+
+Příprava projektu
+
+Kick-off projektu
+
+Realizace, vývoj
+
+Provoz
+
+Příprava projektu
+Jaké otázky si položit?
+
+1. Kolik na to máme peněz?
+2. Kolik na to máme času?
+3. Jaké je zadání?
+1.
+2.
+3.
+4.
+5.
+6.
+
+Jaký problém se snažíme vyřešit?
+Co je naším cílem?
+Jak to budeme dodávat / vyvíjet?
+Jaká je určující proměnná?
+Kdo jsou naši zákazníci, stakeholdeři
+Co je výsledným produktem?
+
+Co dodá projektový manažer na konci projektu?
+▪
+▪
+▪
+▪
+▪
+▪
+▪
+▪
+▪
+▪
+
+Business case
+Problem statement - Analýzu možných řešení a vyhodnocení
+Stakeholder analýzu
+Technické zadání
+Zajištení dodavatelů – vývoj i následný provoz
+Projektová dokumentace (diagramy, zabezpečení, architektura řešení…)
+Procesní zajištění životního cyklu řešení (např. deployment na různé trhy, zásobování…)
+Zajištění kvality - Výsledky testování řešení, certifikace, zkoušky
+Akceptace se zákazníkem, proškolení uživatelů
+Dohled „Hypercare“ po spuštění do provozu
+
+Projekt a jeho životní cyklus
+
+Příprava projektu
+
+Kick-off projektu
+
+Realizace, vývoj
+
+Ukončení
+
+Zahájení projektu
+Jaké otázky si položit?
+
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+
+Kolik na to máme peněz?
+Kolik na to máme času?
+Jaký problém se snažíme vyřešit?
+Co je naším cílem?
+Jak to budeme dodávat / vyvíjet?
+Jaká je určující proměnná?
+Kdo jsou naši zákazníci, stakeholdeři
+Co je výsledným produktem?
+
++
+1.
+2.
+3.
+4.
+5.
+
+Jak vypadá náš tým?
+Jak se budeme v rámci týmu organizovat?
+Kdo bude prioritizovat naší práci?
+Kdy, jak a komu budeme ukazovat výsledky?
+Jak poznáme, že je něco hotové?
+
+Složité problémy,
+Ale jednotlivé části lze
+popsat a „poskládat“
+
+Části jsou vzájemně
+provázané a nelze
+dobře predikovat
+ani plánovat
+
+Proces PEP – Vývoj vozu
+„Market entry“
+1.Vůz u zákazníka
+(+3 měsíce)
+
+„Design Freeze“
+(-30 měsíců)
+
+← Týdny →
+← Měsíce →
+
+„Start projektu“
+(4-5 let nazpět)
+
+„Nultá série“
+(-5 měsíců)
+
+„Den D“
+Začátek výroby
+
+Rozděleno na 7 projektových oblastí
+Každá oblast má desítky dalších milníků
+12
+
+03.12.2025 | Projektové řízení | FIG | David Žid.
+
+Jak to budeme dodávat?
+Tradiční (waterfall) přístup
+
+A jak se liší řízení IT projektů od tradičních (waterfall) projektů?
+
+Scrum Values
+
+Agility is…
+
+1.
+2.
+3.
+4.
+5.
+
+1.
+2.
+3.
+4.
+5.
+
+Courage
+Focus
+Commitment
+Respect
+Openness
+
+Adaptive with fast-feedback
+Incremental instead „all at once“
+Based on close collaboration
+Highly disciplined
+Transparent & Prioritized
+Agile Manifesto
+1.
+2.
+3.
+4.
+
+Individuals and interactions over processes and tools
+Working software over comprehensive documentation
+Customer collaboration over contract negotiation
+Responding to change over following a plan
+https://scrumguides.org/scrum-guide.html
+
+https://scrumguides.org/scrum-guide.html
+
+Agilní a Waterfall přístup
+Charakteristika
+
+Waterfall
+
+Agile
+
+1. Tržní prostředí
+
+▪ Tržní prostředí je stabilní a předvídatelné.
+
+▪ Potřeby zákazníků a možnosti jejich řešení se často
+mění.
+
+2. Zapojení zákazníka
+
+▪ Požadavky jsou jasné již na začátku a zůstanou
+neměnné. Zákazníci nejsou dostupní pro
+konstantní spolupráci.
+
+▪ Úzká spolupráce a rychlé smyčky zpětné vazby jsou
+realizovatelné. Zákazníci vědí tím lépe, co chtějí, čím
+dále je implementace procesu.
+
+3. Typ inovace
+
+▪ Podobné úkoly již byly řešeny v minulosti a
+inovátoři věří, že řešení jsou jasná. Detailní
+specifikace a plány mohou být předpověděny s
+velkou přesností a měli bychom se jich držet.
+Problémy jsou řešitelné sekvenčně ve funkčních
+silech.
+
+▪ Problémy jsou komplexní, řešení neznámá a rozsah není
+jasně definován. Specifikace produktu se mohou měnit.
+Kreativita a originalita řešení a čas spuštění na trh jsou
+důležité. Spolupráce mezi různými disciplínami může
+být přínosná.
+
+4. Modularita práce
+
+▪ Zákazníci nemohou začít testovat části produktu,
+dokud není hotova i poslední součást. Změny na
+poslední chvíli jsou velice drahé, nebo dokonce
+nemožné.
+
+▪ Vývojové inkrementy mají pro zákazníka hodnotu a
+uživatelé je mohou používat. Práce může být rozdělena
+a vykonávána v rychlých iterativních cyklech. Změny na
+poslední chvíli jsou řiditelné a akceptovatelné.
+
+5. Dopad chyb během vývoje
+
+▪ Mohou mít zásadně negativní vliv na rozpočet
+projektu.
+
+▪ Poskytují hodnotnou zpětnou vazbu a poučení.
+
+Agilní a Waterfall přístup
+Spíše tradičně
+▪ Hardwarové díly (kola, volant, sedačky)
+▪ Velmi drahé a obtížně měnitelné komponenty (např.
+kapota vozu – drahé lisování)
+▪ Výrobní a logistické systémy
+▪ Elektroinstalace a stavby
+
+Spíše agilně
+▪
+▪
+▪
+▪
+▪
+
+Softwarové komponenty vozu (změna je levná)
+Mobilní a konektivní aplikace
+Dealerské a zákaznické weby
+Infotainment vozů (chytré rádio)
+Designové komponenty – feedback od zákazníků
+
+Dobrý projektový manažer
+nejdříve zjišťuje v jakém prostředí
+se bude projekt realizovat a až
+poté zvolí vhodnou metodu řízení
+
+Rozdělení podle typů kontraktů
+Aneb – jak to budeme dodávat (a platit)
+
+FTFP
+Fix time - Fix price
+
+17
+
+03.12.2025 | Projektové řízení | FIG | David Žid.
+
+T&M
+Time & materials
+
+Vím co chci a záměr
+umím velmi dobře a
+detailně popsat nebo
+opakuji již existující a
+hotové projekty
+
+FTFP vs TM
+
+Vím, jakým směrem
+chci směřovat, ale
+nevím na co „cestou“
+narazíme
+
+Charakteristika
+
+Fix Time - Fix Price - Waterfall
+
+Time and Materials - Agile
+
+1. Tržní prostředí
+
+▪ Tržní prostředí je stabilní a předvídatelné.
+
+▪ Potřeby zákazníků a možnosti jejich řešení se často
+mění.
+
+2. Zapojení zákazníka
+
+▪ Požadavky jsou jasné již na začátku a zůstanou
+neměnné. Zákazníci nejsou dostupní pro
+konstantní spolupráci.
+
+▪ Úzká spolupráce a rychlé smyčky zpětné vazby jsou
+realizovatelné. Zákazníci vědí tím lépe, co chtějí, čím
+dále je implementace procesu.
+
+3. Typ inovace
+
+▪ Podobné úkoly již byly řešeny v minulosti a
+inovátoři věří, že řešení jsou jasná. Detailní
+specifikace a plány mohou být předpověděny s
+velkou přesností a měli bychom se jich držet.
+Problémy jsou řešitelné sekvenčně ve funkčních
+silech.
+
+▪ Problémy jsou komplexní, řešení neznámá a rozsah není
+jasně definován. Specifikace produktu se mohou měnit.
+Kreativita a originalita řešení a čas spuštění na trh jsou
+důležité. Spolupráce mezi různými disciplínami může
+být přínosná.
+
+4. Modularita práce
+
+▪ Zákazníci nemohou začít testovat části produktu,
+dokud není hotova i poslední součást. Změny na
+poslední chvíli jsou velice drahé, nebo dokonce
+nemožné.
+
+▪ Vývojové inkrementy mají pro zákazníka hodnotu a
+uživatelé je mohou používat. Práce může být rozdělena
+a vykonávána v rychlých iterativních cyklech. Změny na
+poslední chvíli jsou řiditelné a akceptovatelné.
+
+5. Dopad chyb během vývoje
+
+▪ Mohou mít zásadně negativní vliv na rozpočet
+projektu.
+
+▪ Poskytují hodnotnou zpětnou vazbu a poučení.
+
+Role na projektu
+Business Analytik
+
+Project Manager
+Architect
+
+Key User
+
+Product Owner
+
+Developer
+UX/UI Designer
+
+19
+
+03.12.2025 | Projektové řízení | FIG | David Žid.
+
+Test Manager
+
+Agilní řízení
+
+20
+
+03.12.2025 | Projektové řízení | FIG | David Žid.
+
+Agilní týmy a Scrum
+
+Zahajování projektů
+Od projektové uvažování k Produktovému uvažování
+
+1. Define Product Vision
+
+2. Refine into User Stories
+
+4. Implement best practices
+of servant leadership
+
+3. Prioritize & Remove „wastes“
+
+Zahajování
+projektů
+ukázka využití
+Miro Board
+40+ týmů
+900+
+onboardovaných
+uživatelů
+
+Jak AI pomáhá při řízení projektů?
+
+24
+
+AI Agenti
+
+Automatizované
+zakládání úkolů z mailů a
+jiných zdrojů
+
+AI Research
+
+Analýza průzkumů a
+zpětné vazby od
+uživatelů
+
+Generative AI
+
+Kickoff meeting →
+Generování prototypů
+aplikace nebo webu
+
+03.12.2025 | Projektové řízení | FIG | David Žid.
+
+Podpora ve facilitaci a
+shrnutí workshopů,
+generování zápisů a
+úkolů
+
+Projekt a jeho životní cyklus
+
+Příprava projektu
+
+Zahájení projektu
+
+Realizace, vývoj
+
+Ukončení
+
+Realizace projektu
+Jaké otázky si položit?
+
++
+1.
+2.
+3.
+4.
+5.
+
+1. Kolik na to máme peněz?
+2. Kolik na to máme času?
+3. Jaký problém se snažíme vyřešit?
+4. Co je naším cílem?
+5. Jak to budeme dodávat / vyvíjet?
+6. Jaká je určující proměnná?
+7. Kdo jsou naši zákazníci, stakeholdeři
+8. Co je výsledným produktem?
+9. Jak vypadá náš tým?
+10. Jak se budeme v rámci týmu organizovat?
+11. Kdo bude prioritizovat naší práci?
+12. Kdy, jak a komu budeme ukazovat výsledky?
+13. Jak poznáme, že je něco hotové?
+
+Kde teď nacházíme a jak rychle postupujeme?
+Co už můžeme ukázat našim zákazníkům?
+Máme zrevidované priority?
+Máme uklizeno v backlogu?
+Jaký je plán na nadcházející dny a týdny?
+
+Příklad – změna firemní kultury a kolaborace
+Kick-off novéhpo projektu
+
+27
+
+03.12.2025 | Projektové řízení | FIG | David Žid.
+
+Příklad – změna firemní kultury a kolaborace
+2. schůzka – Sprint planning v JIRA
+
+28
+
+03.12.2025 | Projektové řízení | FIG | David Žid.
+
+Example - MVP
+A po pár sprintech
+
+29
+
+03.12.2025 | Projektové řízení | FIG | David Žid.
+
+Projekt a jeho životní cyklus
+
+Příprava projektu
+
+Zahájení projektu
+
+Realizace, vývoj
+
+Ukončení
+
+Lesson‘s learned
+Projekt Wallbox
+Co dodá projektový manažer na konci projektu?
+
+▪
+▪
+▪
+▪
+▪
+▪
+▪
+▪
+▪
+▪
+
+Business case
+Problem statement - Analýzu možných
+řešení a vyhodnocení
+Stakeholder analýzu
+Technické zadání
+Zajištení dodavatelů – vývoj i následný
+provoz
+Projektová dokumentace (diagramy,
+zabezpečení, architektura řešení…)
+Procesní zajištění životního cyklu řešení
+(např. deployment na různé trhy,
+zásobování…)
+Zajištění kvality - Výsledky testování
+řešení, certifikace, zkoušky
+Akceptace se zákazníkem, proškolení
+uživatelů
+Dohled „Hypercare“ po spuštění do
+provozu
+
+Projekt digitalizace stavebního řízení
+
+Prince2 + ITIL jako základ pro projektovou metodiku ve Škoda Auto
+
+32
+
+03.12.2025 | Projektové řízení | FIG | David Žid.
+
+Framework overview
+1) Framework Big picture
+IT PEP
+
+PLAN
+
+BUILD
+
+RUN
+
+ANALYSIS > DEVELOPMENT > TEST > DEPLOY
+
+DEMAND
+
+Project
+
+EOL
+
+PROJECT DELIVERY
+
+INITIATION
+
+STABILISATION
+
+AMS
+
+ANYTIME
+
+SWITCH
+
+YEARLY
+
+QUALITY GATE
+
+APPROVAL
+
+?
+
+QUALITY GATE
+
+SPRINT 1 | SPRINT 2 | SPRINT 3 … SPRINT N
+
+EOL
+Product
+
+PRODUCT
+DISCOVERY
+
+PRODUCT DEVELOPMENT
+
+LONG TERM - DEVOPS
+
+33
+
+03.12.2025 | Projektové řízení | FIG | David Žid.
+
+Framework overview
+1) Framework Big picture
+PLAN
+
+BUILD
+
+INITIATION
+
+SC
+BC
+
+IDEA
+
+PB
+
+APPROVAL
+
+?
+
+RfP
+
+PROJECT DELIVERY
+
+EOL
+
+4
+
+SC
+
+STABILISATION
+
+TS
+
+SPRINT 1 | SPRINT 2 | SPRINT 3 … SPRINT N
+
+QUALITY GATE
+
+ITS
+CŠ
+
+QG
+
+3
+
+SC
+
+AMS
+
+UAT
+
+ANYTIME
+
+DEMAND
+
+QG
+
+ANALYSIS > DEVELOPMENT > TEST > DEPLOY
+
+2
+
+1
+
+SWITCH
+
+QG
+
+QG
+Project
+
+RUN
+
+(V)AD
+
+YEARLY
+
+RfP
+
+QUALITY GATE
+
+IT PEP
+
+EOL
+Product
+
+PRODUCT
+DISCOVERY
+
+PRODUCT DEVELOPMENT
+
+LONG TERM - DEVOPS
+Framework
+overview
+
+Quality Gate
+Transition Meeting
+
+34
+
+Tools & Related
+processes
+
+Mandatory Artefact
+for Approval
+
+03.12.2025 | Projektové řízení | FIG | David Žid.
+
+Roles &
+Organisation
+
+Gremium
+Approval
+
+Steering
+Committee
+
+Quality gates
+
+Document
+templates
+
+Glossary
+
+Support
+
+Framework overview
+2) Tool chain
+IT PEP
+
+PLAN
+
+BUILD
+
+RUN
+
+ANALYSIS > DEVELOPMENT > TEST > DEPLOY
+
+DEMAND
+
+Project
+
+EOL
+
+PROJECT DELIVERY
+
+INITIATION
+
+STABILISATION
+
+AMS
+
+ANYTIME
+
+SWITCH
+
+YEARLY
+
+QUALITY GATE
+
+APPROVAL
+
+?
+
+QUALITY GATE
+
+SPRINT 1 | SPRINT 2 | SPRINT 3 … SPRINT N
+
+EOL
+Product
+
+PRODUCT
+DISCOVERY
+
+PRODUCT DEVELOPMENT
+
+LONG TERM - DEVOPS
+
+Project Management
+▪
+▪
+▪
+▪
+
+35
+
+Evidence of Demands + Projects
+Regular project management activities
+Project Portfolio Management
+Automation of mandatory IT PEP tasks
+
+03.12.2025 | Projektové řízení | FIG | David Žid.
+
+Documentation
+▪ Repository of technical specifications (PH)
+▪ Automated approvals
+
+Application Management
+▪ Database of applications & technologies
+▪ Application lifecycle management
+▪ Database of capabilities
+
+Škálování agilních týmů
+
+Large Scale Scrum (LeSS)
+http://Less.works
+
+Příklady:
+MyŠkoda platform
+Web aplikace v infotainmentu
+
+Spotify Model
+https://www.atlassian.com/agile/agile-atscale/spotify
+
+Scaled Agile Framework
+(SAFe)
+scaledagileframework.com/
+
+Příklad:
+Oblast produktů
+Digital Sales & Marketing
+VW CARIAD –
+SW Development
+For VW Group
+
+Desatero dobrého projekťáka
+1.
+
+Používá selský rozum a uvažuje pragmaticky
+
+2.
+
+Klade pravidelně jednoduché otázky
+
+3.
+
+Zná svou roli i roli ostatních členů týmu
+
+4.
+
+Obratně kombinuje vhodné metodiky projektové řízení
+
+5.
+
+Ví, že změny přijdou a je na ně patřičně připraven
+
+6.
+
+Používá nástroje, které mu pomáhají pracovat efektivně
+
+7.
+
+Pracuje systematicky a ví, že méně je někdy více
+
+8.
+
+Úspěchy chutnají nejlépe s celým týmem
+
+9.
+
+Z chyb se snaží poučit a neopakovat je
+
+10. Bere věci s nadhledem
+
+Nezapomeňte
+ohodnotit přednášku ☺
+Ing. David Žid
+Project Coordinator
+David.Zid2@skoda-auto.cz
+
+KARIÉRA VE ŠKODA AUTO
+Nabídka pozic, stáží i závěrečných prací
+
+38
+
+03.12.2025 | Projektové řízení | FIG | David Žid.
+
+

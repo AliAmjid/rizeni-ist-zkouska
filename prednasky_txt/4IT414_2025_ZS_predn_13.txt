@@ -1,0 +1,1576 @@
+4IT414 Řízení projektů IS/ICT
+
+Třináctá přednáška
+• Projektová kancelář.
+• Pojetí řízení projektů jako služby.
+• Řízení znalostí
+• Sociální a psychologické dimenze řízení projektů
+IS/ICT
+• Současnost v projektovém řízení
+• Rekapitulace přednášených témat ve vztahu ke
+zkoušce.
+• Zamyšlení nad výukou projektového řízení
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Program přednášek
+Týden
+1.
+2.
+
+Datum
+
+Program
+
+Základní pojmy, vlastnosti projektu, vztah k IS/ICT. Vznik projektu. Informační strategie,
+životní cyklus projektu. Příprava projektu.
+Role v projektu a řídící komise. Naplánování projektu – zahájení. Naplánování projektu a
+24.09.2025
+techniky - zahájení
+17.09.2025
+
+3.
+
+01.10.2025 Naplánování projektu a techniky. Automatizované nástroje.
+
+4.
+
+08.10.2025
+
+5.
+
+15.10.2025 Provedení projektu. Ukončení projektu. Metodiky řízení projektů - zahájení
+
+6.
+
+22.10.2025 Metodiky řízení projektů - přehled. Implementace metodiky a nástrojů pro řízení projektů.
+
+7.
+
+29.10.2025 Trendy v projektovém řízení – externí přednáška – povinná účast
+
+8.
+
+05.11.2025 Inovační týden – neprobíhá standardní rozvrhovaná výuka
+
+9.
+
+11.
+
+12.11.2025 Metodika PRINCE2 – externí přednáška – povinná účast.
+Řízení projektů typu příprava nabídky v nadnárodní společnosti – externí přednáška
+19.11.2025
+– povinná účast.
+26.11.2025 Agilní řízení projektů – externí přednáška – povinná účast
+
+12.
+
+03.12.2025 Řízení komplexních projektů ŠA – externí přednáška – povinná účast.
+
+13.
+
+10.12.2025
+
+10.
+
+Chlapek, D.: 4IT218 Databáze
+
+Kritické faktory a rizika v projektu. Teorie omezení a kritický řetěz v podmínkách řízení
+projektů.
+
+Projektová kancelář. Pojetí řízení projektů jako služby. Správa a řízení znalostí. Sociální a
+psychologické dimenze řízení projektů IS/ICT. Současnost v projektovém řízení.
+
+Projektová kancelář
+
+3
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Program a portfolio projektů
+Program je definován jako
+• skupina věcně souvisejících, společně řízených, projektů, směřujících k dosažení cíle programu
+[IPMA]
+• skupina souvisejících projektů koordinovaně řízených za účelem dosahování přínosů, kterých by
+nebylo možné dosáhnout, pokud by projekty byl řízeny individuálně. Programy mohou
+obsahovat i činnosti, které nejsou součástí žádného z projektů do programu zařazených. [PMI]
+Program management je chápán jako
+• centralizované a koordinované řízení programu za účelem dosažení strategických cílů a efektů
+[PMI]
+Portfolio
+• množina projektů nebo programů nebo dalších činností, které jsou seskupeny pro usnadnění
+efektivního řízení řešení strategických cílů. Projekty nebo programy seskupené do portfolia
+nemusí být nutně vzájemně závislé či přímo provázané. [PMI]
+Portfolio management
+• centralizované řízení jednoho nebo více portfolií, které zahrnuje identifikaci, prioritizaci,
+správu, řízení a sledování projektů a programů a dalších souvisejících činností za účelem
+dosažení strategických cílů. [PMI]
+4
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Současnost v oblasti řízení projektů IS/ICT
+Projektové kanceláře (PMO)
+Nejrozšířenější aktivity PMO (dle PMI)
+o informování vedení o stavu projektů (83%),
+o vývoj a implementace metodik řízení projektů (76 %),
+o sledování a řízení projektů (65%),
+o zvyšování dovedností v oblasti řízení projektů , včetně
+školení (65%),
+o implementace a provozování informačního systému pro
+řízení projektů (60%),
+o poskytování konzultací pro vrcholové vedení (60%),
+o koordinace projektů (59%),
+o návrh a údržba základního reportu o stavu projektu (58%),
+o rozšiřování projektového řízení v organizaci (55%),
+o sledování a řízení výkonnosti projektové kanceláře (50 %),
+o účast na strategickém plánování (49%).
+5
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Projektové kanceláře (PMO)
+shrnutí aktuální situace
+•
+•
+
+•
+
+řada organizací nemá zavedenu žádnou projektovou kancelář,
+projektová kancelář, pokud je zřízena, nemusí mít má na starosti všechny projekty v dané
+firmě,
+v jedné organizaci může existovat více projektových kanceláří,
+
+• v projektové kanceláři mohou (ale nemusí) být zařazení všichni více vedoucí projektů,
+• v projektové kanceláři nemusí být zařazen ani jeden vedoucí projektu
+Existují dva zcela opačné přístupy k náplni a kompetencím projektové kanceláře.
+
+Identifikované příčiny odchylek ve velikostech projektových kanceláří:
+o velikost projektů,
+o počet projektů,
+o celkové množství funkcí, které má projektová kancelář vykonávat,
+o velikost organizace.
+Kdo řídí projekty, když není zřízena PMO:
+• zaměstnanci organizace, kteří jsou pověřeni (mimo své ostatní povinnosti) i řízením IT
+projektů,
+• specializovaní IT projektoví manažeři – většinou na kontrakt.
+6
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Role v koordinaci projektů IS/ICT
+
+7
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Koordinace projektů
+
+Tým koordinace projektů IS/IT
+
+Hlavní
+koordinátor projektů
+
+Řídící komise projektu
+
+Zástupce
+sponzora
+
+Zástupce
+sponzora
+
+člen týmu
+
+člen týmu
+
+vedoucí
+týmu 2
+člen týmu
+člen týmu
+
+vedoucí
+týmu n
+
+Tým řízení
+změn
+
+Tým kvality
+
+Tým
+akceptace
+
+Vedoucí
+projektu
+Vedení
+projektu
+
+vedoucí
+týmu 1
+
+člen týmu
+
+člen týmu
+
+člen týmu
+
+člen týmu
+
+člen týmu
+člen týmu
+
+...
+
+člen týmu
+
+Uživatelé
+
+Uživatelé
+
+člen týmu
+
+Vedoucí
+etapy
+
+Řešitelé
+
+Tým řízení
+změn
+
+vedoucí
+týmu 1
+
+Sekretář
+projektu
+
+Zástupce
+dodavatele
+
+Zástupce
+uživatele
+
+člen týmu
+
+Sekretář
+projektu
+Vedoucí
+etapy
+
+vedoucí
+týmu 2
+člen týmu
+člen týmu
+
+Tým
+akceptace
+
+Zástupce
+dodavatele
+
+Vedoucí
+projektu
+Vedení
+projektu
+
+Správce
+metodiky ŘaKP
+
+Řídící komise projektu
+
+Zástupce
+uživatele
+
+Tým kvality
+
+Technický
+koordinátor projektů
+
+Řešitelé
+
+koordinátor
+skupiny projektů
+
+vedoucí
+týmu n
+člen týmu
+člen týmu
+
+člen týmu
+člen týmu
+
+člen týmu
+
+8
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Hlavní koordinátor projektů
+• zodpovídá za soulad schvalovaných a řešených projektů s
+informační strategií organizace
+• řídí práci týmu koordinace projektů IS/ICT
+• posuzuje vypracované projektové záměry a rozhoduje o
+jejich předání ke schválení zástupci sponzora
+• zodpovídá za správu portfolia projektů
+• Pozn.: pokud není role ustavena, tak vykonává CIO.
+
+9
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Koordinátor skupiny projektů
+(program manažer)
+• zodpovídá za vypracování a dodržování smluv pro jím
+koordinované projekty
+• sleduje a zajišťuje dodržování vazeb mezi jemu svěřenými
+projektu
+• podílí se na závěrečném zhodnocení projektu
+• provádí posouzení projektových záměrů a jejich předání
+hlavnímu koordinátorovi projektů
+• schvaluje návrhy na vedoucí projektu (etap)
+• připravuje se sponzorem složení řídící komise projektů
+• sleduje projekt v jeho základních parametrech
+10
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Technický koordinátor
+• definuje technické standardy
+• v průběhu projektu dohlíží a kontroluje, aby byly
+správně aplikovány všechny standardy a postupy
+související s technickou stránkou řešení projektů
+• dohlíží na to, aby technické řešení navrhované v
+projektu odpovídalo technické architektuře stanovené
+sponzorem
+• schvaluje dokončení průběžného nebo závěrečného
+hodnocení etapy
+• schvaluje výsledek jednání k uzavření projektu
+
+11
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Správce metodiky ŘaKP
+• provádí zapracování obecných poznatků z realizovaných
+projektů do příslušných standardů řídícího postupu i
+jednotlivých věcných postupů
+• podílí se přípravě projektového týmu, stanovení logiky
+postupu projektu
+• spravuje znalosti související s řízením a koordinaci
+projektů IS/ICT
+• zodpovídá za přípravu a realizaci vzdělávání v oblasti
+ŘaKP
+
+12
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+4IT414 Řízení projektů IS/ICT
+
+Třináctá přednáška
+• Projektová kancelář.
+• Pojetí řízení projektů jako služby.
+• Řízení znalostí
+• Sociální a psychologické dimenze řízení projektů
+IS/ICT
+• Současnost v projektovém řízení
+• Rekapitulace přednášených témat ve vztahu ke
+zkoušce.
+• Zamyšlení nad výukou projektového řízení
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Řízení projektů jako služby
+
+Chlapek, D.: IT_579 Řízení projektů IS/ICT
+
+Služby IS/ICT
+a vztah k řízení projektů IS/ICT
+Definice Služby IS/ICT (dle prof. Voříška)
+➢
+koherentní aktivity a/nebo informace dodávané poskytovatelem ICT služby příjemci služby.
+IS/ICT služba je vytvářena informatickými procesy, které při svém průběhu konzumují IS/ICT
+zdroje (hardware, software, data, lidé, finance atd.). služba se realizuje na základě
+dohodnutých obchodních a technických podmínek.
+Členění služeb IS/ICT dle předmětu:
+➢
+informační služby,
+kterými poskytovatel příjemci dodává požadovaná data, resp. informaci,
+➢
+služby aplikační
+– např. poskytnutí služby aplikace na podporu výrobních, ekonomických a jiných procesů;
+nebo také zjednodušeně na provoz a správu jednotlivých aplikací bez jasně identifikovaného
+vztahu k podnikovým procesům – např. provoz aplikace SAP R/3,
+➢
+služby infrastrukturní
+– např. vybavení pracoviště uživatele, provoz serverů atd.,
+➢
+služby řízení projektů IS/ICT
+- zahrnují zejména vývoj nebo dodávku požadovaného aplikačního software nebo ICT
+infrastruktury, které jsou řešeny formou projektů IS/ICT. Po dokončení projektu jsou výstupy
+projektu dále realizovány a provozovány zejména formou aplikační nebo infrastrukturní
+služby. K těmto službám řadíme i řízení programů a správu portfolia projektů IS/ICT.
+➢
+podpůrné služby
+– mezi tyto ostatní služby patří např. školení v oblasti IS/ICT, konzultační podpora a
+poradenství.
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Řízení projektu jako služby IS/ICT - odlišnosti
+➢ pojetí řízení projektů jako služby, resp. soustavy služeb IS/ICT využívá
+výhody formálního popisu služby – katalog služeb, SLA,
+➢ pojetí umožňuje vyjádřit a popsat sice vykonávané, ale nezřetelně
+odlišované aktivity spojené se zadáváním a řízením projektů IS/ICT v
+podniku,
+
+➢ zadavatelé projektů mohou objednávat příslušné služby řízení projektů
+IS/ICT s jasně definovanými parametry SLA, např. příprava
+„Projektového záměru“ vyžaduje součinnost zadavatele, zástupců
+budoucích uživatelů a osob s odbornou znalostí v oblasti IS/ICT,
+➢ zadavatelé si mohou vybrat službu a poskytovatele,
+➢ podpora koordinačních aktivit, které se až doposud provádějí spíše na
+pozadí běžných aktivit – zadávání, koordinace projektů, řízení portfolií a
+programů,
+➢ složení týmu záleží na ustavení a využívání „nad projektových koordinačních“ organizačních struktur – projektová kancelář, koordinátoři
+skupin projektů, které připravují a koordinují své skupiny projektů.
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Řízení projektů IS/ICT jako služby IS/ICT
+Kategorizace služeb IS/ICT
+dle předmětu služby
+
+Služby IS/ICT
+Informační
+služby
+
+Služby řízení projektů IS/ICT a návrh
+jejich agregace v katalogu služeb IS/ICT
+PR01: Podpora uživatele při přípravě
+projektů IS/ICT
+
+PR05: Podpora vedení projektů
+při identifikaci rizik
+
+PR02: Podpora při výběru a obsazování vedoucích
+projektů a dalších rolí v projektech IS/ICT
+
+PR03: Vzdělávání v oblasti řízení projektů IS/ICT
+
+PR06: Sledování, vyhodnocování stavu projektů
+
+PR09: Řízení projektu IS/ICT
+
+IN07: Reportování o stavu projektů
+pro vrcholové vedení společnosti
+
+PR10: Řízení skupiny (programu, portfolia)
+projektů IS/ICT
+
+PR08: Podpora vedení projektu
+– poskytování služeb sekretáře projektu
+
+PR11: Centrální řízení zdrojů
+využívaných projekty IS/ICT
+
+PR04: Kontinuální zlepšování
+procesů řízení projektů IS/ICT
+
+PR12: Vyhodnocování projektů
+po jejich ukončení
+
+AP13: Provoz a správa nástrojů (IS)
+pro podporu řízení projektů IS/ICT
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Aplikační
+služby
+
+Infrastruktur
+ní služby
+
+Služby řízení
+projektů
+IS/ICT
+
+Podpůrné
+služby
+
+Popisované parametry
+služeb řízení projektů
+IS/ICT:
+
+• id služby,
+• název služby,
+• typ služby,
+• cíl / obsah služby,
+• zákazník služby,
+• způsob spotřeby služby,
+• typ poskytovatele,
+• objem služby a metriky,
+• kvalita služby a metriky,
+• způsob výpočtu ceny
+služby.
+
+Služby v oblasti PPM
+
+Zdroj: Illetško, P.: Řízení projektů jako služba a jeho využití v projektovém prostředí velkého podniku. Diplomová práce. VŠE. 2016
+
+4IT414 Řízení projektů IS/ICT
+
+Třináctá přednáška
+• Projektová kancelář.
+• Pojetí řízení projektů jako služby.
+• Řízení znalostí
+• Sociální a psychologické dimenze řízení projektů
+IS/ICT
+• Současnost v projektovém řízení
+• Rekapitulace přednášených témat ve vztahu ke
+zkoušce.
+• Zamyšlení nad výukou projektového řízení
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Výbava účastníků
+řízení a koordinace projektů
+Metodika koordinace projektů
+Kategorizace projektů a nástroje správy portfolia projektů
+
+činnosti
+
+role
+
+role
+
+dokumenty
+
+šablony,
+vzory
+
+Znalosti a zkušenosti
+
+Schopnosti a vlastnosti
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Metody
+
+dokumenty
+
+Metodika řízení projektu
+činnosti
+
+Metody a nástroje
+
+Nástroje
+plánování
+
+Techniky
+
+Nástroje
+řízení
+
+Řízení znalostí
+Definice:
+• Systematický proces hledání, vybírání, organizování, destilování a
+prezentování informací způsobem, který zlepšuje porozumění pracovníka
+specifické oblasti zájmu. [Thomas H. Davenport]
+• Proces „chytání“ kolektivní podnikové odbornosti.[Justin Hibbard]
+• Formulace podnikové strategie pro rozvoj a aplikaci znalostí, které přispějí
+ke zlepšení podnikových procesů a schopnosti reakce.[Owen Wilson]
+• Procesy plánování, zajišťování, vytváření a využívání znalostí, které
+účelně a účinně zabezpečují potřeby myšlenkových procesů i jednání lidí.
+[Leo Vodáček]
+• Ta část managementu podniku, která řídí proces vytváření, aktualizace a
+aplikace intelektuálního kapitálu s cílem dosažení prosperity. [Pavel Čech]
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Postup tvorby systému řízení znalostí
+• Vytvoření strategie řízení znalostí v návaznosti na cíle firmy
+• Analýza stavu a příprava firemní kultury na změnu pojetí
+znalostí
+• Integrování principů řízení znalostí do klíčových procesů
+• Definování, příprava a neustálé udržování základních
+znalostních oblastí
+• Definování metaprocesu řízení a správy znalostí
+• Zpřístupnění znalostí zaměstnancům
+• Stanovení metrik pro měření přínosů systému řízení znalostí
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Znalostní objekt
+•
+•
+•
+
+základní jednotka řízení a zpracování znalostí
+tvoří obsah znalostních databází
+charakteristiky znalostního objektu:
+• identifikátor
+• název objektu
+• popis, např.:
+•
+•
+•
+•
+•
+•
+
+•
+•
+•
+•
+
+účel, téma
+faktory, skutečnosti
+projevy, dojmy, pozorování
+trendy, změna, vzory
+příčiny, struktura
+řešení, činnosti, návody
+
+odkaz na standardy (postupy, metodiky, návody)
+identifikace autora
+verze
+datum poslední aktualizace
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Ukázka mapy znalostních objektů
+
+Ukázka znalostního objektu
+
+4IT414 Řízení projektů IS/ICT
+
+Třináctá přednáška
+• Projektová kancelář.
+• Pojetí řízení projektů jako služby.
+• Řízení znalostí
+• Sociální a psychologické dimenze řízení projektů
+IS/ICT
+• Současnost v projektovém řízení
+• Rekapitulace přednášených témat ve vztahu ke
+zkoušce.
+• Zamyšlení nad výukou projektového řízení
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Výbava účastníků
+řízení a koordinace projektů
+Metodika koordinace projektů
+Kategorizace projektů a nástroje správy portfolia projektů
+
+činnosti
+
+role
+
+role
+
+dokumenty
+
+šablony,
+vzory
+
+Znalosti a zkušenosti
+
+Schopnosti a vlastnosti
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Metody
+
+dokumenty
+
+Metodika řízení projektu
+činnosti
+
+Metody a nástroje
+
+Nástroje
+plánování
+
+Techniky
+
+Nástroje
+řízení
+
+Sociálně psychologické aspekty
+řízení projektů
+• dle průzkumů se zvyšuje podíl manažerských
+(a vůdcovských) znalostí a dovedností na dosahování
+úspěchu projektů
+• teoretické zázemí:
+• psychologie osobnosti
+• sociální psychologie (mj. styly chování, postoje a chování, sociální
+výměna, kooperace, konformismus a poslušnost, facilitace)
+• kognitivní psychologie (mj. vytváření úsudku, rozhodování za
+nejistoty a stresu)
+• manažerská psychologie (aplikovaná psychologie osobnosti a sociální
+psychologie)
+
+• emoční (interpersonální) inteligence
+• vůdcovství
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Techniky budování týmů
+•
+
+Cílem budování týmu je vytvořit předpoklady pro efektivní a produktivní činnost
+pracovních skupin - týmů. Týká se jak již existujících, tak nově vytvářených týmů.
+
+•
+
+Účelem je sjednotit cíle a priority členů týmu, analyzovat způsoby práce týmu,
+prověřovat normy a postupy komunikace a způsoby rozhodování v týmu a na základě
+toho zlepšit jeho fungování.
+
+•
+
+Postup
+– Pro nově budovaný tým:
+•
+•
+
+výběr členů týmu (pokud je to možné, je na vedoucím týmu, aby vybral správnou kombinaci lidí s
+technickými ale i komunikačními schopnostmi - k tomu by měl být schopen zjistit charakterové rysy a
+dle nich obsadit role v týmu)
+(formující) seminář před zahájením práce týmu na projektu (ideálně mimo pracoviště).
+Zde by měl každý člen poznat ostatní, měl by se dozvědět, jaká je jeho role a jaké jsou role ostatních v
+týmu a co se od něho i od ostatních očekává. Často jsou náplní těchto ustavujících schůzek různé
+komunikační a týmové hry a osobnostní testy. Mělo by zde také proběhnout seznámení se s plánem
+projektu.
+
+– Pro již existující tým:
+•
+
+•
+
+diagnostické schůzky – umožnit členům týmu, aby veřejně ventilovali před ostatními svůj pohled na
+problémy a nedostatky, které se v týmu dle jejich názoru vyskytují (např. nedostatky v komunikaci,
+problémy spojené se špatným řízením týmu, s pracovním prostředím atd.)
+plánu akcí k odstranění či zmírnění problémů a nedostatků. Plán pro každého člena týmu či alespoň
+podtýmů (pokud existují) - co by měl každý udělat pro to, aby se danému problému předešlo.
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Techniky budování týmů
+Základní charakteristika typů osobností
+Analytický
+
+Řídící
+
+▪
+▪
+▪
+▪
+▪
+
+logický
+precizní
+seriózní
+systematický
+uvážlivý
+
+▪
+▪
+▪
+▪
+▪
+
+výkonný
+nezávislý
+upřímný
+rozhodný
+pragmatický
+
+▪
+▪
+▪
+▪
+
+chce vědět „JAK“ věci fungují
+chce být přesný a vyžaduje přesnost od druhých
+klade důraz na statistiky a ideje
+má rád detaily
+
+▪
+▪
+▪
+▪
+▪
+
+chce vědět „CO“ (co mi to přinese)
+chce uspořit čas
+klade důraz na výsledky
+má rád kontrolní a vedoucí postavení,
+chce, aby se vše dělalo po jeho
+
+▪
+▪
+
+bojí se, že se ztrapní nebo ztratí tvář
+introvert, tají před druhými své emoce
+
+▪
+▪
+
+má strach, že ztratí kontrolu,
+extrovert, ale nerad dává průchod svým emocím
+
+Podporující
+
+Expresivní
+
+▪
+▪
+▪
+▪
+▪
+
+loajální
+kooperativní
+poskytující podporu
+diplomatický
+trpělivý
+
+▪
+▪
+▪
+▪
+▪
+
+nadšený
+otevřený
+přesvědčivý
+šprýmovný
+spontánní
+
+▪
+▪
+▪
+▪
+
+chce vědět „PROČ“ (proč tohle dělám)
+chce budovat vztahy
+velice rád poskytuje druhým podporu a pozornost
+klade důraz na návrhy druhých
+
+▪
+▪
+
+chce vědět „KDO“ (kdo další na tom spolupracuje)
+klade důraz na ocenění, aplaus, poplácání po
+rameni
+miluje společenské akce a večírky
+
+▪
+▪
+
+bojí se, že ztratí důvěru druhých
+introvertní, ale s tendencí dávat průchod emocím
+
+▪
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+▪
+
+mají strach z odmítnutí, je extrovert a obvykle dává
+druhým najevo své emoce
+
+Emoční (personální) inteligence
+• IQ není dostatečnou zárukou úspěšnosti
+• EQ označuje schopnost rozumět druhým lidem
+• a obsahuje Pět hlavních oblastí:
+• Znalost vlastních emocí (pokud si nejsme schopni uvědomit naše
+skutečné pocity, jsme vůči nim bezbranní)
+• Zvládání emocí
+• Schopnost sám sebe motivovat (zapojení emocí do našeho snažení je
+nezbytné pro zvýšení dlouhodobého soustředění, zvýšení výkonnosti)
+• Vnímavost k emocím jiných lidí (empatie)
+• Umění mezilidských vztahů
+
+• Emoční mysl reaguje mnohem rychleji než racionální myšlení
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Emoce
+• „jakékoliv rozrušení nebo znepokojení mysli, pocit, vášeň, stav
+jakéhokoliv mentálního rozrušení či rozčílení“ (naučný
+slovník)
+• Hlavní kategorie emocí:
+•
+•
+•
+•
+•
+•
+•
+•
+
+•
+
+hněv (zuřivost, hrubost, nenávist, zloba, zaujatost, otrávenost, nepřátelství)
+smutek (žal, sklíčenost, melancholie, sebeobviňování, zoufalství, deprese)
+strach (úzkost, nervozita, ustaranost, zděšení, podezřívavost, popudlivost, fobie a panika)
+radost (štěstí, úleva, spokojenost, blaho, potěšení, pobavenost, hrdost, potěšení, mánie)
+láska (přátelství, důvěra, tolerance, vřelost, přijetí, laskavost, oddanost, obdiv)
+překvapení (šok, údiv, ohromení, úžas)
+rozhořčený odpor (pohrdání, znechucení, přezíravost, averze, nelibost, zhnusení)
+hanba (vina, stud, zármutek, zklamání, výčitky svědomí, poníženost, zkroušenost)
+
+Odkaz Goleman, D.: Emoční inteligence, Columbus, 1997
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Hlavní součástí EQ
+Dle D. Golemana
+
+•
+•
+•
+
+•
+•
+•
+•
+•
+•
+•
+
+Sebeuvědomění (pozorování sama sebe a rozlišování vlastních citů, vytvoření slovní zásoby pro
+jejich vyjádření, uvědomování si souvislostí mezi myšlenkami, city a činy)
+Osobní rozhodování (hodnocení vlastního jednání a rozpoznání jeho následků, uvědomování si,
+zdali za rozhodnutím stojí myšlenka nebo emoce)
+Ovládání vlastních citů (uvědomování si, co stojí za určitou emocí, nacházení konstruktivních
+způsobů, jak se s emocí vyrovnat)
+Zvládání stresu (pochopení přínosu relaxačních metod, řízené představivosti a fyzické aktivity)
+Empatie (schopnost vidět situaci i z pohledu druhých, úcta k rozdílům v pocitech a názorech lidí)
+Komunikace (schopnost jasně hovořit, naslouchat a klást otázky, rozlišování mezi tím, co někdo
+říká nebo dělá a mezi vlastními reakcemi a názory, přijetí odpovědnosti za vlastní emoce)
+Otevřenost (schopnost budovat důvěru a otevřenost v mezilidských vztazích)
+Vhled (uvědomění si opakujících se vzorců vlastního emočního života a jednání, rozeznávání
+obdobných vzorců u ostatních lidí)
+Sebepřijetí (spatřovat sebe sama v pozitivním světle, znalosti vlastních silných a slabých stránek,
+schopnost zasmát se sám sobě)
+Osobní odpovědnost (přijetí odpovědnosti, schopnost uvědomovat si důsledky vlastních
+rozhodnutí a činů, akceptovat svoje city a nálady, dodržovat svoje závazky a předsevzetí)
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Hlavní součástí EQ - pokr.
+Dle D. Golemana
+
+•
+•
+•
+
+Asertivita (vyjádření svých zájmů a citů bez hněvu i bez pasivity)
+Zvládnutí pravidel skupinové aktivity (spolupráce, rozpoznání, kdy a jak vést a kdy se podvolit
+vedení jiných)
+Řešení konfliktů (umění vést spory, zvládnutí vyjednávání oboustranně výhodného kompromisu)
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Sociálně psychologické aspekty
+řízení projektů
+• Tým je skupina se společným cílem, ve které se odborné
+dovednosti členů, chtění dělat věci právě spolu a osobní
+schopnosti členů doplňují tak, že vzniká synergický efekt
+(výkon týmu je více než prostý součet výkonů členů týmu)
+• Cesty ke zlepšení práce týmu
+• vhodný výběr členů týmu
+• jmenovat kvalifikovaného vedoucího týmu
+• naučit (formovat tým) členy týmu komunikačním dovednostem
+• zařadit do týmu facilitátora (odborníka s psychologickým vzděláním,
+zkušeného v mezilidské komunikaci) a dát mu plnou pravomoc a
+zodpovědnost za komunikaci v týmu
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Groupthink
+• ke skupinovému myšlení (syndromu skupinového myšlení) nejčastěji
+dochází
+• když jedna osoba dominuje nad ostatními, kteří se podřizují
+• ve skupině chybí autorita, skupina ji neúspěšně hledá a potřebuje se
+zaštítit vůči nejistotě
+• izolace skupiny od informací z vnějšku
+• má řadu negativních projevů, zejména:
+• skupina přestane uvažovat o alternativách řešení
+• přestane zkoumat rizika řešení
+• je lhostejná k negativním důsledkům svých rozhodnutí
+• získané informace výběrově zkresluje, volí jen některé, ostatní
+vylučuje
+• soudržnost skupiny je nadřazena reálnému zvažování faktů
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Hroník, F.: Poznejte své zaměstnance, ERA, 2002
+
+Groupthink
+•
+
+hlavní příznaky
+• Iluze nezranitelnosti (přesvědčení, že tým jako celek se nemůže dopustit
+chyby)
+• Racionalizace chybných či sporných rozhodnutí
+• Iluze morálnosti (iluze, že skupina nutně ví více a je moudřejší a zkušenější
+než jedinec)
+• Sdílení myšlenkových stereotypů
+• Autocenzura (členů týmu)
+• Iluze jednomyslnosti a co nejrychlejší shody (nejsou vyjadřovány skutečné
+pocity, důsledky rozhodnutí, tím dochází k posilování pocitu, že je vše v
+pořádku)
+• Pocit přátelské harmonie (autocenzura a tlak na nepřizpůsobivé členy
+umožňuje udržovat pocit harmonie)
+• Ochrana před negativními informacemi (ochrana vědomí členů skupiny,
+někteří členové se stávají „strážci myslí svých kolegů“)
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Hroník, F.: Poznejte své zaměstnance, ERA, 2002
+
+Leader (vůdce)
+• je někdo, kdo
+• vede někoho nebo něco na cestě (zejména kupředu)
+• rozhoduje o kursu nebo směru dalšího postupu
+• ovlivňuje aktivity nebo výkonnost druhých
+• jde v čele
+• je první z mnoha
+• „je to člověk, který dokáže přimět jiné lidi k tomu, aby dělali něco, do
+čeho se jim nechtělo, a aby to dělali rádi“ H.S.Truman
+• klíčové vlastnosti:
+•
+•
+•
+•
+•
+
+zvyšování sebevědomí druhých,
+ukazování směru,
+vytváření výsledků,
+ukazování ostatním, jak dosáhnout určitého cíle,
+dosahování pokroku, který přináší prospěch nejen jim samým, ale i ostatním.
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+zdroj: Bender, P.U.: Niterný leadership
+
+Vztah mezi úsilím a výsledky projektu
+•
+
+•
+•
+•
+
+Úsilí je v první polovině průběhu projektu
+vynakládáno více než odpovídá
+dosahovaným výsledkům. To někdy vede k
+předčasnému ukončení projektů.
+Zhruba v polovině projektu platí pravidlo
+80 : 20
+Každý projekt potřebuje dostat v úvodu
+dostatečnou „pohybovou energii“
+Je třeba disponovat zdravou sebedůvěrou a
+trpělivostí
+
+Úsilí
+
+%
+
+Výsledky
+
+začátek
+projektu
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+konec
+projektu
+
+Leader musí
+• vědět, co je pro tým důležité
+• mít vizi toho, co je možné, a zaujetí k jejímu vyjádření
+• riskovat v zájmu realizace vize (nečekat na dokonalost)
+• komunikovat s ostatními a učinit z nich součást celého
+procesu
+• kontrolovat pokrok a výsledky
+• Postoje + Chování = Výsledky
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+SMART cíle
+•
+•
+
+metoda SMART pro formulaci cílů
+každý cíl by měl být
+• Specific - konkrétní, jasně definovaný, nikoliv obecný,
+Simple – jednoduchý, snadno pochopitelný
+Sustainable – udržitelný
+Significant – významný a umožňující dosažení nějakého přínosu
+
+• Measurable – měřitelný
+Meaningful – smysluplný
+Motivational – motivující, podněcující k akci
+Monetary – spojený s finančními nebo ekonomickými cíli
+• Attainable (Achievable) - dosažitelný, dosažení cíle je v našich silách
+Actionable – evokující činnosti, které podněcují dosažení cíle dtto
+• Realistic – reálný
+Relevant – význam souvislost širšími cíli a prioritami
+Rewarding – přinášející uspokojení
+
+• Truthful - pravdivý, tj. něco, o co opravdu stojíme
+Time-bound – mít stanovený termín dosažení cíle
+Trackable – měřitelný v průběhu času
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Sociálně psychologické aspekty
+řízení projektů
+• Homans, G.: Rovnice distributivní spravedlnosti
+• Moje investice / Tvoje investice = Moje odměna / Tvoje odměna
+• rovnice vyjadřuje poměr mezi dáváním a braním
+• porušení rovnice je v týmu vnímáno a projevuje se nespokojeností,
+poklesem produktivity, snížením soudržnosti
+• schopný vedoucí umí tuto rovnici využít a tedy rozvíjet:
+• smysl pro důvěru
+• smysl pro autonomii
+• smysl pro iniciativu
+• smysl pro pracovitost
+• smysl pro integritu
+• smysl pro bezpečí
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Homans, George Caspar: Social behavior: its elementary forms. New York: Harcourt, Brace & World. 1961
+
+Současnost v oblasti řízení projektů IS/ICT ve světě
+Průzkum InformationWeek, 2012
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Sociálně psychologické aspekty
+řízení projektů - doporučení
+•
+
+•
+
+•
+
+Splnění úkolu
+• splnění cíle je konečný test vůdčích schopností
+• definovat cíl
+• promýšlet cíl
+• porozumět úkolu i širším souvislostem
+• definovat dílčí výsledky, vysvětlit je členům týmu
+• sdílet znalost společného úkolu
+Týmová spolupráce
+• sdílet zaujetí pro společný cíl
+• sdílet přijaté standardy
+• každý člen týmu si musí být vědom, že jeho příspěvek k cíli týmu je významný
+• všichni vědí, proč tým existuje
+• členové týmu dokáží pracovat i při prostorovém rozptýlení
+Motivace členů týmu
+• každý člen má jasný svůj osobní cíl
+• osobní cíle musí přispívat ke společnému cíli
+• každý musí vidět, že jeho podíl na společném cíli odpovídá jeho možnostem a schopnostem
+• každý člen týmu by se měl na stanovení společného cíle a svého osobního cíle podílet
+• každý člen týmu by si měl být vědom, že jeho podíl na úkolu je významným příspěvkem k
+celkovému úkolu týmu
+
+4IT414 Řízení projektů IS/ICT
+
+Třináctá přednáška
+• Projektová kancelář.
+• Pojetí řízení projektů jako služby.
+• Řízení znalostí
+• Sociální a psychologické dimenze řízení projektů
+IS/ICT
+• Současnost v projektovém řízení
+• Rekapitulace přednášených témat ve vztahu ke
+zkoušce.
+• Zamyšlení nad výukou projektového řízení
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+10 strategických technologických
+trendů pro rok 2025 dle Gartner
+1.
+2.
+3.
+
+4.
+5.
+
+6.
+7.
+8.
+9.
+10.
+
+Agentic AI – autonomní plánování a realizace činností k dosažení cílů
+definovaných uživatelem
+AI Governance Platforms (TRiSM) – platformy pro správu důvěry, rizik,
+bezpečnosti AI, včetně právních, etických a provozních aspektů
+Disinformation Security – technologie pro zajištění důvěryhodnosti,
+integrity, hodnocení autenticity, prevenci zneužívání identity
+Postquantum Cryptography – ochrana před dešifrováním kvantovými
+počítači
+Ambient Invisible Intelligence – hlubší integrace senzorů a inteligence do
+každodenního života
+Energy-Efficient Computing – výpočtová náročnost a udržitelnost
+Hybrid Computing – kombinace různých IT prostředků a nástrojů
+Spatial Computing – rozšířená a virtuální realita
+Polyfunctional Robots – roboty(-i) s více funkcemi a schopnostmi
+komunikace s lidmi
+Neurological Enhancement – neurologická vylepšení lidských schopností
+
+Zdroj: https://www.gartner.com/
+
+Trendy v oblasti řízení IS/ICT
+Hodnota IT
+• Hodnota IT je reálná nebo vnímaná kvalita, užitečnost nebo význam
+určité činnosti nebo služby.
+– Jeden pohled na vymezení hodnoty IT služby je poměřovat náklady IT
+služby v závislosti na nákladech na realizaci služby bez použití prostředků
+informačních technologií.
+– Další pohled na určení hodnoty IT odhaduje přínosy služby, které by bylo
+nemožné dosáhnout bez použití prostředků IT. Hodnota IT je měřena
+službami, které poskytuje, tím jak pomáhají dosáhnout přínosů pro
+organizaci a jak uspokojují potřeby svých zákazníků a uživatelů.
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Trendy v oblasti řízení IS/ICT
+Gartner: Očekávání od IS/ICT
+Podpora:
+1. business procesů, které umožní růst další růst podnikání společnosti, s
+využitím AI
+2. získání nových zákazníků,
+3. tvorby nových produktů, nebo jejich inovace, s využitím AI.
+
+Priority CIO:
+1. řešení projektů s agilními aspekty, jejichž výstupy podpoří růst podnikání,
+2. propojení globálních (business) strategií a IT strategií a plánů,
+3. získávání nových a udržení kvalitních současných pracovníků v IT,
+4. zvýšení kvality IT služeb,
+5. zlepšení vztahu mezi IT a ostatními útvary společnosti,
+6. implementování konceptu zlepšování procesů v oblasti IT,
+7. zlepšení IT řízení,
+8. zvyšování odbornosti,
+9. snižování nákladů na IT.
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+4IT414 Řízení projektů IS/ICT
+
+Třináctá přednáška
+• Projektová kancelář.
+• Pojetí řízení projektů jako služby.
+• Řízení znalostí
+• Sociální a psychologické dimenze řízení projektů
+IS/ICT
+• Současnost v projektovém řízení
+• Rekapitulace přednášených témat ve vztahu ke
+zkoušce.
+• Zamyšlení nad výukou projektového řízení
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Jaké role a profese mají být vyučovány
+Základní profesní role
+
+Manažer rozvoje
+a provozu IS/ICT
+(ICT Manager)
+Profese:
+• CIO,
+• manažer projektu,
+• manažer programu,
+• manažer provozu,
+• manažer
+bezpečnosti
+
+Činnosti / Informatické profese
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+
+řízení ICT projektů
+vypracování informační strategie
+vypracování sourcing strategie
+řízení vztahu s dodavateli
+řízení informatických služeb (service delivery)
+řízení provozu IS/ICT podniku
+řízení změn (problem and change management)
+řízení rizik
+řízení bezpečnosti
+řízení ekonomiky IS/ICT
+kontrola kvality a audit IS
+
+Klíčové znalosti:
+• metody řízení vztahu byznys – informatika (jak
+pomocí ICT podpořit dosažení byznys cílů)
+• jak organizovat a řídit vývoj a provoz ICT služeb,
+procesů a zdrojů
+• jak řídit a koordinovat ICT projekty
+• trendy ICT a jejich dopady
+
+50
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+4IT414 Řízení projektů IS/ICT
+Cíle předmětu:
+1. Umět připravit projekt, naplánovat projekt, řídit
+projekt a monitorovat jeho průběh.
+2. Vyhodnocovat stav projektu a ovládat techniky a
+nástroje plánování a řízení projektů IS/ICT.
+3. Vybírat a přizpůsobovat metodiky řízení projektů
+IS/ICT pro jejich praktické použití.
+
+Program přednášek:
+1. Základní pojmy, vlastnosti projektu, vztah k IS/ICT. Vznik
+projektu. Informační strategie, životní cyklus projektu. Příprava
+projektu.
+2. Role v projektu a řídící komise. Naplánování projektu – zahájení.
+Naplánování projektu a techniky - zahájení
+3. Naplánování projektu a techniky. Automatizované nástroje.
+
+Metodiky řízení projektů:
+•
+MMDIS ŘÍP - základní rámec předmětu,
+•
+PRINCE2, PMBOK, IPMA standardy kompetencí
+projektového řízení, ČSN ISO standardy, CMMI,
+SCRUM, SAFE, …
+•
+COBIT, ITIL– z důvodu návaznosti na
+specializované předměty na řízení ICT
+
+4. Kritické faktory a rizika v projektu. Teorie omezení a kritický
+řetěz v podmínkách řízení projektů.
+5. Provedení projektu. Ukončení projektu. Metodiky řízení projektů
+- zahájení
+6. Metodiky řízení projektů - přehled. Implementace metodiky a
+nástrojů pro řízení projektů.
+7. Trendy v projektovém řízení – externí přednáška
+
+8. Metodika PRINCE2 – externí přednáška.
+
+Metody:
+•
+SWOT, CSF,
+•
+CPM, PERT,
+•
+Přehledově FPA, UCP, Delphi, ..
+Nástroje:
+•
+MS Project (klientská část) – prakticky
+•
+další nástroje dle volby
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+9. Řízení projektů typu příprava nabídky v nadnárodní společnosti
+– externí přednáška.
+10. Agilní řízení projektů – externí přednáška
+11. Řízení komplexních projektů ŠA – externí přednáška.
+12. Projektová kancelář. Pojetí řízení projektů jako služby. Správa a
+řízení znalostí. Sociální a psychologické dimenze řízení projektů
+IS/ICT. Současnost v projektovém řízení.
+
+Příklady doplňujících otázek ke zkoušce
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+
+•
+•
+•
+•
+•
+•
+•
+
+Popište jednotlivá stadia metodiky MMDIS ŘÍP.
+Uveďte řídicí dokumenty metodiky MMDIS ŘÍP pro jednotlivá stadia. Popište stručně
+jejich obsahové náležitosti.
+Popište jednotlivá role metodiky MMDIS ŘÍP související s řízením projektu.
+Popište jednotlivá role metodiky MMDIS ŘÍP související s koordinací projektu.
+Uveďte kritéria pro výběr nástrojů pro podporu řízení projektů IS/ICT. Porovnejte
+zvolené nástroje.
+Uveďte pro Vámi vybraný projekt rizika projektu.
+Popište vlastnosti identifikovaných rizik projektu.
+Navrhněte kritéria pro výběr metodiky řízení projektů a orovnejte alespoň tři vámi
+zvolené metodiky.
+Navrhněte kroky implementace metodiky řízení projektů.
+Vyberte klíčové prvky metodického vzoru.
+Jaké jsou kritické faktory úspěšné implementace metodiky řízení projektů IS/ICT?
+Popište hlavní činnosti související se zadáváním projektů IS/ICT.
+Popište hlavní aktivity související s koordinací projektů IS/ICT.
+Porovnejte přístup CCPM a CPM.
+Porovnejte přístup CCPM a PERT.
+Charakterizujte odlišnosti řízení projektů a programů
+Popište role a činnosti související s řízením portfolií projektů
+Porovnejte různé metody použitelné k odhadu pracnosti projektu.
+Charakterizujte techniky a ukazatele použitelné pro průběžné
+sledování a vyhodnocování projektu (EVA, EVM).
+Uveďte kritické faktory úspěšného řízení projektů IS/ICT.
+Vyberte si libovolnou organizaci a posuďte zralost jejich procesů
+v oblasti řízení a koordinace projektů IS/ICT.
+Popište řízení projektů poskytované jako služba
+Stručně charakterizujte metodiku PMBOK.
+Stručně charakterizujte metodiku MMDIS ŘÍP.
+Stručně charakterizujte metodiku PRINCE 2.
+Stručně charakterizujte metodiky COBIT a Val IT.
+Uveďte příklady agilních metodik a frameworků
+Kdy je vhodnější použít agilní přístup, kdy vodopádový a kdy hybridní přístup pro řízení
+projektu?
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+4IT414 Řízení projektů IS/ICT
+
+Třináctá přednáška
+• Projektová kancelář.
+• Pojetí řízení projektů jako služby.
+• Řízení znalostí
+• Sociální a psychologické dimenze řízení projektů
+IS/ICT
+• Současnost v projektovém řízení
+• Rekapitulace přednášených témat ve vztahu ke
+zkoušce.
+• Zamyšlení nad výukou projektového řízení
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Předměty zaměřené na řízení projektů na vybraných zahraničních VŠ
+Škola
+
+Název
+
+Popis
+
+Cambridge
+
+Project Management
+
+The aim of this course is to introduce the principal elements of project management;
+equipping students with the basic skills to enable them to manage a small project and to
+operate effectively as part of a project team.
+
+Harvard
+
+Project Management
+of Information
+Technology
+
+This course explores and defines project management techniques for keeping management
+informed and engaged during the implementation of IT projects, which often involve
+significant organizational change. Discussion topics include project scope, business benefits,
+work and schedule, the project team, mitigating risks, project delivery, and the identification
+of stakeholders
+
+MIT
+
+Management
+Information Systems
+
+Provides concepts, frameworks, practice and evidence to help managers generate business
+value from information technology in their enterprises. Takes the strategic perspective of the
+general manager and studies how leading firms get more value from their IT investments.
+Focuses on the business value that can be achieved rather than the details of the technology.
+Topics include: business models; IT portfolios; IT investment and justification; business
+strategy and IT alignment; IT infrastructure; IT architecture and IT governance. Draws
+heavily on research and case studies from MIT Sloan Center for Information Systems
+Research (CISR). Restricted to graduate students.
+
+MIT
+
+Introduction to
+Operations
+Management
+
+Introduces students to problems and analysis related to the design, planning, control, and
+improvement of manufacturing and service operations. Includes process analysis, project
+analysis, materials management, production planning and scheduling, quality management,
+supply chain management, reengineering, design for manufacturing, capacity and facilities
+planning, and operations strategy.
+
+The university
+of Edinburgh
+
+Project Management
+
+Project Management is the application of management principles to deliver a project in
+accordance with predetermined objectives for time, cost & quality. This course will consider
+these principles in the management of all types project with particular emphasis on
+engineering projects, with respect to the project's life-cycle, the parties involved, planning,
+estimating, risk management, contract contract management, and project control. The
+course will examine the context of these themes through the development of a project
+exceution plan based on a real project.
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Předměty zaměřené na řízení projektů a vyučované na VŠ
+Počty předmětů na vybraných VŠ v ČR
+VŠ
+CUNI
+CZU
+MU Brno
+UTB Zlín
+VUT Brno
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Počet
+10
+6
+9
+16
+10
+
+Předměty o projektovém řízení na VŠE
+22F414 Firemní projekt - FMV
+2MO500 Podnikový projekt - FMV
+2SE408 Projektový management fondů EU - FMV
+2SE504 Rozvojová spolupráce a management projektů - FMV
+2TM503 Podnikatelský plán a projektové řízení v turismu a hospitality - FMV
+33F426 ESG projekt - FPH
+3IG703 Business projekt - FPH
+3MA390 Projektový management v umělecké sféře - FPH
+3MA526 Úvod do projektového managementu - FPH
+3MA527 Pokročilé procesy projektového managementu - FPH
+3MA528 Projektová praxe - FPH
+3MA529 Praktické aplikace agilního projektového managementu - FPH
+3MA533 Projektový management - simulace (anglicky) - FPH
+3MA621 Projektový management (anglicky) - FPH
+3MA646 Interkulturní vlivy na projektový management (v angličtině) - FPH
+3MA682 Základy projektového managementu (anglicky) - FPH
+3PA547 Projekty řízení lidských zdrojů - FPH
+3PE565 Hodnocení a financování investičních projektů - FPH
+3PE665 Hodnocení a financování investičních projektů (anglicky) - FPH
+3PS532 Kompetence projektového manažera - FPH
+4EK411 Řízení projektů - FIS
+4EK443 Optimalizace v projektovém řízení - FIS
+4EK603 Řízení projektů (v angličtině) - FIS
+4IT343 Řízení datového projektu - FIS
+4IT414 Řízení projektů IS/ICT - FIS
+4IT479 Testování softwaru v agilních projektech - FIS
+4IT524 Řízení projektů ICT (v angličtině) - FIS
+4IT544 Datový projekt - FIS
+4IT580 Agilní projekt vývoje webové aplikace - FIS
+4IZ563 Agilní projekt vývoje Machine learning aplikací - FIS
+4ME251 Řízení multimediálních projektů (kreativita a produkce) - FIS
+4ME599 Multimediální projekt - FIS
+4SA322 Úvod do řízení projektů - FIS
+5RE003 Praktikum tvorby projektové žádosti -NF
+5RE330 Projektový management -NF
+6BMPR1 Projektový management - FMJH
+6BPPR1 Projektový management v praxi - FMJH
+
+

@@ -1,0 +1,285 @@
+Agilní
+řízení
+projektů
+
+agenda:
+• Proč agile
+• Co je agile
+• Agilní frameworky
+
+Milan Drbohlav, Ph.D.
+
+• Škálování agile
+• Úspěšný agile
+
+Kdy je projekt úspěšný (podle PMI)?
+
+Zákazníci jsou spokojeni
+
+Náklady nepřesáhly rozpočet
+
+Řešení funguje tak, jak bylo
+navrženo
+
+Uživatelé řešení používají
+
+Sponzoři projektu jsou s
+projektem spokojeni
+
+Projekt splňuje cíle popsané v
+projektovém plánu
+
+Úspěšnost tradičních projektů podle reportu
+Standish group (2020)
+
+Ale co když …
+Se zaměřujeme příliš na dodávku projektů
+místo budování trvalejších produktů a
+týmů
+
+• Projekt se zaměřuje jen na následující
+dodávku
+
+• Produkty a lidé ve firmě se pohybují
+výrazně déle
+
+• Aktivity kritické pro udržitelnost se
+ignorují nebo jsou neadekvátní
+
+• Rozvoj zaměstnanců, sdílení znalostí
+• Kvalita kódu, designu a architektury
+
+Děláme příliš mnoho věcí najednou a
+nemáme čas dělat věci správně
+
+• Členové projektových týmů často pracují
+na několika různých projektech a jsou
+přetížení
+
+• Lidé s vysokou odborností (např.
+
+architekti) nejsou často schopni plně
+podporovat projekty
+
+• To vše ztěžuje aplikaci praktik
+
+nezbytných pro udržitelnost řešení
+
+• A samozřejmě nemáme žádný čas na
+inovace a zlepšování procesů
+
+A tak vzniklo v roce 2001 Agilní manifesto
+Zlepšování
+Proměnlivost
+Jednoduchost
+Skutečné řešení
+Vývoj
+Samo-organizování
+Efektivní komunikace
+
+Hotovo
+Ověřování a přizpůsobení
+Udržitelnost
+ROI
+Harmonizace
+
+Agile je způsob myšlení
+V čem ale ten jiný způsob myšlení spočívá?
+
+V čem spočívá ten “jiný způsob
+myšlení“?
+• Nedodáváme projekty,
+ale rozvíjíme produkty
+
+V čem spočívá ten “jiný způsob
+myšlení“?
+• Nedodáváme projekty,
+ale rozvíjíme produkty
+
+• Zákaznická orientace
+
+V čem spočívá ten “jiný způsob
+myšlení“?
+• Nedodáváme projekty,
+ale rozvíjíme produkty
+
+• Zákaznická orientace
+• Experimentování a
+iterativní vývoj
+
+V čem spočívá ten “jiný způsob
+myšlení“?
+• Nedodáváme projekty,
+ale rozvíjíme produkty
+
+• Zákaznická orientace
+• Experimentování a
+iterativní vývoj
+
+• Trvalé zlepšování
+
+V čem spočívá ten “jiný způsob
+myšlení“?
+• Nedodáváme projekty,
+ale rozvíjíme produkty
+
+• Zákaznická orientace
+• Experimentování a
+iterativní vývoj
+
+• Trvalé zlepšování
+
+• Spolupráce
+
+Protože agile je způsob myšlení, není
+jednoduché být agilní
+Jak být úspěšný s agile?
+
+• Konkrétní cíle
+• Podpora top-managementu
+
+• Změna rigidních procesů,
+zjednodušení nástrojů
+
+• Autentické agilní interakce
+• Sdílení zkušeností
+
+• Vzdělávání
+
+Agilní způsob
+myšlení je popsaný…
+
+… a projevuje se bezpočtem praktik
+
+Zkušenosti z implementace praktik jsou
+dokumentovány v metodických rámcích
+
+Scrum framework
+• 3 Role
+
+• 5 Aktivit
+
+• 3 Artefakty
+
+Proč agilita na úrovni týmu nemusí
+stačit?
+Prioritizace
+
+Harmonizace
+business
+stakeholderů
+
+Technický
+dluh
+
+Transparentnost
+
+Předvídatelnost
+Spolupráce s
+IT provozem
+
+Zapojení
+managementu
+
+Frameworky škálující agile
+
+Zdroj: 17th State of Agile Report
+
+Scaled Agile Framework
+
+Harmonizace
+business
+stakeholderů
+Prioritizace
+
+Zapojení
+managementu
+
+Transparentnost
+
+Předvídatelnost
+
+Technický
+dluh
+Spolupráce s
+IT provozem
+
+Koordinace týmů je klíčem k úspěchu
+
+Problém:
+týmy běží, ale firma stojí
+
+firma chce zlepšit
+time to market svých projektů
+
+Big Picture agilní transformace
+• Cross-funkční týmy
+• Produktové týmy
+• Týmy si mohou zvolit svojí agilní metodu
+Minimální požadavky na způsob práce
+týmu
+
+• Vizualizace (board)
+• Stand-up meetingy
+• Retrospektivy
+• Metriky: lead time, propustnost
+
+Jak probíhala transformace
+Byl spuštěn 18-měsíční transformační projekt
+
+• Základní agilní školení pro 600 osob
+Agilní Mindset
+
+• Provedení reorganizace
+• Implementace AGILE tým po týmu
+• Podpora 15 externích koučů
+
+• Vytvoření skupiny 10 interních agilních koučů
+
+Výsledky po 12 měsících
+• ~80% týmů bylo „plně transformováno“
+retrospektivy
+stand-upy
+
+boardy
+
+metriky
+spolupráce
+
+komunikace
+
+Velocita
+
+Scrum velocita (propustnost)
+
+Očekávání
+
+Čas
+
+Realita
+
+Lead time
+
+Lead Time
+
+Očekávání
+
+Čas
+
+Realita
+
+Time-to-Market
+
+Time-to-market projektů
+
+Očekávání
+
+Čas
+
+Realita
+
+Děkuji za pozornost!
+Milan Drbohlav
+linkedin.com/in/milandrbohlav/
+
+

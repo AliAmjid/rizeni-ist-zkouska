@@ -1,0 +1,1609 @@
+4IT414 Řízení projektů IS/ICT
+
+První přednáška
+
+Dušan Chlapek
+(katedra informačních technologií, VŠE Praha)
+
+4IT414 Řízení projektů IS/ICT
+
+Obsah přednášky
+• Cíle předmětu a podmínky ukončení
+• Základní pojmy
+• Podnikové procesy a služby a IS/ICT
+• Informační strategie a vznik projektů
+• Výběr projektů k realizaci
+• MMDIS ŘÍP – Příprava projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+2
+
+Cíle předmětu
+• Objasnit smysl, aspekty, techniky, nástroje a
+předpoklady úspěšného řízení projektů.
+• Základní principy správy a řízení znalostí.
+• Rozvoj osobnosti ke zvládnutí rolí vedoucího projektu,
+koordinátora projektů a manažera IS/ICT.
+• Předat zkušenosti z praxe autorů a lektorů kursu.
+
+3
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Vyučující
+• Dušan Chlapek,Oto Hausmann, Stanislav Hájek,
+Jan Kučera,
+• další odborníci z praxe (DHL, HP E, Škoda Auto, Gartner)
+– zvané přednášky
+
+4
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Literatura
+Publikace o řízení projektů
+•
+
+KERZNER, Harold. Project management: a systems approach to planning, scheduling, and controlling. Twelfth edition. Hoboken: Wiley,
+2017. xxiii, 814 stran. ISBN 978-1-119-16535-4. Jedenácté vydání této publikace je dostupné přes web knihovny jako e-book.
+
+•
+
+KERZNER, Harold. Project management 2.0: leveraging tools, distributed collaboration, and metrics for project success. Hoboken: John
+Wiley & Sons, Inc., 2015. xix, 316 stran. ISBN 978-1-118-99125-1. Kniha je také dostupná přes web knihovny jako e-book.
+
+•
+
+KUČERA, Jan, CHLAPEK, Dušan a CHOCHOLATÝ Drahomír. Řízení projektů IS/ICT: Microsoft Project a jeho využití při řízení
+projektů. Praha: Oeconomica, 2021. 130 stran. ISBN 978-80-245-2438-2. Publikaci si můžete stáhnout zde.
+
+•
+
+LEACH, Lawrence P. Critical chain project management. Third edition. Boston: Artech House, 2014. xvii, 326 stran. Artech House
+project management library. ISBN 978-1-60807-734-2. Kniha je také dostupná přes web knihovny jako e-book.
+
+•
+
+SCHWALBE, Kathy. Information technology project management. Eighth edition. Boston: Cengage Learning, 2016. xxviii, 608 stran.
+ISBN 978-1-285-45234-0.
+
+•
+
+WYSOCKI, Robert K. Effective project management: traditional, agile, extreme, hybrid. Eighth edition. Indianapolis: Wiley, 2019. lv,
+595 stran. ISBN 978 1-119-56280-1. Kniha je také dostupná přes web knihovny jako e-book.
+
+Ostatní zdroje – viz Moodle
+https://moodle.vse.cz/mod/page/view.php?id=655101
+ISO normy a metodiky na serveru Software Process Improvement – viz
+http://spicenter.vse.cz/
+5
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Program přednášek
+Týden
+1.
+2.
+
+Datum
+
+Program
+
+Základní pojmy, vlastnosti projektu, vztah k IS/ICT. Vznik projektu. Informační strategie,
+životní cyklus projektu. Příprava projektu.
+Role v projektu a řídící komise. Naplánování projektu – zahájení. Automatizované
+24.09.2025
+nástroje. Naplánování projektu a techniky - zahájení
+17.09.2025
+
+3.
+
+01.10.2025 Naplánování projektu a techniky. Automatizované nástroje.
+
+4.
+
+08.10.2025
+
+5.
+
+15.10.2025 Provedení projektu. Ukončení projektu. Metodiky řízení projektů - zahájení
+
+6.
+
+22.10.2025 Metodiky řízení projektů - přehled. Implementace metodiky a nástrojů pro řízení projektů.
+
+7.
+
+29.10.2025 Metodika PRINCE2 – externí přednáška – povinná účast.
+
+8.
+
+05.11.2025 Inovační týden – neprobíhá standardní rozvrhovaná výuka
+
+9.
+
+11.
+
+12.11.2025 Řízení komplexních projektů – externí přednáška – povinná účast.
+Řízení projektů typu příprava nabídky v nadnárodní společnosti – externí přednáška –
+19.11.2025
+povinná účast.
+26.11.2025 Agilní řízení projektů – externí přednáška – povinná účast
+
+12.
+
+03.12.2025 Trendy v projektovém řízení – externí přednáška – povinná účast
+
+13.
+
+10.12.2025
+
+10.
+
+Chlapek, D.: 4IT218 Databáze
+
+Kritické faktory a rizika v projektu. Teorie omezení a kritický řetěz v podmínkách řízení
+projektů.
+
+Projektová kancelář. Pojetí řízení projektů jako služby. Správa a řízení znalostí. Sociální a
+psychologické dimenze řízení projektů IS/ICT. Současnost v projektovém řízení.
+
+Způsob hodnocení předmětu
+Úkol (cvičení, přednášky, zkouška)
+
+Bodů
+
+Projektový záměr
+
+12
+
+Plán projektu
+
+24
+
+Průběžná zpráva a změna projektu
+
+12
+
+Charta studentského týmu
+
+6
+
+Týmová retrospektiva
+
+6
+
+Průběžné testy v průběhu přednášek (Moodle) – 2, 3, 4, 5, 6, 13
+
+20
+
+Absolvování závěrečné ústní zkoušky
+
+20
+
+Celkem – maximum bodů
+
+100
+
+Pozn.: Maximální hodnota bonusových bodů, které je možno získat na cvičeních je 12. Celkový maximální počet
+bodů ze cvičení je 60, bonusové body tedy mohou kompenzovat ztráty a malusové body získané/ztracené pouze na
+cvičeních. Podrobněji je bodování popsáno v MOODLE: https://moodle.vse.cz/mod/page/view.php?id=655007
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+7
+
+Způsob hodnocení předmětu
+• Výsledné hodnocení
+
+1
+2
+3
+4+
+4
+
+90 – 100%
+75 – 89%
+60 – 74%
+50 – 59%
+59% a méně
+
+8
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+4IT414 Řízení projektů IS/ICT
+
+Obsah přednášky
+• Cíle předmětu a podmínky ukončení
+• Základní pojmy
+• Podnikové procesy a služby a IS/ICT
+• Informační strategie a vznik projektů
+• Výběr projektů k realizaci
+• MMDIS ŘÍP – Příprava projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+9
+
+Základní pojmy
+•
+
+Projekt
+– Česká technická norma Systémy managementu jakosti – Směrnice pro management jakosti projektů (viz
+[ČSN ISO 10006:2001] ):
+• Projekt je jedinečný proces sestávající z řady koordinovaných a řízených činností s daty zahájení a
+ukončení, prováděný pro dosažení cíle, vyhovuje specifickým požadavkům, včetně omezení daných
+časem, náklady a zdroji.
+– Poznámka 1: Jednotlivý projekt může být součástí struktury většího projektu.
+– Poznámka 2: U některých typů projektu jsou cíle propracovávány a charakteristiky produktu jsou
+postupně stanovovány současně s postupem prací na projektu.
+– Poznámka 3: Produkt projektu je všeobecně určen v předmětu projektu. Produkt projektu smí
+být jednou nebo více jednotkami produktu a smí být hmotný nebo nehmotný.
+– Poznámka 4: Projektová organizace je obvykle dočasná a zřizuje se pouze na dobu trvání
+projektu.
+– Poznámka 5: Složitost vzájemných působení mezi projektovými činnostmi nesouvisí nutně
+– s velikostí projektu.
+
+•
+
+Projekt IS/ICT
+– Projekt IS/ICT je řízený proces vyvolaný za účelem pořízení nebo adaptace (změny) IS/ICT, směřující k dosažení předem
+určených cílů. Projekt končí předáním produktu do užívání.
+
+Projekty IS/ICT od ostatních neinformatických projektů odlišují zejména:
+•
+produkty projektů IS/ICT jsou převážně nehmotné povahy, tedy obtížněji definovatelné a mentálně uchopitelné,
+•
+projekty IS/ICT nemají většinou jasně definované zadání, cíle, „uživatelské požadavky“, obsah jednotlivých výstupů,
+•
+projekty IS/ICT podporují podnikové procesy a jsou jedním z nástrojů dosahování reálných potenciálů zlepšení podnikových
+procesů,
+•
+nejednotnost terminologie, metodik, metod a technik souvisejících s řízení projektů IS/ICT a budováním IS/ICT.
+
+Klíčové vlastnosti projektu:
+1. Jedinečnost projektu. 2. Přesné určení cílů projektu. 3. Dočasnost projektu. 4. Daný čas. 5. Daný rozsah projektu.
+6. Dané náklady. 7.Neurčitost projektu. 8. Postupné upřesňování řešení projektu. 9. Zadavatel projektu a uživatel produktu.
+10. Interdisciplinární charakter projektu.
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+10
+
+Projekt IS/ICT
+➢ Řízená skupina činností vyvolaná za účelem pořízení nebo
+adaptace (změny) IS/ICT, směřující k dosažení předem
+určených cílů. Projekt končí předáním produktů do užívání.
+
+Řízení projektů
+➢ je plánování, organizování a vedení činností a zdrojů za
+účelem dosažení definovaných cílů. Nejčastěji se potýká s
+časovými a finančními omezeními a s omezeními zdrojů
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Projekt
+Klíčové vlastnosti
+je vždy unikátní
+➢ potřeba otevřeného a tvůrčího přístupu
+➢ potřeba použití metodik
+a standardů
+
+má přesné cíle
+➢ zainteresování vrcholového vedení (určuje
+cíle a odpovídá za ně)
+➢ stanovení a sledování metrik cílů
+
+má dané termíny
+➢ Potřeba plánování, určení rozkladu
+prací, včetně zahrnutí příslušných
+rezerv
+
+má danou cenu
+➢ sledování průběhu projektu v určených
+kontrolních bodech
+➢ cíle – výstupy – kvalita – cena - pracnost
+
+má omezené zdroje
+➢ řada účastníků projektu (vzhledem k
+interdisciplinárnímu charakteru projektu)
+musí ještě plnit své běžné úkoly
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Klíčové činnosti vedení projektu
+➢ Příprava
+➢ Plánování
+➢ Organizování
+➢ Delegování
+➢ Motivování
+➢ Řízení
+➢ času
+➢ zdrojů
+➢ peněz
+➢ komunikace
+➢ kvality
+➢ změn
+➢ rizik
+➢ rezerv
+➢ Hodnocení
+a kontrolování
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Výbava účastníků
+řízení a koordinace projektů
+Metodika koordinace projektů
+Kategorizace projektů a nástroje správy portfolia projektů
+
+činnosti
+
+role
+
+role
+
+dokumenty
+
+šablony,
+vzory
+
+Znalosti a zkušenosti
+
+Chlapek, D.: IT_579 Řízení projektů IS/ICT
+
+Metody
+
+dokumenty
+
+Metodika řízení projektu
+činnosti
+
+Metody a nástroje
+
+Nástroje
+plánování
+
+Techniky
+
+Nástroje
+řízení
+
+Metodiky, které budou prezentovány
+v přednáškách
+• MMDIS ŘÍP – nadstavba nad metodikou MMDIS
+(Multidimensional Management and Development of Information
+System) zaměřená na řízení projektů.
+• PMBOK (Project Management Body of Knowledge),
+• PRINCE2 (Projects In Controlled Environments),
+• IPMA standardy kompetencí projektového řízení,
+• RUP (Rational Unified Process), EUP (Enterprise Unified Process),
+• ČSN ISO standardy,
+• Val IT - propojení podnikových cílů a procesů na procesy IS/ICT,
+• ITIL (Information Technology Infrastructure Library),
+• COBIT (Control Objectives for Information and related Technology),
+• CMMI (Capability Maturity Model Integration),
+• Agilní metodiky vývoje sw a řízení projektů
+15
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Stadia řídícího postupu projektu
+Příprava projektu
+
+Naplánování projektu
+
+Provedení projektu
+
+Ukončení projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Řídicí postup projektu versus věcný postup
+Projekt A
+Příprava projektu
+
+Definování cílů a kritérií
+výběrového řízení
+Poptávkové řízení
+
+Naplánování projektu
+
+Zpracování a vyhodnocení
+úvodní studie
+
+Provedení projektu
+
+Vyhlášení výsledků VŘ
+
+Ukončení projektu
+Řídící postup
+
+Příprava projektu
+
+Věcný postup: Výběr IS/ICT
+
+Projekt B
+
+Příprava projektu
+Cílový koncept
+Realizace
+
+Naplánování projektu
+
+Příprava produktivního provozu
+Provedení projektu
+Ukončení projektu
+
+Zahájení produktivního provozu
+Věcný postup: Implementace typového IS dle
+ASAP
+
+Řídící postup
+
+Příprava projektu
+Naplánování projektu
+
+Projekt C
+
+Úvodní studie
+Globální analýza a návrh
+Detailní analýza a návrh
+Implementace
+
+Provedení projektu
+
+Ukončení projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Zavedení
+Věcný postup: Vývoj a implementace IS na míru
+
+Řídící postup
+
+17
+
+Řídicí postup projektu versus věcný postup
+
+Definování cílů a kritérií
+výběrového řízení
+Poptávkové řízení
+
+Úvodní studie
+
+Příprava projektu
+
+Globální analýza a návrh
+
+Cílový koncept
+
+Detailní analýza a návrh
+
+Realizace
+
+Implementace
+Vyhodnocení nabídek
+VP: Výběr IS/ICT
+
+Zavedení do provozu
+VP: Vývoj IS
+
+Příprava produktivního
+provozu
+Zahájení produktivního
+provozu
+VP: Implementace typového IS
+
+Metodiky věcného řešení projektů IS/ICT
+
+Znalostní oblasti a skupiny procesů použity z metodiky PMBOK.
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Skupiny procesů řízení projektů
+
+Fáze věcných postupů
+
+Zahájení
+Plánování
+Provedení
+Sledování a kontrola
+Ukončení
+
+Znalostní oblasti
+
+Řídicí postup projektu versus věcný postup
+
+MVP: Výběr IS/ICT
+
+Realizace
+
+Implementace
+
+Příprava produktivního
+provozu
+
+Zavedení do provozu
+
+Zahájení produktivního
+provozu
+
+MVP: Vývoj IS
+
+MVP: Implementace TASW
+
+Metodiky věcného postupu projektu IS/ICT
+
+Znalostní oblasti a skupiny procesů použity z metodiky PMBOK.
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Skupiny procesů řízení projektů
+
+Cílový koncept
+
+Projekt 5: Provedení
+Auditu bezpečnosti IS/ICT
+
+Vyhodnocení nabídek
+
+Detailní analýza a návrh
+
+Příprava projektu
+
+Projekt 4: Implementace
+TASW pro oblast HR
+
+Poptávkové řízení
+
+Globální analýza a návrh
+
+Projekt 1: Implementace
+TASW pro oblast BI (BW)
+
+Definování cílů a kritérií
+výběrového řízení
+
+Úvodní studie
+
+Projekt 2: Vývoj
+zákaznického IS
+
+Projekt 3: Výběr dodavatele
+integrační platformy
+
+Projekty IS/ICT
+
+Zahájení
+Plánování
+Provedení
+Sledování a kontrola
+Ukončení
+
+Znalostní oblasti
+
+MMDIS ŘÍP
+Dokumenty v postupu projektu
+• Podnět ke zpracování
+projektového záměru
+
+Příprava projektu
+• Projektový záměr
+• Pověřovací dekret
+
+Naplánování projektu
+• Plán projektu
+• Plán etapy
+
+Věcné výstupy
+•
+•
+•
+•
+•
+•
+
+Zápis z jednání
+Předávací protokol
+Akceptační protokol
+Deník projektu
+Projektová změna
+Zpráva z průběžného
+hodnocení etapy
+• Zpráva o čerpání zdrojů projektu
+• Protokol o ukončení etapy
+• Protokol o ukončení
+prací na projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Provedení projektu
+
+Ukončení projektu
+• Závěrečná zpráva
+z projektu
+
+20
+
+4IT414 Řízení projektů IS/ICT
+
+Obsah přednášky
+• Cíle předmětu a podmínky ukončení
+• Základní pojmy
+• Podnikové procesy a služby a IS/ICT
+• Informační strategie a vznik projektů
+• Výběr projektů k realizaci
+• MMDIS ŘÍP – Příprava projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+21
+
+Oblasti řízení IS/ICT
+
+Strategické řízení IS/ICT
+(cíle, architektury, standardy, projekty, harmonogram, rozpočet,
+organizace a pravidla řízení, ...)
+Taktické řízení IS/IT
+Řízení služeb IS/ICT
+
+Řízení zdrojů IS/IT
+
+(3) Řízení (vývoj, nákup prodej)
+služeb ve vztahu
+k zákazníkům a dodavatelům
+
+(2) Plánování,
+organizace,
+integrace,
+koordinace
+rozvoje IS/ICT
+
+(4) Řízení vlastností služeb
+(důvěrnost, bezpečnost, spolehlivost,
+dostupnost, shoda s legislativou,
+integrita, řízení rizik)
+
+(5) Řízení ekonomiky
+- finančních zdrojů
+(6) Řízení personálních zdrojů
+v IS/IT
+
+(7) Řízení datových zdrojů
+(8) Řízení technologických zdrojů
+a konfigurací
+(ASW, ZSW, HW, síť LANa WAN)
+
+Operativní řízení IS/IT
+(9) Řízení jednotlivých projektů
+rozvoje IS/ICT (vývoj, údržba, implementace)
+
+Zdroj: doc. ing. Jan Pour, CSc.
+
+Chlapek, D.: IT_579 Řízení projektů IS/ICT
+
+(10) Řízení provozu IS/ICT
+(služeb a zdrojů)
+
+22
+
+Vztah procesů a služeb IS/ICT
+Model SPSPR
+•
+
+Model SPSPR (dle prof. Voříška) zahrnuje pět
+vrstev:
+1.
+2.
+3.
+4.
+5.
+
+S – Strategické řízení podniku (Strategy),
+P – Podnikové procesy (Business Processes),
+S – Služby podnikové informatiky (ICT Services),
+P – Procesy podnikové informatiky (ICT Processes),
+R – Zdroje podnikové informatiky (ICT Resources).
+
+23
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Vztah procesů a služeb IS/ICT
+Model SPSPR
+Podniková a informační strategie
+Určení: cíle dle BSC
+(finanční, zákaznická, procesní, učení a růstu)
+
+Dodavatelé pro hlavní
+procesy
+
+VRSTVA
+STRATEGICKÉHO
+ŘÍZENÍ
+
+Produkt/
+Služba 1
+
+Hlavní proces 1
+
+Trh
+produkty/
+služby
+dodavatelů
+
+Produkt/
+Služba "p"
+
+Hlavní proces "p"
+
+VRSTVA
+HLAVNÍCH
+PROCESŮ
+= "Business
+Process Value
+MNG"
+
+"S"
+
+Zákazníci
+
+"P"
+
+Trh
+produktů a
+služeb
+podniku
+
+"S"
+
+Trh
+služeb
+IS/ICT
+
+Neinformatická služba /
+Podpůrný proces "pp"
+
+Trh
+služeb
+IS/ICT
+
+Informatický proces1
+
+Trh
+IS/ICT
+zdrojů
+
+Informatická služba "s"
+
+Informatická služba 1
+
+Zdroj 1
+
+Zdroj: prof. Voříšek
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Informatický proces 2
+
+Zdroj 2
+
+Informatický proces j
+
+Zdroj "z"
+
+VRSTVA
+INFORMATICKÝCH
+SLUŽEB
+= "IT Service Value
+MNG"
+
+VRSTVA
+INFORMATICKÝCH
+PROCESŮ
+= "I-Process
+Business Value
+MNG"
+VRSTVA
+INFORMATICKÝCH
+ZDROJŮ
+= "Resource Value
+MNG"
+
+"P"
+"R"
+
+Trh
+IS/ICT
+zdrojů
+
+Pronájem / prodej
+nadbytečných zdrojů
+
+24
+
+Služby IS/ICT
+a vztah k řízení projektů IS/ICT
+Definice Služby IS/ICT (dle prof. Voříška)
+➢
+koherentní aktivity a/nebo informace dodávané poskytovatelem ICT služby příjemci služby. IS/ICT
+služba je vytvářena informatickými procesy, které při svém průběhu konzumují IS/ICT zdroje
+(hardware, software, data, lidé, finance atd.). služba se realizuje na základě dohodnutých obchodních
+a technických podmínek.
+Členění služeb IS/ICT dle předmětu:
+➢
+informační služby,
+kterými poskytovatel příjemci dodává požadovaná data, resp. informaci,
+➢
+služby aplikační
+– např. poskytnutí služby aplikace na podporu výrobních, ekonomických a jiných procesů; nebo také
+zjednodušeně na provoz a správu jednotlivých aplikací bez jasně identifikovaného vztahu k
+podnikovým procesům – např. provoz aplikace SAP R/3,
+➢
+služby infrastrukturní
+– např. vybavení pracoviště uživatele, provoz serverů atd.,
+➢
+služby řízení projektů IS/ICT
+- zahrnují zejména vývoj nebo dodávku požadovaného aplikačního software nebo ICT infrastruktury,
+které jsou řešeny formou projektů IS/ICT. Po dokončení projektu jsou výstupy projektu dále
+realizovány a provozovány zejména formou aplikační nebo infrastrukturní služby. K těmto službám
+řadíme i řízení programů a správu portfolia projektů IS/ICT. Podrobněji viz 8. přednáška
+➢
+podpůrné služby
+– mezi tyto ostatní služby patří např. školení v oblasti IS/ICT, konzultační podpora a poradenství.
+25
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+4IT414 Řízení projektů IS/ICT
+
+Obsah přednášky
+• Cíle předmětu a podmínky ukončení
+• Základní pojmy
+• Podnikové procesy a služby a IS/ICT
+• Informační strategie a vznik projektů
+• Výběr projektů k realizaci
+• MMDIS ŘÍP – Příprava projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+26
+
+Vznik projektů
+
+Aktualizace
+strategie
+Zhodnocení
+podnětů
+a požadavků
+
+Projekt A
+
+Projekt B
+
+Příprava
+a schválení zadání
+projektů
+
+Projekt C
+
+Zhodnocení
+průběhu
+procesů
+
+Projekt D
+
+Podpůrné procesy
+
+Řídící procesy
+
+Hlavní procesy
+
+Projekt E
+
+Koordinace projektů a správa portfolia projektů
+27
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Strategické řízení IS/ICT
+➢strategické řízení IS/ICT je kontinuální proces,
+který musí budovat a neustále udržovat integritu
+IS/ICT na pěti úrovních - jejich společným cílem
+je dát IS/ICT „podnikatelskou hodnotu“, která se
+projeví v přidané hodnotě zboží a služeb
+
+28
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+Zdroj: prof. Voříšek
+
+INFORMAČNÍ STRATEGIE (IST)
+(také Informační koncepce)
+✓
+
+je jednou z dílčích strategií, které navazují na
+Globální strategii - GST (marketingová, finanční,
+personální, obchodní…)
+
+✓
+
+určuje celkovou koncepci IS/ICT podniku tak, aby
+byly optimálně podpořeny celopodnikové cíle
+definované v GST
+
+✓
+
+určuje jednotlivé kroky realizace této koncepce - ty
+jsou definovány jednotlivými informatickými
+projekty
+
+29
+Zdroj: prof. Voříšek
+
+Konceptuální model IST
+výsledky
+SWOT
+analýzy
+
+ASW dostupné
+na trhu
+stav IS/IT
+klíčových
+obchodních
+partnerů
+
+podnikavé
+cíle a
+jejich priority
+
+trendy
+IS/IT
+
+stav IS/IT
+konkurence
+
+výsledky
+BPR
+
+Současný stav transformace
+(projekty)
+IS/IT podniku principy vývoje
+
+Cílový stav IS/IT
+
+funkční a procesní arch.
+
+datová arch.
+
+technologická arch.
+
+SW arch.
+
+HW arch.
+
+org. a legis. aspekty
+
+ekonomické aspekty
+
+pers., soc. a etické aspekty
+
+globální architektura IS/IT
+
+a provozu IS/IT
+
+Zdroj: prof. Voříšek
+
+požadavky
+uživatelů
+
+30
+
+Struktura IST
+IST
+Hlavní část IST
+
+Shrnutí
+Zdroje, cíle a
+východiska
+
+Odkud jdeme? výchozí stav
+
+cíle a charakteristika
+IST
+
+trendy IS/IT
+
+závěry z podnikové
+strategie
+
+dostupné informační
+zdroje a produkty
+IS/IT obchodních
+partnerů
+IS/IT konkurence
+stav IS/IT podniku
+
+Kam jdeme? cílový stav
+
+Přílohy
+Jak transformovat
+stávající do
+cílového stavu?
+
+vize a cíle IS/IT,
+požadavky na IS/IT
+globální
+architektura IS/IT
+funkční a procesní
+architektura
+
+principy řízení vývoje a
+provozu IS/IT
+specifikace
+projektů
+harmonogram
+realizace IST
+
+datová
+architektura
+
+ekonomická
+analýza IST
+
+technologická
+architektura
+softwarová
+architektura
+hardwarová
+architektura
+organizační a
+legislativní aspekty
+pracovní, sociální
+a etické aspekty
+
+31
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+Zdroj: prof. Voříšek
+
+Příklady informačních koncepcí
+orgánů veřejné správy v ČR
+• Příklady informačních koncepcí
+– Informační koncepce ČR
+• Strategie dostupné v Databázi strategií
+– Např. Informační koncepce Plzeňského kraje
+2021-2026 | Databáze strategií - portál pro
+strategické řízení (databaze-strategie.cz)
+
+32
+
+Vazba IS/ICT na podnikové procesy
+Balanced Scorecard - I
+•
+
+Autoři: Robert S. Kaplan, David P. Norton
+
+•
+•
+
+BSC - systém vyvážených ukazatelů výkonnosti organizace
+Řeší střet mezi potřebou fungovat v současném konkurenčním prostředí
+informační společnosti a strnulým modelem finančního účetnictví
+BSC umožňuje stanovení podnikové strategie tak, aby investicemi do
+zákazníků, dodavatelů, zaměstnanců, procesů, technologií a inovací byla
+vytvořena hodnota.
+Umožňuje měřit, jak části podniku vytvářejí hodnotu pro současné a budoucí
+zákazníky a jak se musí zlepšit kvalita zdrojů, systémů a způsobů práce, které
+jsou nezbytné pro zvyšování budoucí výkonnosti
+Způsob komunikace a implementace strategických cílů do operativních cílů
+
+•
+
+•
+
+•
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+33
+
+Vazba IS/ICT na podnikové procesy
+Balanced Scorecard - II
+•
+•
+
+Metoda je chápána jako strategický manažerský systém
+Cíle a měřítka BSC vycházejí z vize a strategie podniku, sledují výkonnost ze
+čtyř perspektiv
+–
+–
+–
+–
+
+•
+
+Finanční
+Zákaznické
+Interních procesů
+Učení se a růstu
+
+V každé perspektivě se určují
+– Cíle
+– Metriky (např. návratnost, přidaná hodnota, spokojenost zákazníků, podíl na
+trhu, jakost, náklady, doba odezvy, spokojenost zaměstnanců, dostupnost IS/IT)
+– Záměry
+– Iniciativy
+
+•
+
+BSC poskytuje východisko pro převedení strategie do operativního řízení
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+34
+
+Vazba IS/ICT na podnikové procesy
+• Jedním z hlavních nedostatků při zadávání a řízení projektů je
+nedostatečné provázání chystaných změn v oblasti IS/ICT s
+podnikovými procesy.
+• Informační strategie, která má určovat další směr rozvoje IS/ICT,
+nebývá dostatečně precizně provázána na podnikové cíle a procesy.
+• Jeden z možných přístupů zlepšení
+viz Učeň, P.: Zvyšování výkonnosti firmy na bázi potenciálu zlepšení.
+Grada Publishing, a. s., Praha, 2008. 192 s. ISBN 978-80-247-2472-0.
+• Metodika zvyšování výkonnosti firmy na bázi potenciálu zlepšení je
+založena:
+– na stanovení „absolutního potenciálu zlepšení (APZ)“
+– a „reálného potenciálu zlepšení (RPZ)“ podnikových procesů.
+35
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Vazba IS/ICT na podnikové procesy
+Metodika RPZ (dle P. Učně)
+Výchozí stav,
+hodnota 1.snímku
+
+APZ - 100%, Best practices
+
+HR 5%
+Finance 20%
+
+75%
+60%
+
+60%
+70%
+
+Prodej 15%
+70%
+
+30%
+
+50%
+
+60%
+
+Výroba 25%
+
+Doprava 5%
+80%
+
+30%
+
+70%
+75%
+80%
+
+Logistika 30%
+RPZ - požadovaný stav
+
+hodnota 2.snímku
+(Bonus)
+
+36
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Vazba IS/ICT na podnikové procesy
+Metodika RPZ (dle P. Učně)
+1.
+
+2.
+
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+
+10.
+11.
+
+určení základního kontextu podnikového procesu: cíl procesu, určeni zákazníci procesu, produkty/služby procesu
+pro zákazníky a podmínky jejich dodání/poskytování, vlastník procesu – který zodpovídá za kontinuální
+zlepšování procesu;
+určení rozšířeného kontextu podnikového procesu: způsob průběhu, podmínky průběhu, zajištění zdrojů procesů,
+včetně organizačních a personálních, návazně množiny klíčových znalostí. Určení klíčových aktivit procesů a
+služeb IS/ICT podnikový proces podporujících;
+změření (pásmové hodnocení) současné úrovně zralosti procesu;
+stanovení množiny metrik, kterými bude proces měřen. Metriky jsou vztaženy ke klíčovým aktivitám procesu;
+snímkování současného stavu podnikových procesů, tj. první měření v definovaných metrikách;
+určení cílových („prahových“ hodnot jednotlivých metrik) podnikového procesu;
+stanovení způsobu (množina opatření) dosažení požadovaného stavu („prahových“ hodnot) procesu;
+určení způsob nastavení (parametrů) služeb IS/ICT, které jsou potřebné do dosažení požadovaného stavu procesu.
+určení (na základě kroků 4. – 8.) APZ a RPZ; přičemž APZ je téměř vždy > RPZ;
+–
+APZ je určen
+•
+absolutní světovou špičkou (best practices),
+•
+standardem v odvětví (benchmarking),
+–
+RPZ zohledňuje
+•
+absorpční schopnost podniku,
+•
+limity firmy v daných podmínkách .
+
+specifikace opatření, kterými bude dosaženo RPZ;
+posouzení, která opatření budou realizována formou projektů IS/ICT.
+37
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Vznik projektů
+
+Aktualizace
+strategie
+Zhodnocení
+podnětů
+a požadavků
+
+Projekt A
+
+Projekt B
+
+Příprava
+a schválení zadání
+projektů
+
+Projekt C
+
+Zhodnocení
+průběhu
+procesů
+
+Projekt D
+
+Podpůrné procesy
+
+Řídící procesy
+
+Hlavní procesy
+
+Projekt E
+
+Koordinace projektů a správa portfolia projektů
+38
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+4IT414 Řízení projektů IS/ICT
+
+Obsah přednášky
+• Cíle předmětu a podmínky ukončení
+• Základní pojmy
+• Podnikové procesy a služby a IS/ICT
+• Informační strategie a vznik projektů
+• Výběr projektů k realizaci
+• MMDIS ŘÍP – Příprava projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+39
+
+Výběr projektů IS/ICT
+•
+
+Součást strategického řízení IS/ICT
+
+•
+
+Nejčastější postupy zdůvodnění a výběr projektů IS/ICT k řešení:
+– direktivní nařízení vedení společnosti, legislativy nebo externího subjektu,
+– posouzení potřebnosti změny IS/ICT příležitostí a ohrožení, přínosů a rizik,
+– nástroje investičního managementu - analýzy
+• doby návratnosti,
+• čisté současné hodnoty,
+• míry návratnosti,
+• vnitřní míry návratnosti projektové investice,
+– použití kritérií (stanovených na základě vybraných parametrů) a jejich
+definovaných vah a posouzení pomocí metod vícekriteriálního rozhodování,
+– použití metody Balance scorecard ,
+– použití metody absolutních a reálných potenciálů zlepšení procesů.
+
+Na rozhodování o projektu může mít vliv i znalost a schopnost určit velikost výstupu
+projektu IS/ICT, např. informačního systému – viz např. metoda FPA.
+•
+•
+•
+
+Používána kombinace metod – viz také práce na cvičení
+Vybrané projekty se stanou součástí Plánu projektů IS/ICT.
+Jednotlivé projekty jsou řízeny dle pravidel určených metodikou řízení projektu IS/ICT,
+tj. metodikou řídicího a věcného postupu.
+
+40
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+4IT414 Řízení projektů IS/ICT
+
+Obsah přednášky
+• Cíle předmětu a podmínky ukončení
+• Základní pojmy
+• Podnikové procesy a služby a IS/ICT
+• Informační strategie a vznik projektů
+• Výběr projektů k realizaci
+• MMDIS ŘÍP – Příprava projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+41
+
+MMDIS ŘÍP
+Dokumenty v postupu projektu
+• Podnět ke zpracování
+projektového záměru
+
+Příprava projektu
+• Projektový záměr
+• Pověřovací dekret
+
+Naplánování projektu
+• Plán projektu
+• Plán etapy
+
+Věcné výstupy
+•
+•
+•
+•
+•
+•
+
+Zápis z jednání
+Předávací protokol
+Akceptační protokol
+Deník projektu
+Projektová změna
+Zpráva z průběžného
+hodnocení etapy
+• Zpráva o čerpání zdrojů projektu
+• Protokol o ukončení etapy
+• Protokol o ukončení
+prací na projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Provedení projektu
+
+Ukončení projektu
+• Závěrečná zpráva
+z projektu
+
+42
+
+Projektový záměr - I
+• Zpracovává pověřený pracovník (NE budoucí vedoucí
+projektu!)
+• Identifikační údaje projektového záměru (včetně identifikace
+sponzora)
+• Důvody projektu
+• Vazba na strategické cíle z informační koncepce (IST)
+• Cíle projektu (přímé i nepřímé) – ke každému cíli nutno uvést
+metriku a indikátor dosažení cíle, tj. cílovou hodnotu metriky
+• Přínosy projektu
+• Finanční ukazatele
+• Předpoklady a omezení projektu
+43
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Projektový záměr - II
+• Kritické faktory projektu (vycházejí ze SWOT analýzy)
+• Které činnosti nejsou předmětem projektu (velmi užitečný
+údaj)
+• Kategorie a typ projektu
+• Vazba na ostatní projekty a úlohy IS/ICT
+• Hlavní výstupy projektu, včetně metrik a indikátorů
+• Etapy projektu, jejich termíny, návaznosti, vazba na výstupy
+• Odhadované náklady
+• Požadované zdroje
+• Vyjádření sponzora, uživatele, koordinátora projektů
+44
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Projektový záměr - III
+
+45
+
+Úvodní studie – součást řídicího postupu projektu?
+• Zadání projektu – analýza současného stavu
+– Cíle ÚST, seznam problémů, požadavků a priority jejich řešení, globální popis
+procesů systému, organizační struktury, infrastruktury, popis vztahů na jiné
+projekty a systémy, realizační tým
+
+• Specifikace požadavků na systém
+– Popis základních požadavků na systém (výsledek analýzy požadavků),
+požadavky funkční (co) a nefunkční (technologie, dostupnost, distribuce…)
+
+• Koncepce navrhovaného systému
+– Návrh procesních změn, konceptuální návrh hlavních funkcí budoucího
+systému, globální objektový model, popis rozhraní systému (na ostatní
+systémy). Popis navrhovaných alternativ způsobu realizace. Návrh
+organizačních změn, personální vlivy, odhady nákladů a přínosů
+
+• Akceptační procedura a plán testování
+– Dohoda o postupu a způsobu schvalování systému, přístup k testování každého
+hlavního požadavku
+
+• Plán vývoje systému
+– Plán dalších etap pro realizaci vybrané alternativy
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Kategorizace projektů
+• Kategorizace projektů – dle podkladů v Moodle a v MS
+Teams „4IT414_Kategorizace_projektu“
+• Kategorizace na kategorie zlatá, stříbrná, bronzová umožňuje:
+➢ lépe přizpůsobit dokumentační zátěž projektu, např. pro zlaté projekty jsou
+povinné všechny řídicí dokumenty, včetně deníku projektu. Pro ostatní
+kategorie jsou některé řídicí dokumenty volitelné,
+➢ adekvátně kategorii nastavit kontrolní body projektu, např. u bronzového
+projektu je jednání řídicí komise nastaveno pouze na začátek projektu a pak
+již jen na konce etap a konec projektu, u zlatého projektu se schází řídicí
+komise častěji, např. každý týden.
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+47
+
+Metrika
+Přesně vymezený finanční či nefinanční ukazatel, nebo
+hodnotící kritérium, který je používán k hodnocení
+efektivnosti konkrétní oblasti podnikového výkonu a
+jeho efektivní podpory prostředky IS/ICT
+Pozn.: Příklady správně a špatně nastavených metrik a
+indikátorů jsou uvedeny v Moodle
+https://moodle.vse.cz/mod/page/view.php?id=422358.
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+48
+
+Metriky v informatice
+•
+•
+•
+•
+
+Metriky tvorby a vývoje SW
+Metriky interní výkonnosti IS/ICT
+Metriky užití IS/ICT ( interní SLA)
+Metriky efektů (přínosů) z inovace IS/ICT
+• interní
+• dodavatelské
+• Metriky projektů IS/ICT
+– V průběhu projektu – akceptace, kvality,…
+– Po náběhu – metriky usazování
+
+Podrobnější informace: Ing. Pavel Učeň, CSc.
+
+49
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+Zdroj: Ing. Učeň
+
+Tvrdé metriky
+➢ objektivně měřitelné ukazatele, sledující vývoj
+podnikových cílů, klíčových aktivit, či jsou zaměřeny
+přímo na zákazníka
+➢ jejich měření je relativně jednoduché
+
+50
+Zdroj: Ing. Učeň
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Tvrdé metriky – příklady
+– zisk
+– průtok
+– % růst tržeb
+– volné cash-flow
+– Průběžná doba vyřízení objednávky
+– Doba odezvy na požadavky a stížností
+– Nákladovost procesů
+– Překročení pracnosti a rozpočtu projektu
+
+51
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+Zdroj: Ing. Učeň
+
+Měkké metriky
+• Měří úroveň informatické podpory hlavních
+procesů.
+• Hodnotí míru vytvoření očekávaných
+potenciálních efektů inovací IS/ICT
+• Stanovení měkkých metrik je obtížnější a časově
+náročnější
+• potřeba objektivizovat postupy měření
+52
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+Zdroj: Ing. Učeň
+
+Měkké metriky - příklady
+– Míra podpory tvorby strategického plánu podniku
+– Míra podpory kapacitního plánování výroby
+– Míra podpory řízení projektů IS/ICT
+– Úroveň sledování kvality výroby
+– Úroveň řízení skladu ND
+– Míra podpory řízení nákladových středisek
+– Úroveň sledování a analýz nákladů
+– Míra podpory rozúčtování nákladů
+
+53
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+Zdroj: Ing. Učeň
+
+MMDIS ŘÍP
+Dokumenty v postupu projektu
+• Podnět ke zpracování
+projektového záměru
+
+Příprava projektu
+• Projektový záměr
+• Pověřovací dekret
+
+Naplánování projektu
+• Plán projektu
+• Plán etapy
+
+Věcné výstupy
+•
+•
+•
+•
+•
+•
+
+Zápis z jednání
+Předávací protokol
+Akceptační protokol
+Deník projektu
+Projektová změna
+Zpráva z průběžného
+hodnocení etapy
+• Zpráva o čerpání zdrojů projektu
+• Protokol o ukončení etapy
+• Protokol o ukončení
+prací na projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Provedení projektu
+
+Ukončení projektu
+• Závěrečná zpráva
+z projektu
+
+54
+
+Pověřovací dekret
+•
+•
+•
+•
+•
+•
+•
+
+Jméno pověřovaného
+Jméno pověřujícího
+Role, jejímž výkonem je pověřován
+Identifikační údaje projektu
+Platnost pověření
+Odpovědnosti
+Pravomoci nezbytné k zajištění výkonu funkce, které tímto
+dokumentem pověřující deleguje na pověřovaného
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+

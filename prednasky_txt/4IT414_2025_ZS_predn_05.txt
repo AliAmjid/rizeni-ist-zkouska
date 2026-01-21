@@ -1,0 +1,1789 @@
+4IT414 Řízení projektů IS/ICT
+
+Pátá přednáška
+• Provedení projektu
+• Ukončení projektu
+• Metodiky řízení projektů - zahájení.
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Program přednášek
+Týden
+1.
+2.
+
+Datum
+
+Program
+
+Základní pojmy, vlastnosti projektu, vztah k IS/ICT. Vznik projektu. Informační strategie,
+životní cyklus projektu. Příprava projektu.
+Role v projektu a řídící komise. Naplánování projektu – zahájení. Naplánování projektu a
+24.09.2025
+techniky - zahájení
+17.09.2025
+
+3.
+
+01.10.2025 Naplánování projektu a techniky. Automatizované nástroje.
+
+4.
+
+08.10.2025
+
+5.
+
+15.10.2025 Provedení projektu. Ukončení projektu. Metodiky řízení projektů - zahájení
+
+6.
+
+22.10.2025 Metodiky řízení projektů - přehled. Implementace metodiky a nástrojů pro řízení projektů.
+
+7.
+
+29.10.2025 Trendy v projektovém řízení – externí přednáška – povinná účast
+
+8.
+
+05.11.2025 Inovační týden – neprobíhá standardní rozvrhovaná výuka
+
+9.
+
+11.
+
+12.11.2025 Metodika PRINCE2 – externí přednáška – povinná účast.
+Řízení projektů typu příprava nabídky v nadnárodní společnosti – externí přednáška
+19.11.2025
+– povinná účast.
+26.11.2025 Agilní řízení projektů – externí přednáška – povinná účast
+
+12.
+
+03.12.2025 Řízení komplexních projektů – externí přednáška – povinná účast.
+
+13.
+
+10.12.2025
+
+10.
+
+Chlapek, D.: 4IT218 Databáze
+
+Kritické faktory a rizika v projektu. Teorie omezení a kritický řetěz v podmínkách řízení
+projektů.
+
+Projektová kancelář. Pojetí řízení projektů jako služby. Správa a řízení znalostí. Sociální a
+psychologické dimenze řízení projektů IS/ICT. Současnost v projektovém řízení.
+
+MMDIS ŘÍP
+Dokumenty v postupu projektu
+• Podnět ke zpracování
+projektového záměru
+
+Příprava projektu
+• Projektový záměr
+• Pověřovací dekret
+
+Naplánování projektu
+• Plán projektu
+• Plán etapy
+
+Věcné výstupy
+•
+•
+•
+•
+•
+•
+
+Zápis z jednání
+Předávací protokol
+Akceptační protokol
+Deník projektu
+Projektová změna
+Zpráva z průběžného
+hodnocení etapy
+• Zpráva o čerpání zdrojů projektu
+• Protokol o ukončení etapy
+• Protokol o ukončení
+prací na projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Provedení projektu
+
+Ukončení projektu
+• Závěrečná zpráva
+z projektu
+
+Provedení projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Provedení projektu - činnosti
+➢ Zahájení projektu
+➢ Budování a formování týmu
+➢ Zahájení etapy projektu
+➢ Sledování postupu prací
+➢ Vyhodnocování vnějších vlivů
+➢ Vyhodnocení postupu projektu
+➢ Úprava parametrů projektu (obsah, rozpočet, harmonogram,
+výstupy, kvalita, změnové řízení)
+➢ Kontrola kvality
+➢ Akceptační řízení
+➢ Ukončení etapy
+➢ Ukončení prací na projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+MMDIS ŘÍP
+Dokumenty v postupu projektu
+• Podnět ke zpracování
+projektového záměru
+
+Příprava projektu
+• Projektový záměr
+• Pověřovací dekret
+
+Naplánování projektu
+• Plán projektu
+• Plán etapy
+
+Věcné výstupy
+•
+•
+•
+•
+•
+•
+
+Zápis z jednání
+Předávací protokol
+Akceptační protokol
+Deník projektu
+Projektová změna
+Zpráva z průběžného
+hodnocení etapy
+• Zpráva o čerpání zdrojů projektu
+• Protokol o ukončení etapy
+• Protokol o ukončení
+prací na projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Provedení projektu
+
+Ukončení projektu
+• Závěrečná zpráva
+z projektu
+
+Deník projektu
+•
+
+Činnost
+–
+
+•
+
+Problémy
+–
+
+•
+
+vzniklé problémy, komentáře a reakce na ně
+
+Poznámky
+–
+
+•
+
+průběh řešení činností projektu
+
+poznámky a komentáře k průběhu projektu
+
+je podkladem pro zpracování zpráv (z průběhu etapy, projektu, ..)
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Kontroly projektu
+• procento dokončenosti je pro sledování postupu
+nespolehlivé
+• předmětem kontroly by neměly být jednotlivé činnosti,
+ale ukončené výstupy
+• kontrolní schůzky (body) projektu - základní nástroj
+řízení projektu
+• zprávy o stavu řešení projektu (etapy)
+• použití EVM – viz další výklad
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Zpráva o čerpání zdrojů projektu
+•
+
+•
+
+•
+
+Stav rozpočtu
+• plánované výdaje během období
+• skutečné výdaje
+• odchylka skutečných výdajů od plánu
+• plánované celkové výdaje ke konci období
+• skutečné celkové výdaje ke konci období
+• odchylka celkových výdajů
+Zhodnocení průběhu etapy
+• postup etapy
+• práce členů týmu
+• čerpání rozpočtu
+• vyhodnocení vzniklých problémů a změn
+Výhled plnění rozpočtu v dalším období
+• plánované výdaje během období
+• předpokládaná odchylka skutečných výdajů od plánu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Zpráva z průběžného hodnocení
+etapy
+• Stav v provedených činnostech
+– plánované činnosti, které nezačaly
+– zahájené činnosti, které nebyly plánovány
+– nedokončené činnosti oproti plánu
+• Hlavní události v hodnoceném období
+– provedené činnosti
+– nedostatky vzhledem k závěrům předchozího průběžného
+hodnocení
+– problémy etapy, včetně návrhu variant jejich řešení
+• Výhled plnění plánu v dalším období
+– milníky, které mají být v následujícím období splněny a činnosti,
+které pokračují či budou zahájeny.
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Zpráva z průběžného hodnocení
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Zpráva z průběžného hodnocení
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Zpráva z průběžného hodnocení
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Akceptační protokol
+• Sestavuje Tým akceptace (zástupci všech tří
+zúčastněných stran)
+• Obsah protokolu
+– Popis akceptovaného výstupu projektu
+– Seznam akceptačních kritérií
+– Připomínky k výstupu projektu
+– Vyjádření týmu akceptace k akceptovanému výstupu
+• „AKCEPTOVÁNO BEZ VÝHRAD“,
+• „AKCEPTOVÁNO S VÝHRADAMI“
+• „NEAKCEPTOVÁNO“
+
+– Případné určení termínu pro odstranění nedostatků
+
+• Součástí akceptace není vlastní testování, ale
+zhodnocení výstupů z jednotlivých typů testů.
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Změnové řízení
+• je postup pro uplatnění, posouzení a řešení změny
+obsahu, rozsahu, cílů, termínů a rozpočtu projektu
+• požadavek na změnu může podat kdokoli z členů
+organizační struktury projektu vedoucímu projektu
+• vedoucí projektu zpracovává dokument projektová
+změna
+• projektovou změnu projednává a schvaluje (či
+odmítá) řídící komise projektu
+• realizaci schválené projektové změny provádí
+vedoucí projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Projektová změna
+• Popis navrhované změny
+• Odůvodnění změny - smyslu a nezbytnosti
+• Návrh případné úpravy parametrů projektu (výstupy,
+harmonogram, kvalita, zdroje, rozpočet)
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Protokol o ukončení etapy
+•
+•
+•
+•
+
+Rekapitulace výsledku etapy
+Zhodnocení průběhu etapy
+Problémy a potřeby zjištěné v průběhu etapy
+Souhrn jednotlivých projektových změn
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Protokol o ukončení prací na
+projektu
+•
+•
+•
+•
+
+Zhodnocení výsledků projektu
+Zjištěné výhrady a připomínky
+Seznam odchylek od Projektového záměru
+Seznam souvisejících dokumentů
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Náklady projektu
+• sledujeme odchylky od plánu
+• nutnost určit důvody odchylek (odlišná pracnost,
+zvýšení ceny, inflace, zvýšení režijní sazby, změny v
+zadání projektu, ...)
+• standardy musí obsahovat i nastavení formy a
+způsobu sledování nákladů na projekty
+• nelze sledovat pouze soulad náběhu skutečných
+nákladů ku plánovaným nákladům, ale vždy je nutno
+porovnávat i množinu dosažených výstupů
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Základní struktura financování projektu
+Cena projektu – cena kontraktu (z projektového záměru)
+Částka pro projekt
+Částka pro směrný plán
+Rozpočty
+etap
+
+REŽIE
+
+ZISK
+
+Rezerva
+
+Společné
+výdaje
+
+20
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+EVA (EVM) – Analýza (řízení) vytvořené hodnoty
+•
+•
+•
+•
+
+•
+
+•
+
+Metoda používaná v projektovém řízení od šedesátých let minulého století.
+Cílem metody je zhodnotit hodnotu vykonaného úsilí na projektu z pohledu v určitém
+časovém okamžiku.
+Hodnotou se rozumí vynaložené úsilí či náklady
+Směrný plán (Baseline Plan) je uložený a pojmenovaný časový snímek plánu projektu. Ukládá
+se pro pozdější srovnání se skutečností nebo variantami plánu. Vždy se ukládá před zahájením
+stadia Provedení projektu.
+Základní ukazatele:
+➢ PV (Planned value) = BCWS (Budgeted Cost for Work Scheduled)
+= rozpočtované, plánované náklady plánovaných prací ze směrného plánu.
+➢ EV (Earned value) = BCWP (Budgeted Cost for Work Performed)
+= dosažená hodnota, tedy rozpočtové (plánované) náklady na skutečně provedenou práci.
+➢ AC (Actual cost) = ACWP (Actual Cost of Work Performed)
+= skutečně vynaložené náklady provedených prací k určitému datu
+➢ BAC (Budget at completion)
+= výpočet výše rozpočtu při dokončení = celkové rozpočtované náklady
+V ideálně řízeném projektu platí PV = AC = EV a po skončení projektu i = BAC
+nebo také
+BCWS = BCWP = ACWP
+21
+
+EVA (EVM) – Analýza (řízení) vytvořené hodnoty
+➢
+
+➢
+
+➢
+
+EV (Earned value) = BCWP (Budgeted Cost for Work Performed)
+▪ rozpočtové (plánované) náklady na skutečně provedenou práci,
+▪ počítá se jako procento dokončené práce z celkového plánovaného rozpočtu (BAC)
+▪ u činností, které nebyly zahrnuty ve směrném plánu (odkud se získávají náklady úkolů/prací) je EV takové
+činnosti nula.
+SV - Schedule Variance
+▪ = odchylka plánu z hlediska harmonogramu, tj. rozdíl mezi rozpočtovými náklady provedených a
+plánovaných prací
+▪ SV= EV (BCWP) - PV (BCWS)
+▪ záporná hodnota SV signalizuje zpoždění,
+▪ kladná – projekt je před časovým plánem,
+▪ 0 = projekt probíhá přesně dle plánu
+CV - Cost Variance
+▪ CV= EV (BCWP) - AC (ACWP).
+▪ = odchylka nákladů, tj. rozdíl mezi plánovanými náklady provedených prací a skutečnými náklady
+provedených prací.
+▪ CV = 0 = náklady odpovídají množství získané hodnoty,
+▪ CV > 0 = dosažená hodnota je větší než jsou aktuální rozpočtované náklady projektu,
+▪ CV < 0 = došlo k překročení rozpočtovaných nákladů.
+22
+
+EVA (EVM) – Analýza (řízení) vytvořené hodnoty
+➢ EAC - Estimate At Completion
+▪ odhad nákladů na dokončení, tj. prognóza nákladů v okamžiku ukončení - prováděný v
+okamžiku kontroly projektu
+
+➢ VAC - Variance At Completion
+▪ odchylka nákladů v okamžiku dokončení. VAC = BAC – EAC.
+➢ ETC – Estimate To Complete
+▪ odhad na dokončení. Kalkulace rozpočtované zbývající práce vůči CPI.
+ETC = (BAC – BCWP) / CPI.
+➢ % Done - Percent Complete
+▪ poměr rozpočtovaných nákladů na provedenou práci vůči celkovým
+rozpočtovaným nákladům (BCWP/BAC)
+➢ TCPI – To Complete Performance Index (Verification Factor)
+▪ (BAC – BCWP) / (EAC – ACWP)
+23
+
+Earned Value Management – EVM (EVA)
+
+➢ SPI - Schedule Performance Index
+= ukazatel plnění (výkonnosti) plánu, tj. poměr vykonané a plánované
+práce. SPI = BCWP/BCWS. Umožní srovnávat s jinými projekty.
+Hodnota < 1 negativní signál - zpoždění.
+➢ CPI - Cost Performance Index (Performance Factor)
+= ukazatel čerpání nákladů, tj. poměr rozpočtových nákladů ke skutečně
+čerpaným nákladům v časovém okamžiku. CPI = BCWP / ACWP.
+Hodnota < 1 negativní signál.
+➢ ETC – Estimate To Complete
+= odhad na dokončení. Kalkulace rozpočtované zbývající práce vůči CPI.
+ETC = (BAC – BCWP) / CPI.
+➢ SV - Schedule Variance
+= odchylka plánování, tj. rozdíl mezi rozpočtovými náklady provedených a
+plánovaných prací. SV=BCWP-BCWS, SV > 0 práce v předstihu x plánu
+➢ CV - Cost Variance
+= odchylka nákladů, tj. rozdíl mezi plánovanými náklady provedených prací
+a skutečnými náklady provedených prací. CV=BCWP-ACWP. Záporná
+hodnota = překročení rozpočtu, kladná = nedočerpání nákladů.
+
+➢ ACWP – Actual Cost of Work Performed (AC)
+= skutečně vynaložené náklady provedených prací k určitému datu.
+
+➢ BCWS – Budgeted Cost for Work Scheduled (Planned Value - PV)
+= rozpočtované, plánované náklady plánovaných prací, tj. náklady ze
+směrného plánu.
+➢ BCWP - Budgeted Cost for Work Performed (Earned Value - EV)
+= rozpočtové náklady na provedenou práci, kombinace skutečných a
+rozpočtovaných hodnot
+➢ BAC – Budget At Completion
+= celkové rozpočtované náklady (ze směrného plánu)
+➢ EAC - Estimate At Completion
+= odhad nákladů na dokončení, tj. prognóza nákladů v okamžiku
+ukončení - prováděný v okamžiku kontroly projektu
+
+24
+
+Zdroj např.: Practice standard for earned value management. Newton Square: Project
+Management Institute, 2011. ISBN 978-1-935589-35-8.
+
+Vyhodnocení odchylek
+CV SV Výklad
+
++
+
+-
+
+Úkol ještě nebyl zahájen, nebo byl zahájen a bylo užito méně zdrojů než
+předpokládá plán.
+
+-
+
+-
+
+Náklady jsou přečerpány a časové plnění je ve skluzu.
+
+-
+
++
+
+Zvýšené náklady byly s vysokou pravděpodobností užity na vytvoření
+časového náskoku.
+
++
+
++
+
+Projekt probíhá podle plánu nákladů a v předpokládaném časovém rámci.
+
+Zdroj: SVOZILOVÁ, A. Projektový management.
+1. vydání. Praha: Grada, 2006. 356 s. ISBN 80-247-1501-5.
+
+25
+
+EVA (EVM) – Analýza (řízení) vytvořené hodnoty
+➢
+
+➢
+
+SPI - Schedule Performance Index
+▪ = ukazatel plnění (výkonnosti) plánu, tj. poměr vykonané a plánované práce. SPI = EV / PV. Umožní
+srovnávat s jinými projekty.
+▪ Hodnota < 1 negativní signál - zpoždění.
+CPI - Cost Performance Index (Performance Factor)
+▪ = ukazatel čerpání nákladů, tj. poměr rozpočtových nákladů ke skutečně čerpaným nákladům v časovém
+okamžiku. CPI = EV / AC.
+▪ Hodnota < 1 negativní signál.
+
+CPI
+Úspora nákladů.
+Projekt ve zpoždění.
+
+1,5
+
+Úspora nákladů.
+Projekt v předstihu.
+SPI
+
+1
+1,5
+
+0,5
+
+Náklady překročeny.
+Projekt ve zpoždění.
+
+0,5
+
+Náklady překročeny.
+Projekt v předstihu.
+26
+
+Je třeba sledovat trend vývoje
+ukazatelů
+• SPI < 1
+– Negativní signál,
+zpoždění, dodána
+menší hodnota, než je
+plánováno
+
+• CPI < 1
+– Negativní signál,
+náklady nabíhají
+rychleji, než je
+plánováno
+27
+
+Zpráva z průběžného hodnocení
+pokud používáte robustnější nástroj (jako např. MS Project) tak níže uvedené
+údaje jsou automatizovaně generovány
+4. Náklady a analýza vytvořené hodnoty (EVA) k termínu vypracování zprávy
+PV –
+plánovaná
+hodnota
+(BCWS)
+
+EV –
+vytvořená
+hodnota
+(BCWP)
+
+AC –
+skutečné
+náklady
+(ACWP)
+
+SPI –
+ukazatel
+plnění plánu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+CPI – ukazatel
+čerpání
+nákladů
+
+CV –
+odchylka
+nákladů
+
+SV –
+odchylka
+plánování
+
+EAC – prognóza
+celkových
+nákladů
+
+TEAC –
+prognóza délky
+projektu
+
+Prognóza data ukončení
+projektu
+
+4IT414 Řízení projektů IS/ICT
+
+Pátá přednáška
+• Provedení projektu
+• Ukončení projektu
+• Metodiky řízení projektů - zahájení.
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+MMDIS ŘÍP
+Dokumenty v postupu projektu
+• Podnět ke zpracování
+projektového záměru
+
+Příprava projektu
+• Projektový záměr
+• Pověřovací dekret
+
+Naplánování projektu
+• Plán projektu
+• Plán etapy
+
+Věcné výstupy
+•
+•
+•
+•
+•
+•
+
+Zápis z jednání
+Předávací protokol
+Akceptační protokol
+Deník projektu
+Projektová změna
+Zpráva z průběžného
+hodnocení etapy
+• Zpráva o čerpání zdrojů projektu
+• Protokol o ukončení etapy
+• Protokol o ukončení
+prací na projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Provedení projektu
+
+Ukončení projektu
+• Závěrečná zpráva
+z projektu
+
+Ukončení projektu
+•
+•
+•
+•
+•
+•
+•
+
+Analýza postupu projektu
+Analýza dosažených výsledků projektu
+Analýza čerpání rozpočtu
+Analýza čerpání zdrojů projektu
+Analýza a vyhodnocení práce členů týmů
+Zobecnění poznatků a zkušeností z projektu - podklad pro aktualizaci
+metodiky řídícího a/nebo věcných postupů projektu
+Závěrečné zhodnocení úspěšnosti projektu
+
+Chlapek, D.: IT_579 Řízení projektů IS/ICT
+
+Závěrečná zpráva z projektu
+• Zhodnocení výsledků projektu
+– základní časové a věcné údaje o projektu
+– cíle projektu a jejich splnění
+– zhodnocení úspěšnosti projektu
+• Zhodnocení průběhu projektu
+– dodržení harmonogramu
+– řízení projektu
+– práce členů týmů a jejich podílu na dosažení cílů projektu
+– čerpání rozpočtu
+– úroveň spolupráce mezi sponozorem, uživatelem a dodavatelem
+• Zjištěné potřeby a možnosti úprav standardů a metodik
+• Ostatní problémy a potřeby zjištěné v průběhu projektu
+
+Chlapek, D.: IT_579 Řízení projektů IS/ICT
+
+ZÁVĚREČNÁ ZPRÁVA Z PROJEKTU
+
+ZÁVĚREČNÁ ZPRÁVA Z PROJEKTU
+
+ZÁVĚREČNÁ ZPRÁVA Z PROJEKTU
+
+MMDIS ŘÍP
+Dokumenty v postupu projektu
+• Podnět ke zpracování
+projektového záměru
+
+Příprava projektu
+• Projektový záměr
+• Pověřovací dekret
+
+Naplánování projektu
+• Plán projektu
+• Plán etapy
+
+Věcné výstupy
+•
+•
+•
+•
+•
+•
+
+Zápis z jednání
+Předávací protokol
+Akceptační protokol
+Deník projektu
+Projektová změna
+Zpráva z průběžného
+hodnocení etapy
+• Zpráva o čerpání zdrojů projektu
+• Protokol o ukončení etapy
+• Protokol o ukončení
+prací na projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Provedení projektu
+
+Ukončení projektu
+• Závěrečná zpráva
+z projektu
+
+4IT414 Řízení projektů IS/ICT
+
+Pátá přednáška
+• Provedení projektu
+• Ukončení projektu
+• Metodiky řízení projektů - zahájení.
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Metodologie, metodika, metoda, …
+• metodologie
+– Teorie vědeckých metod. Vzniká jako způsob sebepoznání (sebereflexe) vědy, jež zkoumá kromě
+svého předmětu i způsoby a možnosti výzkumu. Na empirické úrovni vědeckého poznání jsou
+hlavními metodami pozorování a experiment, které se od pouhého pozorování liší tím, že je řízen
+(zasahuje do sledovaného jevu).
+• metodika tvorby IS/ICT
+– Doporučený souhrn fází, etap, přístupů, zásad, postupů, pravidel, dokumentů, řízení, metod, technik a
+nástrojů pro tvůrce informačních systémů, který pokrývá celý životní cyklus informačního systému.
+Určuje kdo, kdy, co a proč má dělat během vývoje a provozu IS.
+• metoda tvorby IS
+– Určuje co je třeba dělat v určité fázi činnosti vývoje či provozu IS. Metoda je vždy zatížena určitým
+přístupem, jako je např. funkční přístup, datový přístup anebo například objektový přístup. S
+přihlédnutím k této charakteristice řeší každá metoda postup činností v určité uzavřené části (jedna
+nebo několik fází) procesu vývoje systému nebo pouze z některého úhlu pohledu na systém (data,
+funkce, sw, hw, atd.)
+• metodický prvek
+– Rozlišitelná a samostatně popsatelná část standardu, metodiky, metodického vzoru. Mezi metodické
+prvky patří například proces, fáze, produkt, metoda, standard, metrika, role.
+• metodický vzor
+– Je tvořen přizpůsobením metodiky pro určitou doménu, typ řešení, přístup k řešení a způsob řešení .
+Metodický vzor přenáší znalosti a zkušenosti.Metodický vzor je tvořen stejnými prvky jako metodika
+tvorby IS.
+• metodický rámec
+– Kolekce metodických vzorů pro různé domény, typy řešení a způsoby řešení spolu s principy a
+procesy pro vytvoření konkrétní metodiky.
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Metodika vs. Framework
+Metodika:
+Metodika je soubor konkrétních postupů, pravidel a nástrojů, které definují jak dosáhnout určitého cíle. Obsahuje detailní instrukce,
+kroky, šablony, kontrolní seznamy a často i měřítka pro hodnocení výsledků. Metodika je tedy praktickým „návodem k použití“, který
+uživatelům říká:
+•
+Co udělat (např. sběr požadavků, analýza rizik).
+•
+Jak to udělat (konkrétní techniky, např. interview, brainstorming).
+•
+Kdy a kdo to má provést (role, časové milníky).
+•
+Příklady metodik: PRINCE2 (projektové řízení), Scrum (agilní vývoj), ITIL (správa IT služeb), Six Sigma (zlepšování procesů).
+•
+Může být více rigidní a formalizovaná, což znamená, že poskytuje přesný postup pro řešení problému.
+Framework:
+Rámec představuje obecnější a volnější pravidla a postupy. Poskytuje obecné principy, koncepty a architekturu, ale záměrně
+ponechává mnoho detailů na implementaci. Rámec určuje co je potřeba mít, ale ne vždy říká přesně jak to provést. Uživatelé si
+mohou přizpůsobit konkrétní postupy podle svých potřeb, kontextu a preferencí.
+Typické rysy rámce:
+•
+Definuje základní komponenty a jejich vztahy (např. vrstvy architektury, hlavní fáze procesu).
+•
+Poskytuje vodítka a doporučení, ale ne detailní instrukce.
+•
+Je flexibilní a umožňuje rozšíření či úpravu.
+•
+Příklady rámců: TOGAF (architektura podnikových informačních systémů), .NET Framework (softwarová platforma), Agile
+Manifesto (principy agilního vývoje), Design Thinking (přístup k inovacím).
+Hlavní rozdíly:
+1.Úroveň podrobnosti:
+• Metodika bývá podrobnější a zahrnuje konkrétní kroky, které je třeba vykonat.
+• Framework poskytuje obecnější přístup a doporučení, ale ne vždy specifikuje přesný postup.
+2.Flexibilita:
+• Metodika může být rigidní a specifická v pravidlech a postupech.
+• Framework bývá flexibilnější a může být přizpůsoben různým scénářům.
+3.Cíl:
+• Metodika je zaměřena na efektivní a správné provedení konkrétního procesu (např. řízení projektů, vývoj softwaru).
+• Framework poskytuje základní nástroje a rámec práce, ale ne vždy určuje konkrétní kroky.
+V praxi se však oba pojmy zcela běžně zaměňují.
+
+39
+
+Kategorizace metodik řízení IS/ICT
+
+Metodiky budování IS/ICT
+
+Metodiky řízení projektů IS/ICT
+Metodiky věcného řešení projektů IS/ICT
+
+Metodiky řízení provozu IS/ICT
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Globální metodiky
+
+• metodiky zaměřené na budování IS/ICT:
+– metodiky řízení projektu IS/ICT se zaměřují na řízení projektu bez závislosti na typu řešení,
+doméně, či způsobu řešení.
+(např. PMBOK, PRINCE 2, MMDIS ŘÍP),
+– metodiky věcného řešení projektu IS/ICT - těsnější souvislost s typem řešení, doménou a
+přístupem k řešení. Tyto metodiky kombinují softwarově inženýrské i řídicí hledisko, převážně
+však akcentují softwarově inženýrské hledisko budování IS/ICT
+(např. RUP),
+• metodiky zaměřené na řízení provozu IS/ICT, metodiky popisující procesy související s provozem
+IS/ICT a nebo dojednáním a řízením služeb IS/ICT (např. ITIL V2).
+• globální metodiky dotýkající se určitých aspektů, dimenzí budování i provozu IS/ICT
+(např. MMDIS, CMMI, COBIT, ITIL V3 a V4)
+
+Vlastnosti metodik – kategorizační hlediska
+Kategorizační hlediska:
+1. Zaměření metodiky – budování IS/ICT, řízení projektů IS/ICT, věcné řešení projektu IS/ICT.
+2. Rozsah metodiky:
+2.1 Klíčový pohled – nakupující, dodavatel, manažer, provozovatel, uživatel, vývojář, auditor
+2.2 Skupiny procesů – pořizování dodávání, technické, projektové, řízení procesů, řízení jakosti,
+řízení bezpečnosti, podpůrné,
+2.3 Fáze životního cyklu – dle MMDIS
+2.4 Dimenze – dle MMDIS
+2.5 Role – dle průzkumu byznys analytik, manažer, obchodník, vývojář, správce, pokročilý
+uživatel - viz web kit.vse.cz
+3. Váha metodiky (součin velikosti a hustoty):
+3.1 Velikost metodiky – počet prvků metodiky
+3.2 Hustota metodiky (stupeň formálnosti) – pásmové hodnocení
+4. Doména – oblast, kde chceme dosáhnout opakovatelnosti
+5. Typ řešení – vývoj nového IS, implementace TASW, integrace, ...
+6. Přístup k řešení – strukturovaný vývoj, objektový s relačním dbs, objektový s objektovým dbs, ...
+7. Vydavatel metodiky
+8. Dostupnost a podpora metodiky
+9. Certifikace
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Prvky metodického vzoru – obecné vymezení
+
+Dimenze
+
+Princip
+
+Proces
+
+Praktika
+
+Role
+
+Kompetence
+
+Tým
+
+Metoda
+
+Metrika
+
+Fáze
+Činnost
+Nástroj
+
+Produkt
+
+Kontrolní bod
+
+Standard
+
+Vzor
+
+Věcný výstup
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Řídicí dokument
+
+Šablona
+
+Technika
+
+Použité prvky metodického vzoru v MMDIS ŘÍP
+Dimenze
+
+Princip
+
+Proces
+
+Praktika
+
+Role
+
+Kompetence
+
+Tým
+
+Metoda
+
+Metrika
+
+Fáze
+Činnost
+Nástroj
+
+Produkt
+
+Kontrolní bod
+
+Standard
+
+Vzor
+
+Věcný výstup
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Řídicí dokument
+
+Šablona
+
+Technika
+
+MEFIS – Metodický rámec a jeho přizpůsobení
+Zaměření
+
+Skupina procesů
+
+Fáze ŽC systému
+
+Typ řešení
+
+Klíčový pohled
+
+Dimenze
+
+Skupina rolí
+
+Metodický vzor
+
+Doména
+
+Projektový metodický vzor
+
+Váha
+
+Způsob řešení
+
+Přístup k řešení
+
+Projekt IS/ICT
+
+Kategorie projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Vlastnost projektu
+
+Upraveno dle A. Buchalcevové
+
+Hlavní hráči v oblasti standardů
+řízení a koordinace projektů IS/ICT
+a)
+
+významné standardizační instituce
+i.
+
+mezinárodní standardizační organizace
+
+ii.
+
+národní standardizační organizace
+
+iii. nezávislé organizace, sdružení a instituce
+b)
+
+legislativní instituce (na vládní či mezinárodní úrovni)
+
+c)
+
+ostatní pracoviště
+i.
+
+akademická pracoviště
+
+ii.
+
+firemní pracoviště
+
+d)
+
+publikační, vzdělávací, auditorská a certifikační pracoviště
+(certifikace procesů nebo osob)
+
+e)
+
+tvůrci programových nástrojů pro podporu zadávání, řízení a koordinace
+projektů IS/ICT
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Přístupy k řízení projektů
+• Vodopádové – etapy na sebe navazují vazbou finish-start
+• Inkrementální – produkty dodávány po přírůstcích, práce
+probíhají v iteracích
+
+• Agilní – produkty dodávány po velmi malých přírůstcích,
+rychlým vývojem, menší důraz na rigidní postup, ale velký důraz
+na zpětnou vazbu od uživatele produktů, nejčastěji dodávány v
+režimu „čas a materiál“
+• Hybridní přístupy – kombinují vodopádový přístup spojený
+s „fix price“ na úrovni celého projektu a agilní přístupy při
+tvorbě jednotlivých produktů projektu.
+46
+
+Metodiky řízení projektů
+• MMDIS ŘÍP – nadstavba nad metodikou MMDIS (Multidimensional
+Management and Development of Information System) zaměřená na řízení
+projektů.
+• PMBOK (Project Management Body of Knowledge),
+• PRINCE2 (Projects In Controlled Environments),
+• IPMA standardy kompetencí projektového řízení,
+• RUP (Rational Unified Process), EUP (Enterprise Unified Process),
+• ČSN ISO standardy,
+• Val IT - propojení podnikových cílů a procesů na procesy IS/ICT,
+• ITIL (Information Technology Infrastructure Library),
+• COBIT (Control Objectives for Information and related Technology),
+• CMMI (Capability Maturity Model Integration),
+• ASAP (metodika společnosti SAP pro implementaci typového ASW)
+• Agilní metodiky: např. Scrum, Feature Driven Development, Test Driven
+Development.
+• Škálovatelné metodiky: např. SAFe (Scaled Agile Framework), LeSS (Large
+Scale Scrum), Scrum@Scale Framework, Disciplined Agile, Spotify Model.
+47
+
+PMBOK
+(Project Management Body of Knowledge)
+•
+
+Metodika PMBOK (Project Management Body of Knowledge) je vytvářena organizací PMI
+(Project Management Institute). Metodika PMBOK začala vznikat v roce 1969 v USA a v
+roce 1987 byla poprvé vydána jako ucelený metodický standard. Metodika PMBOK
+rozlišuje pět skupin procesů a devět znalostních oblastí. V průsečících skupiny procesů a
+znalostní oblasti jsou rozlišovány jednotlivé procesy. Metodika PMBOK ve verzi rozlišuje 42
+procesů. 5. verze rozlišuje celkem 47 procesů. 6. verze rozlišuje 49 procesů, implementuje
+vybrané agilní principy. V současné době je dostupná verze 7.
+
+•
+
+skupiny procesů řízení projektu dle PMBOK:
+– Iniciační procesy
+•
+
+Účel: autorizace projektu, nebo jeho fáze
+
+– Plánovací procesy
+•
+
+Účel: definice a úprava cílů, výběr nejlepší alternativy postupu k dosažení předem určených cílů projektu
+
+– Prováděcí procesy
+•
+
+Účel: koordinace lidí a ostatních zdrojů podle plánu projektu
+
+– Řídicí procesy
+•
+
+Účel: zajištění dosažení cílů projektu cestou sledování a průběžného měření postupu projektu s úmyslem zjištění odchylek od
+plánu a jejich korekce, je-li to nezbytné
+
+– Ukončovací procesy
+•
+
+Účel: formalizovaná akceptace projektu, nebo jeho fáze za účelem jeho/její řádného ukončení
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Zdroj: PMI
+
+Skupiny procesů (PMBOK)
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Zdroj: PMI
+
+PMBOK - znalostní oblasti
+• 10 znalostních oblastí, jednotlivé oblasti obsahují popisy
+vstupů, výstupů, technik a nástrojů, příp. příkladů
+• znalostní oblasti (číslovány dle kapitol PMBOK)
+4. Řízení integrace
+5. Řízení rozsahu
+6. Řízení času
+7. Řízení nákladů
+8. Řízení jakosti
+9. Řízení lidských zdrojů
+10. Řízení komunikace
+11. Řízení rizik
+12. Řízení zajištění projektu
+13. Řízení zúčastněných stran
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Zdroj: PMI
+
+Procesy v projektovém řízení (PMBOK v6)
+Project Management Process Groups
+Knowledge Areas
+Initiating Process Group
+
+4. Project Integration
+Management
+
+4.1 Develop Project Charter
+
+Planning Process Group
+
+Executing Process Group
+
+Monitoring and Controlling
+Process Group
+
+4.2 Develop Project Management
+Plan
+
+4.3 Direct and Manage Project
+Work
+4.4 Manage Project Knowledge
+
+4.5 Monitor and Control Project
+Work
+4.6 Perform Integrated Change
+Control
+
+5. Project Scope Management
+
+5.1 Plan Scope Management
+5.2 Collect Requirements
+5.3 Define Scope
+5.4 Create WBS
+
+5.5 Validate Scope
+5.6 Control Scope
+
+6. Project Schedule Management
+
+6.1 Plan Schedule Management
+6.2 Define Activities
+6.3 Sequence Activities
+6.4 Estimate Activity Durations
+6.5 Develop Schedule
+
+6.6 Control Schedule
+
+7. Project Cost Management
+
+7.1 Plan Cost Management
+7.2 Estimate Costs
+7.3 Determine Budget
+
+7.4 Control Costs
+
+8. Project Quality Management
+
+8.1 Plan Quality Management
+
+8.2 Manage Quality
+
+8.3 Control Quality
+
+9. Project Resource Management
+
+9.1 Plan Resources Management
+9.2 Estimate Activity Resources
+
+9.3 Acquire Resources
+9.4 Develop Team
+9.5 Manage Team
+
+9.6 Control Resources
+
+10. Project Communications
+Management
+
+10.1 Plan Communications
+Management
+
+10.2 Manage Communications
+
+10.3 Monitor Communications
+
+11. Project Risk Management
+
+11.1 Plan Risk Management
+11.2 Identify Risks
+11.3 Perform Qualitative Risk
+Analysis
+11.4 Perform Quantitative Risk
+Analysis
+11.5 Plan Risk Responses
+
+11.6 Implement Risk Responses
+
+11.7 Monitor Risks
+
+12. Project Procurement
+Management
+
+12.1 Plan Procurement
+Management
+
+12.2 Conduct Procurements
+
+12.3 Control Procurements
+
+13.2 Plan Stakeholder
+Management
+
+13.3 Manage Stakeholder
+Engagement
+
+13.4 Monitor Stakeholder
+Engagement
+
+13. Project Stakeholder
+Management
+
+13.1 Identify Stakeholders
+
+Closing Process Group
+
+4.7 Close Project or Phase
+
+•Zdroj: (Project Management Institute, 2017)
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Řídicí postup projektu versus věcný postup
+
+Definování cílů a kritérií
+výběrového řízení
+Poptávkové řízení
+
+Úvodní studie
+
+Příprava projektu
+
+Globální analýza a návrh
+
+Cílový koncept
+
+Detailní analýza a návrh
+
+Realizace
+
+Implementace
+Vyhodnocení nabídek
+VP: Výběr IS/ICT
+
+Zavedení do provozu
+VP: Vývoj IS
+
+Příprava produktivního
+provozu
+Zahájení produktivního
+provozu
+VP: Implementace typového IS
+
+Metodiky věcného řešení projektů IS/ICT
+
+Znalostní oblasti a skupiny procesů použity z metodiky PMBOK.
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Skupiny procesů řízení projektů
+
+Fáze věcných postupů
+
+Zahájení
+Plánování
+Provedení
+Sledování a kontrola
+Ukončení
+
+Znalostní oblasti
+
+Řídicí postup projektu versus věcný postup
+
+MVP: Výběr IS/ICT
+
+Realizace
+
+Implementace
+
+Příprava produktivního
+provozu
+
+Zavedení do provozu
+
+Zahájení produktivního
+provozu
+
+MVP: Vývoj IS
+
+MVP: Implementace TASW
+
+Metodiky věcného postupu projektu IS/ICT
+
+Znalostní oblasti a skupiny procesů použity z metodiky PMBOK.
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Skupiny procesů řízení projektů
+
+Cílový koncept
+
+Projekt 5: Provedení
+Auditu bezpečnosti IS/ICT
+
+Vyhodnocení nabídek
+
+Detailní analýza a návrh
+
+Příprava projektu
+
+Projekt 4: Implementace
+TASW pro oblast HR
+
+Poptávkové řízení
+
+Globální analýza a návrh
+
+Projekt 1: Implementace
+TASW pro oblast BI (BW)
+
+Definování cílů a kritérií
+výběrového řízení
+
+Úvodní studie
+
+Projekt 2: Vývoj
+zákaznického IS
+
+Projekt 3: Výběr dodavatele
+integrační platformy
+
+Projekty IS/ICT
+
+Zahájení
+Plánování
+Provedení
+Sledování a kontrola
+Ukončení
+
+Znalostní oblasti
+
+Změny (PMBOK v7 vůči předchozím verzím)
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Zdroj: https://blog.masterofproject.com/pmbok-7th-edition/
+
+Zdroj: Changes from the PMBOK Guide – Sixth Edition to Seventh Edition. In: Project Management Institute [online]. © 2021 [cit. 2021-11-23]. Available
+from: https://www.pmi.org/-/media/pmi/other-images/standards/changes-to-pmbok-guide-7th-edition.png?la=en&v=ae1c02cf-a00f-48f5-bed4-479bccf6c53c.
+
+55
+
+PMI certifikace
+Kategorie
+
+Certifikace
+
+0-3 roky zkušeností
+
+•
+•
+•
+•
+•
+
+PMI Project Management Ready
+Certified Associate in Project Management
+PMI Agile Certified Practitioner
+Disciplined Agile Scrum Master
+Disciplined Agile Senior Scrum Master
+
+3 a více let zkušeností
+
+•
+•
+•
+•
+
+Project Management Professional
+PMI Professional in Business Analysis
+Disciplined Agile Value Stream Consultant
+Disciplined Agile Coach
+
+Specializace
+
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+
+PMI Risk Management Professional
+PMI Scheduling Professional
+Agile Hybrid Project Pro
+Agile Metrics Micro-Credentials
+Citizen Developer Practitioner
+Citized Developer Business Architect
+Built Environment Project Communication Pro
+Built Environment Performance and Materials Management Pro
+Built Environment Technology and Innovation Pro
+Organization Transformation Foundation
+Organizational Transformation Implementation
+Organizational Transformation Orchestration
+
+8 a více let zkušeností
+
+•
+•
+
+Program Management Professional
+Portfolio Management Professional
+
+Zdroj: Certification Framework. In: Project Management Institute [online]. © 2022 [cit. 2022-08-31]. Dostupné z: https://www.pmi.org/certifications/become-a-project56
+manager/certification-Framework.
+
+Project Management Professional (PMP)®
+
+Zdroj: PMI
+
+Certified Associate in Project Management (CAPM)®
+
+Zdroj: PMI
+
+PMBOK
+Kritérium
+1. Zaměření metodiky
+2. Rozsah metodiky
+2.1 Klíčový pohled
+2.2 Skupiny procesů
+2.3 Fáze životního
+cyklu
+
+2.4 Dimenze
+
+2.5 Role
+3. Váha metodiky
+4. Doména
+5. Typ řešení
+6. Přístup k řešení
+7. Vydavatel metodiky
+8. Dostupnost a podpora
+
+9. Certifikace
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Hodnocení
+řízení projektu IS/ICT
+DOD-Dodavatel
+MAN-Manažer
+AKV-Procesy pořizování
+DEL-Procesy dodávání
+PRJ-Projektové procesy
+PPR-Podpůrné (ostatní) procesy
+pouze v rozšířeních mimo vlastní metodiku
+PRO-Procesy a funkce
+EKO-Ekonomické a finanční aspekty
+ORG-Organizační a legislativní
+MET-Metodologická
+MNG-Řízení
+DOK-Dokumenty
+KOM-Znalostí a kompetencí
+MRP-Manažer rozvoje a provozu IS/ICT
+VIA-Vývojář IS / architekt
+HM – těžká metodika
+není zaměřena na konkrétní doménu
+existují ale dvě rozšíření: pro stavebnictví a pro státní správu
+nezávislá na typu řešení
+nezávislá na přístupu k řešení
+PMI
+není k dispozici zdarma, členové PMI mají slevu. v roce 2008
+vznikla česká komora, lze již získat certifikaci i v ČR
+4 typy certifikací:
+PMI Scheduling Professional (PMI-SP)
+Program Management Profesional (PgMP)
+Project Management Professiona (PMP)
+Certified Associate in Project Management (CAPM)
+
+Metodiky řízení projektů
+• MMDIS ŘÍP – nadstavba nad metodikou MMDIS (Multidimensional
+Management and Development of Information System) zaměřená na řízení
+projektů.
+• PMBOK (Project Management Body of Knowledge),
+• PRINCE2 (Projects In Controlled Environments),
+• IPMA standardy kompetencí projektového řízení,
+• RUP (Rational Unified Process), EUP (Enterprise Unified Process),
+• ČSN ISO standardy,
+• Val IT - propojení podnikových cílů a procesů na procesy IS/ICT,
+• ITIL (Information Technology Infrastructure Library),
+• COBIT (Control Objectives for Information and related Technology),
+• CMMI (Capability Maturity Model Integration),
+• ASAP (metodika společnosti SAP pro implementaci typového ASW)
+• Agilní metodiky: např. Scrum, Feature Driven Development, Test Driven
+Development.
+• Škálovatelné metodiky: např. SAFe (Scaled Agile Framework), LeSS (Large
+Scale Scrum), Scrum@Scale Framework, Disciplined Agile, Spotify Model.
+60
+
+PRINCE 2 (PRojects IN Controlled Environments)
+• Metodika vytvořena 1989 agenturou CCTA (the Central Computer and
+Telecommunications Agency) na základě metodiky PROMPT
+(vytvořené Simpact Systems Ltd in 1975). Vznikla ve verzi PRINCE
+jako standard pro IT projekty řešené v rámci státní správy. Díky
+vyžadování znalosti metodiky u dodavatelů ucházejících se o veřejné
+zakázky došlo k výraznému rozšíření metodiky do komerční sféry.
+Metodika PRINCE2 byla vydána v roce 1996 již jako metodika, na
+jejímž vývoji se podílí velké množství subjektů i z komerční sféry.
+Metodika PRINCE2 prošla třemi revizemi. Poslední revize z roku 2009
+přinesla podstatnější změny, které usnadňují přizpůsobení poměrně
+rigorózně pojaté metodiky pro potřeby různých velikostí a věcných
+zaměření projektů. Dále vzniklo řešení – kombinace metodiky s principy
+agilních přístupů – PRINCE2 AGILE.
+• Od roku 2006 pověřila OGC společnost TSO (The Stationery Office)
+vydáváním standardů a společnost APMG jako oficiální akreditační a
+certifikační institucí v oblasti vydávaných standardů. Vlastníkem
+společnost – joint venture vlády UK a společnosti CAPITA.
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Zdroj: OGC
+
+Prvky metodiky PRINCE2
+Principles
+• Continued business
+justification
+• Learn from
+experience
+• Defined roles and
+responsibilities
+• Manage by stages
+• Manage by exception
+• Focus on products
+• Tailor to suit the
+project environment
+
+Themes
+• Business case
+• Organization
+• Quality
+• Plans
+• Risk
+• Change
+• Progress
+
+Processes
+• Starting up a project
+• Directing a project
+• Initiating a project
+• Controlling a stage
+• Managing product
+delivery
+• Managing stage
+boundaries
+• Closing a project
+
+Tailoring to the project environment
+Zdroj: zpracováno dle (AXELOS, 2017. Managing successful projects with PRINCE2®. Sixth edition. Norwich: TSO, ©2017., 405 s. ISBN 9780-11-331533-8.
+
+62
+
+PRINCE2 certifikace společnosti
+AXELOS
+• PRINCE2 Foundation
+• PRINCE2 Practitioner
+• PRINCE2 Agile Foundation
+• PRINCE2 Agile Practitioner
+• Také je možné získat certifikace v oblasti
+řízení programů, řízení projektových
+portfolií a řízení projektových rizik.
+Zdroje:
+Axelos, 2022a. PRINCE2® Agile. In: Axelos [online]. ©2022 [cit. 2022-08-31]. Dostupné z: https://www.axelos.com/certifications/propath/prince2-agile-projectmanagement.
+PRINCE2® Project Management Certifications. In: Axelos [online]. ©2022 [cit. 2022-08-31]. Dostupné z: https://www.axelos.com/certifications/propath/prince2project-management.
+
+63
+
+PRINCE 2
+Kritérium
+1. Zaměření metodiky
+2. Rozsah metodiky
+2.1 Klíčový pohled
+2.2 Skupiny procesů
+2.3 Fáze životního
+cyklu
+
+2.4 Dimenze
+
+2.5 Role
+3. Váha metodiky
+4. Doména
+5. Typ řešení
+6. Přístup k řešení
+7. Vydavatel metodiky
+8. Dostupnost a podpora
+9. Certifikace
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Hodnocení
+řízení projektu IS/ICT
+MAN-Manažer
+PRJ-Projektové procesy
+RPR-Řízení procesů
+JAK-Řízení jakosti
+v rozšířeních
+INF-Data a informace
+PRO-Procesy a funkce
+PRA-Pracovní, sociální a etické aspekty
+EKO-Ekonomické a finanční aspekty
+ORG-Organizační a legislativní
+MNG-Řízení
+MET-Metodologická
+DOK-Dokumenty
+KOM-Znalostí a kompetencí
+MRP-Manažer rozvoje a provozu IS/ICT
+HM – těžká metodika
+není zaměřena na konkrétní doménu
+nezávislá na typu řešení
+nezávislá na přístupu k řešení
+Office of Government Commerce (OGC), TSO publikace
+není zdarma
+2 úrovně: Foundation, Practitioner
+
+PRINCE2 certifikace
+PRINCE2 Foundation
+The PRINCE2 Foundation qualification is the first of two PRINCE2 qualifications required to become a Registered
+PRINCE2 Practitioner.
+PRINCE2 Foundation Syllabus
+The PRINCE2 Foundation examination is aiming to measure whether a candidate would be able to act as an informed
+member of a project management team using the PRINCE2 methodology within a project environment supporting
+PRINCE2.
+To this end they need to show they understand the principles and terminology of the method, specifically, candidates must
+be able to:
+•
+Describe the purpose and major content of all roles, the seven principles, the seven themes and the seven processes
+•
+State which management products are input to, and output from the seven processes
+•
+State the main purpose, and key contents, of the major management products
+•
+State the relationships between processes, deliverables, roles and the management dimensions of a project.
+Examination Format
+•
+Multiple choice
+•
+75 questions per paper 5 questions to be trial and not counted in scores
+•
+35 marks required to pass (out of 70 available) - 50%
+•
+60 minutes duration
+•
+Closed book.
+
+PRINCE2 certifikace
+PRINCE2 Practitioner
+The Practitioner is the second of the two PRINCE2 examinations you are required to pass to become a Registered
+PRINCE2 Practitioner.
+This PRINCE2 examination is aiming to measure whether a candidate would be able to apply PRINCE2 to the running and
+managing of a project within an environment supporting PRINCE2. To this end they need to exhibit the competence
+required for the Foundation qualification, and show that they can apply and tune PRINCE2 to address the needs and
+problems of a specific project scenario, specifically, candidates must be able to:
+•
+Produce detailed explanations of all principles, themes and processes and worked examples of all PRINCE2 products
+as they might be applied to address the particular circumstances of a given project scenario
+•
+Show they understand the relationships between principles, themes and processes and PRINCE2 products and can
+apply this understanding
+•
+Demonstrate that they understand the reasons behind the principles, themes and processes of PRINCE2, and that they
+understand the principles underpinning these elements
+•
+Demonstrate their ability to tune PRINCE2 to different project circumstances.
+Prerequisites
+Examination Format
+In order to sit the PRINCE2 Practitioner examination
+• Objective testing
+you must provide proof of having passed one of the following:
+• 8 questions - 10 question items per question,
+•
+PRINCE2 Foundation
+each worth one mark
+•
+Project Management Professional (PMP)®
+• 44 marks or more required to pass (out of
+•
+Certified Associate in Project Management (CAPM)®
+80 available) - 55%
+•
+IPMA Level A (Certified Projects Director)
+• Two-and-a-half hours (150 minutes)
+•
+IPMA Level B® (Certified Senior Project Manager)
+duration, no additional reading time
+•
+IPMA Level C® (Certified Project Manager)
+• Open book exam (official PRINCE2 manual
+•
+IPMA Level D® (Certified Project Management Associate)
+only).
+
+PRINCE2 certifikace
+PRINCE2 AgileTM
+The PRINCE2 Agile qualification is designed for those already certified in PRINCE2 to a Practitioner level. The course
+teaches the fundamentals and the purpose of combining PRINCE2 with agile methodology -- providing scalability and the
+ability to work with corporate management processes. Once qualified, you should be able to evaluate a project's focus
+areas, and understand the six aspects comprising a project. Ultimately, you will be capable of tailoring PRINCE2's
+principles, themes and processes to projects in an agile context.
+
+Metodiky řízení projektů
+• MMDIS ŘÍP – nadstavba nad metodikou MMDIS (Multidimensional
+Management and Development of Information System) zaměřená na řízení
+projektů.
+• PMBOK (Project Management Body of Knowledge),
+• PRINCE2 (Projects In Controlled Environments),
+• IPMA standardy kompetencí projektového řízení,
+• RUP (Rational Unified Process), EUP (Enterprise Unified Process),
+• ČSN ISO standardy,
+• Val IT - propojení podnikových cílů a procesů na procesy IS/ICT,
+• ITIL (Information Technology Infrastructure Library),
+• COBIT (Control Objectives for Information and related Technology),
+• CMMI (Capability Maturity Model Integration),
+• ASAP (metodika společnosti SAP pro implementaci typového ASW)
+• Agilní metodiky: např. Scrum, Feature Driven Development, Test Driven
+Development.
+• Škálovatelné metodiky: např. SAFe (Scaled Agile Framework), LeSS (Large
+Scale Scrum), Scrum@Scale Framework, Disciplined Agile, Spotify Model.
+68
+
+

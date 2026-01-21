@@ -1,0 +1,431 @@
+PRINCE 2 (2009) Methodology Diagram
+Corporate/ Program
+Management
+
+Info from External Sources &
+Feedback
+
+Request for Change – Project Over Tolerances
+
+PRINCE2 Processes:
+Trigger – End Project
+
+Authorising
+Initiation
+Project
+Mandate
+
+Project Close
+
+Project Brief
+Project Approach
+Organization
+Initiation Stage Plan
+
+Project End Notification
+
+Capture previous
+lessons
+
+Prepare the
+outline Business
+Case
+
+Select the project
+approach & assemble
+Project Brief
+
+Plan next
+Stage
+End Stage Report
+
+Prep. Risk Mgmt.
+Strategy
+
+Prep. Quality Mgmt.
+Strategy
+
+Management products
+x
+Specialist products
+
+Refine the
+Business Case
+
+Plan the
+Initiation Stage
+Report
+Highlights
+
+Draft Project
+Initiation
+Document (PID)
+
+Plans
+Design the plan
+
+Define & analyze products
+
+Managing Product
+Delivery
+
+Authorize Work
+Package
+
+Planned
+Close
+
+Archive
+Files
+
+Take corrective
+action
+
+Direction
+
+Prep. Config. Mgmt.
+Strategy
+
+Review the
+Stage status
+
+Review Work
+Package status
+
+Project Manager’s
+Main Area
+
+Examine Project
+Issues
+
+Escalate
+Issues & Risks
+
+Assemble Project Initiation Document
+
+Project Brief
+Job Description
+PM Team Structure
+Project Approach
+Project Quality Plan
+Project Plan
+Business Case
+Risk Log
+Project Controls
+Communications Plan
+
+Capture & Examine
+Issues & Risks
+
+Receive
+completed Work
+Package
+
+Completed
+Work Package
+
+Execute
+Work
+Package
+
+Prep. Premature
+closure
+Prep. Planned
+Closure
+
+Deliver Work
+Package
+
+Checking Quality Log
+
+Authorized Work Package
+Team plan
+QUALITY CHECK
+Checkpoint Reports
+Completed Work Package
+
+Post-Project
+Review Plan
+Follow-on Actions
+Customer
+Acceptance
+Archive
+
+Evaluate a Project
+
+Production Issues
+
+Recommend
+project closure
+
+Quality Issues
+Project Issues
+
+PRINCE2 Themes:
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+
+Themes
+Principles
+
+Business Case (Why?)
+Organization (Who?)
+Quality (What?)
+Plans (How, How much & When?)
+Risks (What if?)
+Change (What’s the impact?)
+Progress (Where are we, are we going &
+Should we carry on?)
+
+Costs
+
+Analyse Risks
+
+Estimate
+
+Checkpoint
+Reports
+
+Accept Work
+Package
+
+Hand over
+Products
+
+Cause
+Consequence
+Options
+Effect to BC/RL
+Recommendation
+
+Processes
+
+Identify activities & dependencies
+
+Closing and
+Project
+
+Work Package
+
+Confirmation of
+Acceptance
+
+PRINCE2 Principles:
+
+Presentation + Layout
+Planning tools
+Estimating
+Allowances/Change +
+Risk
+Contingency
+
+Premature
+Close
+
+Team Plan
+
+Set up Controls
+
+Continued Business justification
+Learn from Experience
+Defined Roles & Responsibilities
+Manage by Stages
+Manage by Exception
+Focus on Products
+Tailor to suit project environment
+
+Post-Project Review
+Plan
+
+Report
+Stage End
+
+Controlling a Stage
+
+Authorisation To
+Proceed
+
+Exception
+Reports
+
+Create the Project Plan
+
+Update the
+Business Case
+
+Highlight Reports
+Requests for Advice
+
+Prep. Communication Mgmt. Strategy
+
+Management
+products:
+Project Files
+Stage Files
+Quality Files
+
+Project Plan
+
+Produce
+Exception
+Plan
+
+Exception Plan
+
+Initiating a Project
+
+Customer Quality
+Expectations
+Project Approach
+Project Quality
+Plan
+Quality Criteria
+Quality Standards
+Quality Log
+Audit Process
+Tools for
+measuring
+
+Update the
+
+Next Stage Plan
+
+Design & Appoint
+PM Team
+
+Authorization To Proceed
+
+Ops&Maint. Accept
+
+Follow-on Actions
+
+Trigger – Next
+Stage Plan
+
+Project Board:
+Executive + Suppliers
+Project Manager
+Team Manager
+Configuration Librarian
+Project Assurance
+
+Appoint
+Exec&PM
+
+End Project Report
+
+Managing Stage Boundaries
+
+Lessons Learned
+Report
+
+Request for Exception Plan
+
+Example:
+Bought „off the shelf“
+Developed in-house
+Based on an existing product
+Based on specific technologies
+
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+
+Customer
+Acceptance
+Project Start Notification
+
+Project Board’s Main Area
+
+Starting Up
+a Project
+Background Definition
+Scope
+Objectives
+Outcome
+Constraints
+Outlined B.Case
+Customers Quality
+Expectations
+Customer Acceptance
+Criteria
+Risk Log
+
+Giving Ad/Hoc
+Direction
+
+Authorise Stage or
+Exception Plan
+
+Authorise
+Project
+
+Schedule
+
+Document the
+plan
+
+An executive summary
+Reasons
+Business options
+Expected benefits
+Expected dis-benefits
+Timescale
+Costs
+Investment appraisal
+Major risks
+
+Responses
+Threat
+Opportunity
+Avoid
+Expoit
+Reduce
+Enhance
+Fallback
+Transfer
+Share
+Accept
+Reject
+
+End Project
+Report
+Lessons Learned
+Report
+
+Corporate/ Program Management
+
+Project Board
+(Directing)
+
+Senior User
+
+Executive
+
+Senior Supplier
+Project Assurance
+
+Project Manager
+(Managing)
+
+Project manager
+Team manager
+
+Team manager
+(Delivering)
+
+Team members
+
+Change
+Authority
+
+

@@ -1,0 +1,892 @@
+4IT414 Řízení projektů IS/ICT
+
+Třetí přednáška
+• Naplánování projektu - pokračování
+• Naplánování projektu a techniky odhadování
+• Automatizované nástroje.
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Program přednášek
+Týden
+1.
+2.
+
+Datum
+
+Program
+
+Základní pojmy, vlastnosti projektu, vztah k IS/ICT. Vznik projektu. Informační strategie,
+životní cyklus projektu. Příprava projektu.
+Role v projektu a řídící komise. Naplánování projektu – zahájení. Naplánování projektu a
+24.09.2025
+techniky - zahájení
+17.09.2025
+
+3.
+
+01.10.2025 Naplánování projektu a techniky. Automatizované nástroje.
+
+4.
+
+08.10.2025
+
+5.
+
+15.10.2025 Provedení projektu. Ukončení projektu. Metodiky řízení projektů - zahájení
+
+6.
+
+22.10.2025 Metodiky řízení projektů - přehled. Implementace metodiky a nástrojů pro řízení projektů.
+
+7.
+
+29.10.2025 Trendy v projektovém řízení – externí přednáška – povinná účast
+
+8.
+
+05.11.2025 Inovační týden – neprobíhá standardní rozvrhovaná výuka
+
+9.
+
+11.
+
+12.11.2025 Řízení komplexních projektů – externí přednáška – povinná účast.
+Řízení projektů typu příprava nabídky v nadnárodní společnosti – externí přednáška –
+19.11.2025
+povinná účast.
+26.11.2025 Agilní řízení projektů – externí přednáška – povinná účast
+
+12.
+
+03.12.2025 Metodika PRINCE2 – externí přednáška – povinná účast.
+
+13.
+
+10.12.2025
+
+10.
+
+Chlapek, D.: 4IT218 Databáze
+
+Kritické faktory a rizika v projektu. Teorie omezení a kritický řetěz v podmínkách řízení
+projektů.
+
+Projektová kancelář. Pojetí řízení projektů jako služby. Správa a řízení znalostí. Sociální a
+psychologické dimenze řízení projektů IS/ICT. Současnost v projektovém řízení.
+
+4IT414 Řízení projektů IS/ICT
+
+• Řídicí postup projektu – Naplánování projektu.
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+MMDIS ŘÍP
+Dokumenty v postupu projektu
+• Podnět ke zpracování
+projektového záměru
+
+Příprava projektu
+• Projektový záměr
+• Pověřovací dekret
+
+Naplánování projektu
+• Plán projektu
+• Plán etapy
+
+Věcné výstupy
+•
+•
+•
+•
+•
+•
+
+Zápis z jednání
+Předávací protokol
+Akceptační protokol
+Deník projektu
+Projektová změna
+Zpráva z průběžného
+hodnocení etapy
+• Zpráva o čerpání zdrojů projektu
+• Protokol o ukončení etapy
+• Protokol o ukončení
+prací na projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Provedení projektu
+
+Ukončení projektu
+• Závěrečná zpráva
+z projektu
+
+Plán projektu - obsah
+0. Identifikační údaje o projektu
+1. Struktura plánu projektu
+1.1 Plán všech hlavních a dílčích výstupů projektu
+1.2 Plán etap
+1.3 Plán činností a potřeby zdrojů (po etapách)
+1.4 Plán potřebných dovedností, znalostí, nástrojů, vybavení
+1.5 Přehled plánované potřeby řešitelské kapacity během celého projektu
+1.6 Plán nákladů projektu
+1.7 Přehled rizik projektu
+2. Organizování projektu
+2.1 Organizace projektu
+2.2 Obsazení rolí pracovníky
+2.3 Komunikační pravidla a procedury
+2.4 Součinnost odborných útvarů odběratele s dodavatelem
+2.6 Plán kvality
+Samostatné přílohy
+•
+Příloha A: Plán projektu vypracovaný v nástroji MS Project.
+•
+Příloha B: Sestava plánované práce v členění dle jednotlivých zdrojů a měsíců doby trvání projektu ve
+formátu MS Excel. (volitelná)
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Techniky a nástroje
+plánování pracnosti projektu
+
+6
+Chlapek, D.: IT414 Řízení projektů IS/ICT
+
+Odhady pracnosti projektu
+metoda FUNCTION POINTS ANALYSIS - FPA
+•
+•
+•
+
+Tato metoda patří do třetí kategorie přesnosti.
+Lze ji uplatnit na konci detailního návrhu, kdy jsou již specifikovány transakce v budovaném systému a je jasná struktura a
+obsah databáze.
+vznikla v roce 1979 (IBM, A. Albrecht)
+
+•
+
+Metoda standardizovaná v rámci ISO
+–
+–
+–
+
+ISO/IEC 24570:2005 Software engineering -- NESMA functional size measurement method version 2.1 -- Definitions and counting
+guidelines for the application of Function Point Analysis
+ISO/IEC 20968:2002 Software engineering -- Mk II Function Point Analysis -- Counting Practices Manual
+ISO/IEC 20926:2009 Software and systems engineering -- Software measurement -- IFPUG functional size measurement method 2009
+
+•
+
+Metoda se skládá ze dvou základních kroků.
+– specifikace složitosti systému.
+– převod tzv. funkčních bodů definujících složitost systému na člověkodny.
+
+•
+
+Odhad se provádí na úrovni celého projektu (výstupů projektu). Odhadnutou hodnotu celkové pracnosti třeba rozdělit mezi
+jednotlivé etapy, fáze a činnosti na základě definice poměrů, ve kterých se celková hodnota na jednotlivé etapy, fáze a
+činnosti rozpustí.
+
+•
+
+Postup:
+– v prvním kroku se hodnotí 5 typů funkcí: vstupní transakce, dotazy, výstupní transakce, externí vazby a logické
+datové soubory. Každý typ funkce je buď jednoduchý, průměrný nebo složitý. Pro hodnocení jsou dány tzv. matice
+složitosti. Každému prvku je podle složitosti přiřazen určitý váhový počet bodů. Celkový počet bodů je nazýván
+součtem tzv. neupravených funkčních bodů
+– ve druhém kroku se zjišťují hodnoty "opravných faktorů". Tyto faktory charakterizují prostředí, ve kterém je projekt
+realizován, např. distribuovanost systému, interaktivita dialogů apod. Na jejich základě je vypočítán "upravující
+koeficient", kterým se neupravené funkční body vynásobí
+– vypočítané upravené funkční body se pak podle koeficientu produktivity převedou na pracnost. Jedné člověkohodině
+odpovídá určitý počet bodů.
+
+7
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Odhady pracnosti projektu
+metoda Constructive Cost Model - COCOMO II
+•
+•
+•
+•
+
+Tato metoda patří do třetí kategorie přesnosti. Umožňuje odhadovat pracnost, náklady vyvíjeného výstupu
+projektu, dobu vývoje.
+1981, B. Boehm, úpravy provedeny na konci 90. let, v roce 2000 publikována COCOMO II, vychází z
+empirických dat z řady vývojářských projektů.
+odkaz na stránky Center for Systems and Software Engineering
+COCOMO 81
+–
+
+rozlišuje tři kategorie projektů:
+•
+
+•
+•
+
+–
+–
+
+•
+
+"Organic projects" - malé týmy s dobrou zkušeností, dobré porozumění požadavkům, minimální potřeba nových algoritmů, méně
+striktní požadavky uživatelů
+"Semi-detached projects" - střední velikost, dobrá zkušenost týmu, střední potřeba nových algoritmů, tlak na termín, omezující
+pravidla uživ. rozhraní
+"Embedded projects" - všechny typy velikosti týmu, silná omezení ze strany technologie, vysoké požadavky na použití nových
+algoritmů, architektury, vysoký tlak na základní parametry projektu.
+
+Vypočtené hodnoty se upravují řadou kooeficientů a korekčních faktorů SW produktu (složitost, velikost databáze,
+spolehlivost), HW vlastností (např. využití paměti, disku), vývojového týmu (poměřují se např. schopnosti v analýze,
+programování), vlastnosti projektu (např. typy nástrojů, moderní metody)
+následně se určí úsilí a vypočte doba vývoje
+
+COCOMO II
+–
+
+pracuje se třemi dílčími modely, které odpovídají úrovni upřesnění znalostí o vyvíjeném systému, které používá místo
+3 kategorií projektů:
+•
+•
+•
+
+–
+
+APM (Application Composition Model)
+EDM (Early Design Model)
+PAM (Post Architecture Model)
+
+používá nové upravující faktory: znovupoužitelnost, modularitu sw, souběžnou úpravu dokumentace při vývoji,
+složitost a spolehlivost produktu, proměnlivost (virtuálních strojů, hw platformy), personální schopnosti a zkušenosti,
+personální kontinuitu na produktu projektu, zkušenost s platformou, zkušenost s vývojovým prostředím, bezpečnost,
+distribuovanost týmu
+
+8
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Odhady pracnosti projektu
+metoda USE CASE POINTS - UCP
+•
+
+•
+•
+
+Tato metoda patří do třetí kategorie přesnosti. Lze ji uplatnit při znalostech na úrovni úvodní studie, nebo detailního návrhu, kdy
+jsou již specifikovány use case modely budovaného systému.
+1993, G. Karner - rozvinul metody COCOMO a FPA pro objektově vyvíjené systémy
+odkazy
+–
+–
+
+•
+
+https://en.wikipedia.org/wiki/Use_case_points
+diplomová práce VŠE, Bc. M. Pokorný: Metody pro odhady náročnosti pracnosti při plánování projektů, 2009.
+
+Metoda vychází z modelů "případů užití" - use case (viz také 4IT216) a rozlišuje několik základních kroků.
+– určení neupraveného počtu bodů (Unadjusted Use Case Points - UUCP) vypočtené ze součtu vážených počtů aktérů a
+vážených počtů činností uvedených v use case modelech (3 kategorie složitosti); např. aktéři se dělí na 3 kategorie
+"Jednoduchou" - reprezentuje další systém s definovaným API, "Průměrnou" - Aktér je systém komunikující
+prostřednictvím protokolu, např. TCP/IP, "Složitou" - Aktér je člověk, úrovni odpovídají váhy 1 až 3. Počty v jednotlivých
+kategoriích se vynásobí váhou a sečtou.
+– určení a výpočet technických faktorů (Technical Complexity Factor - TCF), v jednotlivých vážených faktorech (např.
+distribuovanost, výkonnost, přenositelnost, znovupožitelnost kódu, snadnost změn) se posuzuje míra vlivu faktoru
+budovaným systémem - pásmové hodnocení 0-5 každého z faktorů, pro určení hodnot se vliv vynásobí váhou faktoru a
+spočte celkový TCF = (0,6 * (0,01 *celková hodnota Tfakorů)
+– určení a výpočet faktorů prostředí (Environment Complexity Factor - ECF), v jednotlivých vážených faktorech (např.
+znalost UML, znalost oblasti, práce na částečný úvazek, znalost objektově orientovaného přístupu, motivace pracovníků)
+se opět pásmově (0-5) hodnotí míra vlivu na budovaný systém, pro určení hodnot se vliv vynásobí váhou faktoru a spočte
+celkový ECF = (1,4 * (- 0,03 *celková hodnota Efakorů)
+– určení faktoru produktivity (Productivity Factor - PF), počtu člověkohodin připadajících na jeden vypočtený bod.
+Vychází se ze zkušeností z minulých projektů. Expertní odhad je mezi 15 až 30 člověkohodinami na jeden bod.
+– Celkový výpočet (Use Case Points - UCP)
+
+UCP = TCF * ECF * UUCP *PF
+–
+
+UCP udává celkový počet člověkohodin.
+
+9
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Doporučený způsob tvorby odhadů
+➢ Doba trvání
+➢ Odhad doby trvání etap
+➢ Odhad doby trvání projektu
+
+➢ Pracnost
+➢ Odhady pracnosti na tvorbě výstupů
+➢ Odhad pracnosti nesouvisející s výstupy
+
+➢ Náklady
+➢ Odhad personálních nákladů
+➢ Odhad nepersonálních nákladů
+
+➢ Rezervy projektu
+➢ Přístup k odhadům a metoda PERT
+10
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Základní struktura financování projektu
+Cena projektu – cena kontraktu (z projektového záměru)
+Částka pro projekt
+Částka pro směrný plán
+Rozpočty
+etap
+
+REŽIE
+
+ZISK
+
+Rezerva
+
+Společné
+výdaje
+
+11
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Rezervy v projektu
+•
+•
+•
+
+•
+
+•
+
+Průběh projektu nejsme schopni odhadnout či předvídat se stoprocentní spolehlivostí.
+Veškeré odhady jsou tak zatíženy určitou mírou neurčitosti.
+Odchylka skutečného průběhu projektu od plánovaného průběhu může mít za následek
+– zvýšený objem práce,
+– zvýšené náklady
+– nebo delší průběh, než bylo plánováno.
+Rozlišujeme následující rezervy:
+– Rezerva práce.
+– Časová rezerva.
+– Finanční rezerva – tato rezerva se pak může dále rozpadat dle jednotlivých druhů nákladů:
+• Rezerva personálních nákladů.
+• Rezerva nákladů na investice.
+• Rezerva nákladů na materiál.
+• Rezerva nákladů na nakupované služby.
+• Rezerva ostatních nákladů.
+Zatímco čerpání rezervy personálních nákladů bude zpravidla souviset s čerpáním rezervy práce, resp.
+časové rezervy, čerpání ostatních druhů finanční rezervy nemusí být závislé na tom, zda je vynakládána
+nějaká práce. Např. čerpání rezervy nákladů na investice nebo rezervy nákladů na materiál může být
+zapříčiněno potřebou pokrýt zvýšení těchto nákladů dané ku příkladu nepříznivým vývojem kurzů měn.
+12
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Přístup k odhadům
+• Již při tvorbě projektového záměru je třeba provést následující
+odhady:
+– Odhad pracnosti jednotlivých hlavních výstupů a řídících a
+administrativních činností v rámci projektu.
+– Odhad doby trvání etap projektu a z něho odvozený odhad doby trvání
+celého projektu.
+– Odhad nákladů projektu.
+
+• Obecně jsou pro tvorbu odhadů v projektovém řízení využívány
+různé přístupy a techniky – viz předchozí přednáška.
+• Pro účely výuky doporučujeme aplikovat přístup, který vychází z
+přístupu aplikovaného v metodě PERT
+• Plánované hodnoty atributů projektu by měly zahrnovat rezervy na
+pokrytí očekávané nejistoty v průběhu projektu.
+
+13
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Přístup k odhadům v metodě PERT
+•
+•
+•
+
+•
+
+•
+•
+
+Pro účely výuky využijeme způsob odhadování, který vychází z metody PERT (Program
+Evaluation and Review Technique).
+V metodě PERT není odhad vnímán jako jedna hodnota, ale jako statistická veličina, která
+nabývá hodnoty z množiny možných hodnot.
+Za účelem určení množiny možných hodnot doby trvání úloh jsou stanoveny optimistický,
+realistický a pesimistický odhad, na základě kterých je následně vypočtena střední doba
+trvání úloh a směrodatná odchylka doby trvání.
+Projekt je pak plánován na bázi vypočtených středních dob trvání úloh a do plánu projektu
+je pak zahrnuta rezerva, jejíž velikost je vypočtena na základě směrodatných odchylek
+úloh na kritické cestě projektu. Do plánu by měl být zahrnut nárazník s dobou trvání, která
+odpovídá dvojnásobku nebo trojnásobku směrodatné odchylky doby trvání projektu. Tj. je
+určena přiměřená velikost rezervy vzhledem k délce projektu a očekávané míře
+neurčitosti, která může způsobit odchylku skutečného průběhu projektu od průběhu
+plánovaného.
+Přístup s využitím metody PERT tak umožňuje zohlednit, že projekt může mít za různých
+okolností různý průběh. Zároveň umožňuje optimalizovat velikost rezerv.
+Držet rezervu na pokrytí pesimistického průběhu všech úloh tak může být zbytečné a
+nákladné – zdroje držené v rezervě zpravidla přinášejí organizaci nižší užitek, než kdyby
+je investovala nebo použila pro realizaci jiných projektů.
+14
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Odhad pracnosti hlavních výstupů
+•
+•
+
+•
+
+•
+•
+
+Pro jednotlivé hlavní výstupy určete, jaké profese se budou podílet na jejich
+vytváření.
+Pro každý hlavní výstup a profesi podílející se na jeho tvorbě stanovte
+optimistický (po), realistický (pr) a pesimistický (pp) objem práce v
+člověkodnech.
+Následně vypočtěte střední objem práce (x̃p) a směrodatnou odchylku práce (σp).
+– x̃p = (po + 4 * pr + pp)/6
+– σp = (pp - po)/6
+Pro každý hlavní výstup a profesi určete rezervu práce (rp).
+– Tu lze určit např. jako: rp = (pp - x̃p)/2.
+Zahrňte rezervy práce do plánovaného objemu práce.
+
+15
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Odhad objemu práce přímo
+nesouvisející s hlavními výstupy
+•
+
+•
+
+•
+
+•
+•
+•
+
+Objem práce spojený s řízením projektu, s řízením etap, koordinací prací v týmech, zajištěním
+požadované kvality, akceptací výstupů apod. se neodvíjí jen od složitosti / náročnosti vytvářených
+výstupů, ale i od dalších faktorů, jako je velikost týmů, frekvence reportů, rozsah vytvářené řídící
+dokumentace atd.
+Objem práce plánovaný pro řídící profese jako je vedoucí projektu, vedoucí etapy, vedoucí týmu, ale
+i práci členů týmu akceptace a týmu kvality tak doporučujeme odhadovat na základě odhadované
+doby trvání projektu, příp. jednotlivých etap projektu. Stejným způsobem doporučujeme postupovat i
+v případě sekretáře projektu, tj. administrativní profesi v projektu.
+– Odhadování na úrovni etap umožňuje zohlednit různý rozsah zapojení profesí v jednotlivých
+etapách.
+U řídících a administrativních profesí odhadněte, v jakém rozsahu vyjádřeném jako procento jednoho
+pracovního úvazku budou tyto profese po dobu jeho trvání zapojeny do projektu (procento může být i
+jiné než 100%, např. pokud bude daná profese zapojena v rozsahu nižším než jeden plný úvazek).
+Odhadovaný objem práce dané profese určete jako součin rozsahu zapojení profese a odhadované
+doby trvání projektu / etapy.
+Pokud budou odhady doby trvání projektu / etapy obsahovat časovou rezervu, bude objem práce
+určený výše uvedeným způsobem zahrnovat i odpovídající rezervu pracnosti.
+Stejným způsobem odhadněte objem práce spojený se stadiem „Ukončení projektu“.
+
+16
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Odhad doby trvání etap
+• Předpoklady:
+– definujte jednotlivé etapy projektu,
+– přiřaďte k nim hlavní výstupy projektu. Jeden výstup musí
+být přiřazen jen k jedné etapě.
+
+• Pro každou etapu stanovte optimistický (to), realistický
+(tr) a pesimistický (tp) odhad doby trvání etapy ve dnech.
+• Následně vypočtěte střední dobu trvání etapy (x̃t) a
+směrodatnou odchylku doby trvání etapy (σt).
+– x̃t = (to + 4 * tr + tp)/6
+– σt = (tp - to)/6
+
+• Pro každou etapu určete časovou rezervu (rt).
+– Tu lze určit např. jako: rt = (tp - x̃t)/2.
+
+• Zahrňte časové rezervy do plánované doby trvání etap.
+17
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Odhad doby trvání projektu
+• Odhad doby trvání projektu vychází z odhadů doby trvání jeho etap.
+• Pokud na sebe všechny etapy navazují a neprobíhají paralelně,
+odhadovaná doba trvání projektu je rovna sumě odhadovaných dob
+trvání jednotlivých etap.
+• Pokud je plánován paralelní průběh některých etap, je třeba určit
+kritickou cestu projektu na úrovni etap, tj. takový sled etap, který
+určuje délku projektu, resp. jeho datum ukončení. Odhadovaná doba
+trvání projektu je pak dána sumou odhadovaných dob trvání etap na
+kritické cestě.
+• Mějte na paměti, že pokud hovoříme o době trvání projektu hovoříme
+o době mezi termínem zahájení projektu a termínem ukončení prací na
+projektu. Tedy plnění věcného postupu projektu.
+• V projektovém záměru je třeba stanovit i termín ukončení stadia
+„Ukončení projektu“. Toto stadium řídícího postupu projektu je
+zahájeno až po termínu ukončení prací na projektu.
+18
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Odhad personálních nákladů projektu
+• Náklady přímo spojené s tvorbou výstupů
+– Pro každý hlavní výstup a profesi podílející se na jeho tvorbě
+vynásobte plánovanou pracnost včetně rezervy sazbou dané
+profese za člověkoden.
+– Následně vypočtěte sumu takto získaných nákladů.
+
+• Náklady spojené s řízením a administrativou projektu
+– Pro každou řídící a administrativní profesi vynásobte
+plánovanou pracnost včetně rezervy sazbou dané profese za
+člověkoden.
+
+• Odhadované personální náklady jsou rovny sumě
+nákladů přímo spojených s tvorbou výstupů a nákladů
+spojených s řízením a administrativou projektu.
+Protože odhady pracnosti i odhad doby trvání projektu
+již zahrnují rezervy, obsahují i takto stanovené
+personální náklady rezervu personálních nákladů.
+19
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Odhad personálních nákladů projektu
+• V praxi možno využít FIS VŠE vytvářený přehled obvyklých cen ICT
+prací zveřejněný na webu MINISTERSTVA VNITRA – za rok 2019
+https://www.mvcr.cz/prehled-obvyklych-cen-ict-praci.aspx
+
+20
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Odhad personálních nákladů projektu
+•
+
+V praxi možno využít nově
+realizovaný společností EY
+na základě metodiky FIS
+VŠE vytvářený přehled
+obvyklých cen ICT prací
+zveřejněný na webu MV –
+18.7. 2025
+
+https://mv.gov.cz/clanek/prehledobvyklych-cen-ict-praci.aspx
+
+21
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Odhad nepersonálních nákladů
+• Náklady na investice, materiál, nakupované
+služby a ostatní náklady
+– Odhad nepersonálních můžete stanovit jako expertní odhad nebo
+můžete opět využít analogického přístupu jako v případě nákladů
+personálních (tři odhady a určení střední hodnoty a směrodatné
+odchylky).
+– Rezervy těchto nákladů můžete stanovit expertním odhadem nebo
+jako polovinu rozdílu mezi pesimistickým odhadem nákladů a
+střední hodnotou odhadovaných nákladů.
+
+22
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Poznámky k odhadům nákladů
+➢ Plánované náklady v projektovém záměru mají odpovídat ceně
+projektu / kontraktu.
+➢ Plánované náklady zahrnují i rezervy, režii a zisk.
+➢ Pro zjednodušení v rámci výuky neuvažujeme, že by Systémový
+integrátor mohl vytvářet zisk např. prodejem licencí softwaru nebo
+prodejem služeb jiných subjektů se ziskem.
+➢ Odhady uvedené v projektovém záměru a v plánu projektu si musí
+odpovídat.
+Tzn. plán projektu musí být plánován v parametrech uvedených v
+projektovém záměru. Při přeplánování projektu, na základě projektové
+změny, pak může dojít k odchylce od údajů v projektovém záměru.
+
+23
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Automatizované nástroje
+pro řízení projektu
+• Označovány také jako
+▪ Nástroje pro řízení a koordinaci projektů
+(ŘaKP)
+▪ Project and Portfolio Management (PPM) Tools
+
+Chlapek, D.: IT_579 Řízení projektů IS/ICT
+
+Typy nástrojů pro podporu ŘaKP
+(PPM tools)
+• nástroje pro přípravu a ohodnocení projektů
+• nástroje pro podporu plánování projektu
+• nástroje pro plánování a řízení zdrojů
+• nástroje pro řízení projektu
+• nástroje pro finanční řízení a akviziční činnosti
+• nástroje sledování a vyhodnocování projektů
+• nástroje pro správu portfolia projektů
+• nástroje pro vytváření a udržování metodiky řízení a
+koordinace projektů
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Členění nástrojů pro podporu ŘaKP
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Zdroj: www.primavera.cz
+
+Vývoj produktů pro ŘaKP
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Zdroj: Gartner Research (July 2003)
+
+Základní funkce řešení nástroje
+pro řízení projektu
+➢ Rozvrhování a sledování úkolů (činností, úloh, tasks)
+➢ Vytvoření WBS
+➢ Komunikace v týmu a sdílení úkolů
+➢ Zaznamenání závislostí, termínů, časových a ostatních odhadů
+CPM, PERT
+➢ Návrh, vyhodnocování a sledování rizik
+➢ Přiřazování zdrojů, řešení přetížení zdrojů
+➢ Ukládání výchozích (směrných) plánů (baselines) a přeplánovávání
+projektu
+➢ Zachycování stavu rozpracovanosti projektu
+➢ Sledování čerpání zdrojů a reporting
+➢ Analýzy, přehledy reporty, finanční přehledy
+➢ Import / Exporty do jiných prostředí a nástrojů
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Typy uživatelů PPM nástrojů
+• Řízení projektu
+– Vedoucí projektů
+– Manažeři zdrojů
+– Členové týmů
+– Zástupci uživatelů
+
+• Řízení portfolia projektů
+– Sponzoři
+– Členové řídicích komisí
+– Pracovníci projektových kanceláří
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Rodiny nástrojů
+• Project management
+• Resource Management
+• Portfolio Management
+
+• Request Management
+• IT Governance
+
+• Service management
+• Risk management
+• Investiční a finanční management
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Příklady sady nástrojů - MS
+•
+
+Rodina produktů MS Enterprise Project Management (EPM) Solution:
+Řízení týmů
+– Project Online Essentials
+Vedení projektu
+– Project Online Professional
+– Project Standard
+– Project Professional
+Koordinace projektů, řízení portfolia projektů, řízení programů
+- Project Online Premium (Office 365)
+- Project Server
+plus nástroje:
+• SharePoint Server,
+• MS SQL Server,
+• SQL Server Analysis Services – OLAP využitý pro analýzu portfolia projektů
+• Microsoft Exchange a internet. služby – pro emailové potvrzování uvnitř týmů
+• Microsoft Office Outlook – importování úkolů do kalendáře produktu Outlook
+
+•
+
+Hlavní konkurenti v oblasti EPM:
+– Primavera (sada produktů) , dnes Oracle Primavera
+– Broadcom Software, Clarity, dříve CA PPM, původně CA Clarity, ještě původněji Niku
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Základní funkce řešení MS EPM
+•
+
+Portfolio Management
+– Přehledy a reporty umožňující sledovat stav jednotlivých projektů v
+definovaných metrikách
+– Vyhodnocování a sledování nákladů napříč spektrem projektů
+– Možnost vytváření „what-if“ analýz
+
+•
+
+Work Management
+– Resource Management
+(centrální řízení zdrojů, přiřazování zdrojů, řízení a plánování kapacit)
+– Project Management
+(řízení a sledování projektů, komunikace a výměna informací mezi
+vedoucími a koordinátory projektů)
+
+•
+
+Collaboration and Communication
+– Sdílení informací v projektových týmech, přístup přes Web k projektovým
+datům,
+– Propojení s plánovacími nástroji (Outlook)
+– Řízení a sdílení dokumentů (MS Windows SharePoint Services)
+
+•
+
+Administrace a export dat o projektech
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Řešení Microsoft – On premises solution
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Řešení Microsoft – Cloud-based solution
+
+Příklady robustnějších nástrojů - ORACLE
+•
+
+Rodina produktů Oracle Primavera PPM:
+– Oracle's Primavera Enterprise Project Portfolio Management Applications
+– Oracle's Primavera P6 Enterprise Project Portfolio Management
+– Oracle's Primavera P6 Professional Project Management
+– Oracle's Primavera P6 Reporting Database
+– Oracle's Primavera Portfolio Management
+– Oracle's Primavera Contract Management
+– Oracle's Primavera Risk Analysis
+– Oracle's Primavera Earned Value Management
+– Oracle's Primavera Contractor
+– Oracle's Primavera SureTrak
+– Primavera Inspire for SAP
+
+•
+
+Průmyslová řešení Oracle Primavera PPM:
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+Primavera Enterprise Project Portfolio Management: Aerospace and Defense
+Primavera Enterprise Project Portfolio Management: Defense
+Primavera Enterprise Project Portfolio Management: Engineering and Construction
+Primavera Enterprise Project Portfolio Management: High-Tech OEMs
+Primavera Enterprise Project Portfolio Management: Industrial Manufacturing
+Primavera Enterprise Project Portfolio Management: Oil and Gas
+Primavera Enterprise Project Portfolio Management: Professional Services
+Primavera Enterprise Project Portfolio Management: Public Sector
+Primavera Enterprise Project Portfolio Management: Utilities
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Členění nástrojů společnosti Oracle
+
+Zdroj: https://www.oracle.com/construction-engineering/products/
+
+Příklady robustnějších nástrojů – PPM
+
+Více viz: https://ppm.itdesign.de/en/software/clarity-ppm/ nebo https://www.broadcom.com/products/software/value-stream-management/clarity
+
+Příklady robustnějších nástrojů – CA PPM
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Zdroj: P.Šťastný, CA
+
+Příklady robustnějších nástrojů – CA PPM
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Zdroj: P.Šťastný, CA
+
+Trendy řešení EPM
+• Implementace cloudových řešení, tenký klient
+• Podpora sociálních sítí a komunikace uvnitř týmů
+• Podpora agilních metodik
+
+• Menší důraz na propracované algoritmy např. pro optimalizaci
+zdrojů a větší důraz na komunikaci
+• Podpora mobilních zařízení, např. výkazy práce, potvrzování v
+rámci workflow, reporting o projektech na mobilních zařízení
+• Integrace dílčích nástrojů
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Příklady dalších nástrojů PM
+Žebříček nástrojů (září 2025) viz
+https://www.capterra.com/project-managementsoftware/shortlist/
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Příklady dalších nástrojů
+Žebříček nástrojů (září 2025) viz https://www.selecthub.com/project-management/ppm/10popular-ppm-tools/
+Project Management Software
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Agile Project Management Software
+
+Příklady dalších nástrojů
+Žebříček nástrojů (březen 2025) viz https://www.selecthub.com/projectmanagement/ppm/10-popular-ppm-tools/
+Risk Management Software
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Project Portfolio Management Software
+
+Příklady dalších nástrojů PPM
+Rodiny produktů Atlassian (www.atlassian.com).
+Zejména nástroje
+➢ Jira - https://www.atlassian.com/software/jira
+➢ Confluence - https://www.atlassian.com/software/confluence
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+MMDIS ŘÍP
+Dokumenty v postupu projektu
+• Podnět ke zpracování
+projektového záměru
+
+Příprava projektu
+• Projektový záměr
+• Pověřovací dekret
+
+Naplánování projektu
+• Plán projektu
+• Plán etapy
+
+Věcné výstupy
+•
+•
+•
+•
+•
+•
+
+Zápis z jednání
+Předávací protokol
+Akceptační protokol
+Deník projektu
+Projektová změna
+Zpráva z průběžného
+hodnocení etapy
+• Zpráva o čerpání zdrojů projektu
+• Protokol o ukončení etapy
+• Protokol o ukončení
+prací na projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Provedení projektu
+
+Ukončení projektu
+• Závěrečná zpráva
+z projektu
+
+

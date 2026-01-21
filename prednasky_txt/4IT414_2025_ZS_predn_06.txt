@@ -1,0 +1,2852 @@
+4IT414 Řízení projektů IS/ICT
+
+Šestá přednáška
+• Metodiky řízení projektů.
+• Implementace metodiky a nástrojů pro řízení projektů.
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Program přednášek
+Týden
+1.
+2.
+
+Datum
+
+Program
+
+Základní pojmy, vlastnosti projektu, vztah k IS/ICT. Vznik projektu. Informační strategie,
+životní cyklus projektu. Příprava projektu.
+Role v projektu a řídící komise. Naplánování projektu – zahájení. Naplánování projektu a
+24.09.2025
+techniky - zahájení
+17.09.2025
+
+3.
+
+01.10.2025 Naplánování projektu a techniky. Automatizované nástroje.
+
+4.
+
+08.10.2025
+
+5.
+
+15.10.2025 Provedení projektu. Ukončení projektu. Metodiky řízení projektů - zahájení
+
+6.
+
+22.10.2025 Metodiky řízení projektů - přehled. Implementace metodiky a nástrojů pro řízení projektů.
+
+7.
+
+29.10.2025 Trendy v projektovém řízení – externí přednáška – povinná účast
+
+8.
+
+05.11.2025 Inovační týden – neprobíhá standardní rozvrhovaná výuka
+
+9.
+
+11.
+
+12.11.2025 Metodika PRINCE2 – externí přednáška – povinná účast.
+Řízení projektů typu příprava nabídky v nadnárodní společnosti – externí přednáška –
+19.11.2025
+povinná účast.
+26.11.2025 Agilní řízení projektů – externí přednáška – povinná účast
+
+12.
+
+03.12.2025 Řízení komplexních projektů – externí přednáška – povinná účast.
+
+13.
+
+10.12.2025
+
+10.
+
+Chlapek, D.: 4IT218 Databáze
+
+Kritické faktory a rizika v projektu. Teorie omezení a kritický řetěz v podmínkách řízení
+projektů.
+
+Projektová kancelář. Pojetí řízení projektů jako služby. Správa a řízení znalostí. Sociální a
+psychologické dimenze řízení projektů IS/ICT. Současnost v projektovém řízení.
+
+Kategorizace metodik řízení IS/ICT
+
+Metodiky budování IS/ICT
+
+Metodiky řízení projektů IS/ICT
+Metodiky věcného řešení projektů IS/ICT
+
+Metodiky řízení provozu IS/ICT
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Globální metodiky
+
+• metodiky zaměřené na budování IS/ICT:
+– metodiky řízení projektu IS/ICT se zaměřují na řízení projektu bez závislosti na typu řešení,
+doméně, či způsobu řešení.
+(např. PMBOK, PRINCE 2, MMDIS ŘÍP),
+– metodiky věcného řešení projektu IS/ICT - těsnější souvislost s typem řešení, doménou a
+přístupem k řešení. Tyto metodiky kombinují softwarově inženýrské i řídicí hledisko, převážně
+však akcentují softwarově inženýrské hledisko budování IS/ICT
+(např. RUP),
+• metodiky zaměřené na řízení provozu IS/ICT, metodiky popisující procesy související s provozem
+IS/ICT a nebo dojednáním a řízením služeb IS/ICT (např. ITIL V2).
+• globální metodiky dotýkající se určitých aspektů, dimenzí budování i provozu IS/ICT
+(např. MMDIS, CMMI, COBIT, ITIL V3 a V4)
+
+Řídicí postup projektu versus věcný postup
+Projekt A
+Příprava projektu
+
+Definování cílů a kritérií
+výběrového řízení
+Poptávkové řízení
+
+Naplánování projektu
+
+Zpracování a vyhodnocení
+úvodní studie
+
+Provedení projektu
+
+Vyhlášení výsledků VŘ
+
+Ukončení projektu
+Řídící postup
+
+Příprava projektu
+
+Věcný postup: Výběr IS/ICT
+
+Projekt B
+
+Příprava projektu
+Cílový koncept
+Realizace
+
+Naplánování projektu
+
+Příprava produktivního provozu
+Provedení projektu
+Ukončení projektu
+
+Zahájení produktivního provozu
+Věcný postup: Implementace typového IS dle
+ASAP
+
+Řídící postup
+
+Příprava projektu
+Naplánování projektu
+
+Projekt C
+
+Úvodní studie
+Globální analýza a návrh
+Detailní analýza a návrh
+Implementace
+
+Provedení projektu
+
+Ukončení projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Zavedení
+Věcný postup: Vývoj a implementace IS na míru
+
+Řídící postup
+
+4
+
+MMDIS ŘÍP
+Dokumenty v postupu projektu
+• Podnět ke zpracování
+projektového záměru
+
+Příprava projektu
+• Projektový záměr
+• Pověřovací dekret
+
+Naplánování projektu
+• Plán projektu
+• Plán etapy
+
+Věcné výstupy
+•
+•
+•
+•
+•
+•
+
+Zápis z jednání
+Předávací protokol
+Akceptační protokol
+Deník projektu
+Projektová změna
+Zpráva z průběžného
+hodnocení etapy
+• Zpráva o čerpání zdrojů projektu
+• Protokol o ukončení etapy
+• Protokol o ukončení
+prací na projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Provedení projektu
+
+Ukončení projektu
+• Závěrečná zpráva
+z projektu
+
+Metodiky řízení projektů
+• MMDIS ŘÍP – nadstavba nad metodikou MMDIS (Multidimensional
+Management and Development of Information System) zaměřená na řízení
+projektů.
+• PMBOK (Project Management Body of Knowledge),
+• PRINCE2 (Projects In Controlled Environments),
+• IPMA standardy kompetencí projektového řízení,
+• RUP (Rational Unified Process), EUP (Enterprise Unified Process),
+• ČSN ISO standardy,
+• Agilní metodiky: např. Scrum, Feature Driven Development, Test Driven
+Development.
+• Škálovatelné metodiky: např. SAFe (Scaled Agile Framework), LeSS (Large
+Scale Scrum), Scrum@Scale Framework, Disciplined Agile, Spotify Model.
+• ASAP (metodika společnosti SAP pro implementaci typového ASW), CRISPDM (metodika pro řízení datově orientovaných projektů)
+• COBIT (Control Objectives for Information and related Technology),
+• Val IT - propojení podnikových cílů a procesů na procesy IS/ICT,
+• ITIL (Information Technology Infrastructure Library),
+• CMMI (Capability Maturity Model Integration),
+6
+
+PMBOK
+(Project Management Body of Knowledge)
+•
+
+Metodika PMBOK (Project Management Body of Knowledge) je vytvářena organizací PMI
+(Project Management Institute). Metodika PMBOK začala vznikat v roce 1969 v USA a v
+roce 1987 byla poprvé vydána jako ucelený metodický standard. Metodika PMBOK
+rozlišuje pět skupin procesů a devět znalostních oblastí. V průsečících skupiny procesů a
+znalostní oblasti jsou rozlišovány jednotlivé procesy. Metodika PMBOK ve verzi rozlišuje 42
+procesů. 5. verze rozlišuje celkem 47 procesů. 6. verze rozlišuje 49 procesů, implementuje
+vybrané agilní principy. V současné době je dostupná verze 7.
+
+•
+
+skupiny procesů řízení projektu dle PMBOK:
+– Iniciační procesy
+•
+
+Účel: autorizace projektu, nebo jeho fáze
+
+– Plánovací procesy
+•
+
+Účel: definice a úprava cílů, výběr nejlepší alternativy postupu k dosažení předem určených cílů projektu
+
+– Prováděcí procesy
+•
+
+Účel: koordinace lidí a ostatních zdrojů podle plánu projektu
+
+– Řídicí procesy
+•
+
+Účel: zajištění dosažení cílů projektu cestou sledování a průběžného měření postupu projektu s úmyslem zjištění odchylek od
+plánu a jejich korekce, je-li to nezbytné
+
+– Ukončovací procesy
+•
+
+Účel: formalizovaná akceptace projektu, nebo jeho fáze za účelem jeho/její řádného ukončení
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Zdroj: PMI
+
+PRINCE 2 (PRojects IN Controlled Environments)
+• Metodika vytvořena 1989 agenturou CCTA (the Central Computer and
+Telecommunications Agency) na základě metodiky PROMPT
+(vytvořené Simpact Systems Ltd in 1975). Vznikla ve verzi PRINCE
+jako standard pro IT projekty řešené v rámci státní správy. Díky
+vyžadování znalosti metodiky u dodavatelů ucházejících se o veřejné
+zakázky došlo k výraznému rozšíření metodiky do komerční sféry.
+Metodika PRINCE2 byla vydána v roce 1996 již jako metodika, na
+jejímž vývoji se podílí velké množství subjektů i z komerční sféry.
+Metodika PRINCE2 prošla třemi revizemi. Poslední revize z roku 2009
+přinesla podstatnější změny, které usnadňují přizpůsobení poměrně
+rigorózně pojaté metodiky pro potřeby různých velikostí a věcných
+zaměření projektů. Dále vzniklo řešení – kombinace metodiky s principy
+agilních přístupů – PRINCE2 AGILE.
+• Od roku 2006 pověřila OGC společnost TSO (The Stationery Office)
+vydáváním standardů a společnost APMG jako oficiální akreditační a
+certifikační institucí v oblasti vydávaných standardů. Vlastníkem
+společnost – joint venture vlády UK a společnosti CAPITA.
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Zdroj: OGC
+
+Metodiky řízení projektů
+• MMDIS ŘÍP – nadstavba nad metodikou MMDIS (Multidimensional
+Management and Development of Information System) zaměřená na řízení
+projektů.
+• PMBOK (Project Management Body of Knowledge),
+• PRINCE2 (Projects In Controlled Environments),
+• IPMA standardy kompetencí projektového řízení,
+• RUP (Rational Unified Process), EUP (Enterprise Unified Process),
+• ČSN ISO standardy,
+• Val IT - propojení podnikových cílů a procesů na procesy IS/ICT,
+• ITIL (Information Technology Infrastructure Library),
+• COBIT (Control Objectives for Information and related Technology),
+• CMMI (Capability Maturity Model Integration),
+• ASAP (metodika společnosti SAP pro implementaci typového ASW)
+• Agilní metodiky: např. Scrum, Feature Driven Development, Test Driven
+Development.
+• Škálovatelné metodiky: např. SAFe (Scaled Agile Framework), LeSS (Large
+Scale Scrum), Scrum@Scale Framework, Disciplined Agile, Spotify Model.
+9
+
+IPMA (ICB)
+ICB (IPMA Competence Baseline)
+soustřeďuje se primárně na zvyšování profesní úrovně, předávání znalostí, školení, poskytování
+certifikací.
+IPMA (International Project Management Association) na mezinárodní úrovni nemá vlastní
+metodiku řízení projektů. Tu vytvořily pouze některé členské země. Pro řízení projektů
+Společnost pro projektové řízení (SPŘ) jako národní organizace IPMA doporučuje metodiku
+PRINCE2.
+SPŘ vytvořila na základě ICB verze 3 a v roce 2008 poprvé vydala Národní standard
+kompetencí projektového řízení pro ČR.
+Standardy:
+
+•
+
+IPMA Reference Guide ICB4 for PMO
+
+•
+
+IPMA Competence Baseline verze 4 (ICB 4), včetně varianty ICB4 in Agile World
+
+•
+
+IPMA Organisational Competence Baseline (IPMA OCB)
+
+•
+
+IPMA standards – Project Excellence Baseline (PEB)
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+IPMA (ICB)
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Zdroj: IPMA (SPŘ)
+
+IPMA (ICB) - certifikace
+Certifikační program IPMA® rozeznává 4 certifikační stupně (4-L-C) dle
+http://www.ipma.cz/nabizime/certifikace-projektovych-manazeru/o-certifikaci/:
+IPMA Level A®, Certified Projects Director
+• je schopen komplexně řídit portfolio nebo program s vazbou na strategii a byznys organizace, s
+odpovídajícími zdroji, metodologií a nástroji, řídit manažery projektů, s podporou expertů
+projektového řízení.
+IPMA Level B®, Certified Senior Project Manager
+• manažer je schopen řídit komplexní projekty, často rozložené na subprojekty, včetně řízení manažerů
+subprojektů. Je schopen úspěšně používat elementy kompetencí ve složitých situacích s vysokou
+komplexitou řízení. Je schopen vést manažery subprojektů v rámci jejich profesního rozvoje a při
+používání elementů kompetencí.Je schopen úspěšně používat elementy kompetencí v situacích
+s omezenou komplexitou řízení.
+IPMA Level C®, Certified Project Manager
+• je schopen řídit projekty s omezenou komplexitou. Je schopen úspěšně používat elementy
+kompetencí v situacích s omezenou komplexitou řízení.
+IPMA Level D®, Certified Project Management Associate
+• je schopen pracovat v týmu s cílem splnit úkol. Je schopen používat všechny elementy kompetencí.
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+IPMA (ICB)
+Kritérium
+1. Zaměření metodiky
+2. Rozsah metodiky
+2.1 Klíčový pohled
+2.2 Skupiny procesů
+2.3 Fáze životního
+cyklu
+2.4 Dimenze
+2.5 Role
+3. Váha metodiky
+4. Doména
+5. Typ řešení
+6. Přístup k řešení
+7. Vydavatel metodiky
+8. Dostupnost a podpora
+9. Certifikace
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Hodnocení
+žádné – není přímo metodikou, ale množinou kompetencí
+MAN-Manažer
+PRJ-Projektové procesy
+žádné
+PRA-Pracovní, sociální a etické aspekty
+MNG-Řízení
+KOM-Znalostí a kompetencí
+MRP-Manažer rozvoje a provozu IS/ICT
+LM – lehká metodika
+není zaměřena na konkrétní doménu
+nezávislá na typu řešení
+nezávislá na přístupu k řešení
+IPMA, lokální pobočky mohou mít vlastní metodiky řízení
+projektů, v ČR doporučuje použití PRINCE2
+Existuje pobočka v ČR, Národní standard je k dispozici zdarma.
+4 stupně,
+IPMA Level A, Certified Projects Director (nelze v ČR)
+IPMA Level B, Certified Senior Projects Manager
+IPMA Level C, Certified Projects Manager
+IPMA Level A, Certified Projects Managment Associate
+
+RUP
+(fáze a disciplíny)
+
+14
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Zdroj: IBM
+
+EUP (rozšíření RUP)
+Enterprise Disciplines
+
+15
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Zdroj: https://enterpriseunifiedprocess.com/
+
+RUP
+Kritérium
+1. Zaměření metodiky
+2. Rozsah metodiky
+2.1 Klíčový pohled
+2.2 Skupiny procesů
+
+2.3 Fáze životního
+cyklu
+
+2.4 Dimenze
+
+2.5 Role
+3. Váha metodiky
+4. Doména
+5. Typ řešení
+6. Přístup k řešení
+7. Vydavatel metodiky
+8. Dostupnost a podpora
+9. Certifikace
+
+Hodnocení
+budování IS/ICT
+řízení projektu IS/ICT
+věcného řešení projektu IS/ICT
+řízení provozu IS/ICT (částečně v rozšíření EUP)
+VYV-Vývojář
+TEC-Technické procesy
+PRJ-Projektové procesy
+UST-Úvodní studie
+GAN-Globální analýza a návrh
+DAN-Detailní analýza a návrh
+IMP-Implementace
+ZAV-Zavádění
+PUR-Provoz a údržby (v rozšíření EUP)
+INF-Data a informace
+PRO-Procesy a funkce
+SW-Software
+MNG-Řízení
+ORG-Organizační a legislativní
+MET-Metodologická
+DOK-Dokumenty
+BAN-Byznys analytik
+MRP-Manažer rozvoje a provozu IS/ICT
+VIA-Vývojář IS / architekt
+MM – středně těžká,
+není zaměřena na konkrétní doménu
+vývoj nového řešení
+objektový vývoj
+objektový vývoj s relační databází
+IBM
+Unicorn, není zdarma
+ne
+
+16
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Metodiky řízení projektů
+• MMDIS ŘÍP – nadstavba nad metodikou MMDIS (Multidimensional
+Management and Development of Information System) zaměřená na řízení
+projektů.
+• PMBOK (Project Management Body of Knowledge),
+• PRINCE2 (Projects In Controlled Environments),
+• IPMA standardy kompetencí projektového řízení,
+• RUP (Rational Unified Process), EUP (Enterprise Unified Process),
+• ČSN ISO standardy,
+• Agilní metodiky: např. Scrum, Feature Driven Development, Test Driven
+Development.
+• Škálovatelné metodiky: např. SAFe (Scaled Agile Framework), LeSS (Large
+Scale Scrum), Scrum@Scale Framework, Disciplined Agile, Spotify Model.
+• ASAP (metodika společnosti SAP pro implementaci typového ASW), CRISPDM (metodika pro řízení datově orientovaných projektů)
+• COBIT (Control Objectives for Information and related Technology),
+• Val IT - propojení podnikových cílů a procesů na procesy IS/ICT,
+• ITIL (Information Technology Infrastructure Library),
+• CMMI (Capability Maturity Model Integration),
+17
+
+Mezinárodní normalizační organizace
+•
+
+ISO
+Mezinárodní organizace pro normalizaci (International Organization for Standardization), označovaná
+jako ISO, je světovou federací národních normalizačních organizací se sídlem v Ženevě. Byla založena
+v roce 1947. Zabývá se tvorbou mezinárodních norem ISO a jiných druhů dokumentů ve všech
+oblastech normalizace kromě elektrotechniky. Jsou to: TS – technické specifikace, TR – technické
+zprávy, PAS – veřejně dostupné specifikace, TTA – dohody o technických trendech, IWA – dohody z
+pracovních konferencí, Pokyny ISO).
+
+•
+
+IEC
+Mezinárodní elektrotechnická komise (International Electrotechnical Commission) se sídlem v Ženevě,
+založena v roce 1906, je světovou organizací, která vypracovává a publikuje mezinárodní normy IEC a
+jiné druhy dokumentů (technické specifikace - TS, technické zprávy - TR, technické dohody průmyslu
+– ITA, a veřejně dostupné specifikace - PAS) v oblasti elektrotechniky a elektroniky.
+
+•
+
+ANSI
+americká standardizační organizace, sídlící ve Washingtonu (American National Standards Institute). Je
+to nezisková organizace, která vytváří průmyslové standardy ve Spojených státech.
+Je členem organizace ISO a IEC. Organizace ANSI byla založena v roce 1918 jako American
+Engineering Standards Committee a reorganizován na American Standards Association v roce 1928.
+Roku 1966 byl reorganizován jako United States of America Standards Institute. Roku 1969 bylo
+změněno jméno na American National Standards Institute.
+
+•
+
+IEEE
+Institut pro elektrotechnické a elektronické inženýrství (Institute of Electrical and
+Electronics Engineers) je nezisková profesní organizace zaměřená na rozvoj technologií
+souvisejících s elektrotechnikou.
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+ISO, IEC normy
+pro oblast řízení projektů, programů a portfolií
+ISO 21500:2012
+ISO 21503:2017
+
+Guidance on project management (revidováno)
+Project, programme and portfolio management -- Guidance on
+programme management
+ISO 21504:2015 Project, programme and portfolio management -- Guidance on portfolio
+management
+ISO 21505:2017 Project, programme and portfolio management -- Guidance on
+governance
+ČSN ISO
+Management projektů, programů a portfolií - Kontext a koncepce
+21500 (010345) Norma platná od 11/2021
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Zdroj: https://www.iso.org/
+
+ISO, IEC normy
+pro oblast řízení projektů, programů a portfolií
+ISO 10005:2005
+
+ISO 10006:2003
+ISO/IEC TR 29110:2017
+ISO/IEC 15939:2007
+
+ISO/IEC TS 30103:2015
+ISO 31000:2009
+ISO/IEC 16085:2006
+ISO/IEC/IEEE 26531:2015
+ISO/IEC TS 24748-1:2016
+
+ISO/IEC/IEEE 16326:2009
+
+Quality management systems -- Guidelines for quality plans
+Revidováno rozpracovaným standardem ISO/DIS 10005 Quality management systems -Guidelines for quality plans
+Quality management systems -- Guidelines for quality management in projects
+Revidováno rozpracovaným standardem ISO/DIS 10006
+Systems and software engineering -- Lifecycle profiles for Very Small Entities (VSEs)
+Viz samostatný snímek
+Systems and software engineering -- Measurement process
+Revidováno rozpracovaným standardem ISO/IEC/IEEE 15939 Systems and software engineering
+-- Measurement process
+Software and Systems Engineering -- Lifecycle Processes -- Framework for Product Quality
+Achievement
+Risk management -- Principles and guidelines
+Revidováno rozpracovaným standardem ISO/DIS 31000 Risk management – Guidelines
+Systems and software engineering -- Life cycle processes -- Risk management
+Systems and software engineering -- Content management for product life-cycle, user and service
+management documentation
+Systems and software engineering -- Life cycle management -- Part 1: Guidelines for life cycle
+management
+Revidováno rozpracovaným standardem ISO/IEC DIS 24748-1 Systems and software engineering
+-- Life cycle management -- Part 1: Guidelines for life cycle management
+Systems and software engineering -- Life cycle processes -- Project management
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Zdroj: https://www.iso.org/
+
+ISO, IEC a ČSN normy pro řízení projektů IS/ICT
+ČSN IEC 62198:2001
+
+ČSN IEC 62198. Management rizika projektu – Směrnice pro použití.
+
+ČSN ISO 10006:2003
+
+ČSN ISO 10006:2003. Systémy managementu jakosti – Směrnice pro management jakosti projektů.
+
+ČSN ISO 15188:2001
+
+ČSN ISO 15188:2001. Směrnice pro management projektu normalizace terminologie.
+
+ČSN ISO 9000:2002
+
+ČSN EN ISO 9000:2000. Systémy managementu jakosti – Základy, zásady a slovník.
+
+ČSN ISO 9001:2002
+
+ČSN EN ISO 9001:2000. Systémy managementu jakosti – Požadavky.
+
+ČSN ISO 9004:2002
+
+ČSN EN ISO 9004:2000. Systémy managementu jakosti – Směrnice pro zlepšování výkonnosti.
+
+ČSN ISO/IEC 12207:1995
+
+ČSN ISO/IEC 12207:1997: Informační technologie – Procesy v životním cyklu softwaru.
+
+ČSN ISO/IEC 12207:2002
+
+ČSN ISO/IEC 12207:2002 Změna Amd.1. Informační technologie - Procesy v životním cyklu softwaru.
+
+ČSN ISO/IEC 15288:2002
+
+ČSN ISO/IEC 15288:2002. Systémové inženýrství - Procesy životního cyklu systému.
+
+ČSN ISO/IEC 20000-1:2005
+
+ČSN ISO/IEC 20000-1:2005. Informační technologie – Management služeb - Část 1: Specifikace.
+
+ČSN ISO/IEC 20000-2:2005
+
+ČSN ISO/IEC 20000-2:2005. Informační technologie – Management služeb - Část 2:Soubor postupů.
+
+ISO/IEC 29110
+
+ISO/IEC 29110 Life-Cycle Profiles for Very Small Entities, překlad a model vybraných částí viz další
+snímky
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+ISO/IEC 29110
+Systems and software engineering -- Lifecycle profiles for Very
+Small Entities (VSEs)
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Norma ISO/IEC 29110
+•
+
+•
+•
+•
+•
+•
+•
+
+•
+•
+•
+•
+•
+•
+•
+•
+•
+
+Řada dokumentů normy ISO/IEC 29110 (část 1 – přehled, 3 – příručka pro hodnocení a 5 – příručka
+pro řízení a implementaci) a dalších podpůrných zdrojů je volně dostupná veřejnosti. Český, zatím
+neoficiální překlad, je výsledkem snažení studentů Vysoké školy ekonomické v Praze pod
+dohledem doc. Ing. Aleny Buchalcevové, Ph.D., členky autorského kolektivu normy ISO/IEC 29110.
+Na stránkách spicenter.vse.cz jsou dostupné příručky a implementační balíčky.
+Publikované profily je možné procházet na těchto webových stránkách (vizte odkazy výše), nebo je
+možné si je stáhnout pro vlastní potřebu v podobě offline HTML stránek:
+Vstupní profil – ISO/IEC TR 29110-5-1-1
+Základní profil – ISO/IEC TR 29110-5-1-2
+Implementační balíčky
+Implementační balíčky blíže popisují praktiky, které norma ISO/IEC 29110 předepisuje, ale sama o
+sobě jejich detailní popis neobsahuje. Pomocí implementačních balíčků je možné jednotlivé praktiky
+v organizaci postupně zavádět.
+Implementační balíčky pro vstupní profil ISO/IEC 29110
+Vstupní profil – implementace SW
+Implementační balíčky pro základní profil ISO/IEC 29110
+Základní profil – řízení projektů
+Základní profil – analýza požadavků na SW
+Základní profil – konstrukce a jednotkové testování
+Základní profil – dodání produktu
+Základní profil – správa verzí
+Základní profil – verifikace a validace
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Zdroj: https://spicenter.vse.cz/cesky-preklad-normy-iso-iec-29110/#epfc-publikace
+
+23
+
+ISO a procesy životního cyklu systému a projektu
+Projektové procesy
+
+Plánování projektu
+
+Rozhodování
+
+Posuzování projektu
+
+Management rizik
+
+Řízení projektu
+
+Management konfigurace
+
+Validace
+Vymezení požadavků
+zainteresovaných stran
+
+Provozování
+
+Přechod
+Údržba
+
+Ověřování
+
+Analýza požadavků
+Návrh architektury
+
+Rozhodování
+
+Integrace
+
+Technické procesy
+
+Výcvik provozovatelů
+
+Na schématu jsou uvedeny čtyři procesní skupiny – vymezené
+normou „ČSN ISO/IEC 15288:2002. Systémové inženýrství Procesy životního cyklu systému.“ a jejich vztah k procesům
+vymezeným normou ČSN ISO/IEC 12207:2002 Změna Amd.1.
+Informační technologie - Procesy v životním cyklu softwaru
+
+Smluvní
+procesy
+
+Vytvoření softwaru viz
+ISO/IEC
+12207:1995/Amd.1:2002
+
+Podnikové procesy
+
+Implementace
+
+Výroba hardwaru
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Management informací
+
+Management podnikového
+prostředí
+Management investic
+Management procesů životního
+cyklu systému
+Management zdrojů
+Management jakosti
+
+Akvizice
+Dodání
+
+ISO Struktura procesů a mezinárodní normy
+(zdroj: ČSN ISO/IEC 12207:1995)
+5. PRIMÁRNÍ PROCESY
+ŽIVOTNÍHO CYKLU
+
+6. PODPURNÉ PROCESY
+ŽIVOTNÍHO CYKLU
+6.1 DOKUMENTOVÁNÍ
+
+5.1 AKVIZICE
+5.2 DODÁNÍ
+
+6.2 ŘÍZENÍ KONFIGURACE
+6.3 ZABEZPEČOVÁNÍ JAKOSTI
+6.4 OVĚŘOVÁNÍ
+
+5.4
+PROVOZOVÁNÍ
+
+5.3
+VÝVOJ
+
+6.5 VALIDACE
+6.6 SPOLEČNÉ PŘEZKOUMÁNÍ
+
+5.5
+
+6.7 PROVĚRKA
+
+ÚDRŽBA
+6.8 ŘEŠENÍ PROBLÉMU
+
+7. ORGANIZAČNÍ PROCESY ŽIVOTNÍHO CYKLU
+7.1 ŘÍZENÍ
+
+7.2 INFRASTRUKTURA
+
+7.3 ZDOKONALOVÁNÍ
+
+7.4 VÝCVIK
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+ISO, IEC normy
+důležité s IS/ICT související normy
+ISO/IEC TR 20000 Information technology -- Service management
+ISO/IEC 20000 consists of the following parts, under the general title Information
+technology - Service management:
+➢ Part 1: Service management system requirements
+➢ Part 2: Guidance on the application of service management systems
+➢ Part 3: Guidance on scope definition and applicability of ISO/IEC 20000-1
+➢ Part 4: Process reference model [Technical Report]
+➢ Part 5: Exemplar implementation plan for ISO/IEC 20000-1 [Technical
+Report]
+The following parts are under preparation:
+➢ Part 6: Requirements for bodies providing audit and certification of service
+management systems
+➢ Part 8: Guidance on the application of service management systems for
+smaller organizations
+➢ Part 9: Guidance on the application of ISO/IEC 20000-1 to the cloud
+➢ Part 10: Concepts and terminology
+➢ Part 11: Guidance on the relationship between ISO/IEC 20000-1:2011 and
+service management frameworks
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Zdroj: https://www.iso.org/
+
+ISO, IEC normy
+důležité s IS/ICT související normy
+ISO/IEC 27000 - 19
+
+Information technology -- Security techniques -- Information security management system implementation guidance
+➢ ISO/IEC 27000, Information security management systems — Overview and vocabulary
+➢ ISO/IEC 27001, Information security management systems — Requirements
+➢ ISO/IEC 27002, Code of practice for information security controls
+➢ ISO/IEC 27003, Information security management system implementation guidance
+➢ ISO/IEC 27004, Information security management — Measurement
+➢ ISO/IEC 27005, Information security risk management
+➢ ISO/IEC 27006, Requirements for bodies providing audit and certification of information security management systems
+➢ ISO/IEC 27007, Guidelines for information security management systems auditing
+➢ ISO/IEC TR 27008, Guidelines for auditors on information security controls
+➢ ISO/IEC 27009, Sector-specific application of ISO/IEC 27001 — Requirements
+➢ ISO/IEC 27010, Information security management for inter-sector and inter-organizational communications
+➢ ISO/IEC 27011, Information security management guidelines for telecommunications organizations based on ISO/IEC
+27002
+➢ ISO/IEC 27013, Guidance on the integrated implementation of ISO/IEC 27001 and ISO/IEC 20000-1
+➢ ISO/IEC 27014, Governance of information security
+➢ ISO/IEC TR 27015, Information security management guidelines for financial services
+➢ ISO/IEC TR 27016, Information security management — Organizational economics
+➢ ISO/IEC 27017, Code of practice for information security controls based on ISO/IEC 27002 for cloud services
+➢ ISO/IEC 27018, Code of practice for protection of personally identifiable information (PII) in public clouds acting as PII
+processors
+➢ ISO/IEC 27019, Information security management guidelines based on ISO/IEC 27002 for process control systems specific
+to the energy utility industry
+NOTE The general title “Information technology — Security techniques” indicates that these International Standards were
+prepared by Joint Technical Committee ISO/IEC JTC 1, Information technology, Subcommittee SC 27, IT Security
+techniques.
+International Standards not under the same general title that are also part of the ISMS family of standards are as follows:
+— ISO 27799, Health informatics — Information security management in health using ISO/IEC 27002
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Zdroj: https://www.iso.org/
+
+Kvalita - Základní pojmy I
+• Kvalita obecně chápána jako:
+– soulad s požadavky,
+– způsobilost k užití
+• Kvalita (ISO 9001) je definována jako „Stupeň splnění požadavků
+souborem obsažených znaků“. Přičemž požadavky jsou očekávané
+(např. zákazníky) nebo závazné (např. dle normy).
+• Pozn.: Pojmy jakost a kvalita jsou v kontextu systémů managementu
+kvality vnım
+́ ány jako ekvivalentnı́ viz ČSN EN ISO 9000:2006,
+obecně se dnes upřednostňuje pojem kvalita.
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+28
+
+Kvalita - Základní pojmy II
+• Systém managementu kvality (dle ISO 9001:2008) je chápán jako
+– způsob, jakým organizace řı́dı́ a ovládá činnosti, které jsou přı́mo
+či nepřım
+́ o spojené s naplňovánı́m požadavků zákaznıḱ a.
+– obecně se skládá z organizačnı́ struktury spojené s plánovánım
+́ ,
+procesy, zdroji a dokumentacı,́ které se užıv́ ajı́ k dosahovánı́ cı́lů
+kvality, k naplňovánı́ požadavků zákaznıḱ ů a zlepšovánı́ systému
+managementu kvality a nakonec i zlepšovánı́ produktů organizace.
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+29
+
+Důvody řízení kvality
+• Důvody pro zavádění systémů managementu kvality (MK):
+– kvalita vyžadována zákazníky, tj. zavedení systému MK poskytuje
+konkurenční výhodu,
+– může podpořit dosažení vyššího stupeň zralosti podnikových procesů,
+vnáší vyšší řád do vybraných podnikových procesů,
+– obchodní a marketingové důvody.
+
+• Certifikace systému managementu vyžadována velmi často při prokazování
+kvalifikačních požadavků u výběrových řízení. Ve veřejné správě již nelze.
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+30
+
+Základní principy řízení kvality - I
+• Existuje více přístupů k řízení kvality (ISO 9001, Six Sigma, TQM,
+EFQM, …),
+• Přístupy natolik obecné, že je možno je aplikovat na jakýkoliv systém
+řízení, který má produkovat „kvalitní“ výstupy (výrobky nebo služby).
+• Hlavní principy:
+– zaměření na zákazníka = porozumění potřebám zákazníků (současným i
+budoucím),
+– vedení = sjednocení managementu na společných cílech,
+– zapojení pracovníků = využití potenciálu pracovníků,
+– procesní přístup = identifikace, výběr a popis vybraných procesů
+– systémový přístup = vztah všech typů procesů k jejich produktům a cílům,
+– trvalé zlepšování = cílem organizace je neustále se zlepšovat,
+– rozhodování na základě faktů = efektivní rozhodování (fakta i intuice),
+– vzájemně výhodně dodavatelské vztahy = myšleno i vnitrofiremně.
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+31
+
+Základní principy řízení kvality - II
+•
+
+•
+
+•
+
+•
+
+Strategické řízení a politika kvality
+– Vize, strategické cíle a plány kvality
+– Odpovědnost vedení
+– Hodnocení nákladů na zajištění kvality
+– Vymezení procesů a požadavků
+Řízení zdrojů
+– Vzdělávání a výcvik personálu, odpovědnosti, kompetence, motivace
+– Pracovní prostředí
+– Nákup
+Návrh, vývoj a realizace produktu
+– Požadavky zákazníků
+– Řízení vývoje, validace, přezkoumání, plánování, realizace (produkce)
+– Řízení neshodných produktů
+– Sledovatelnost
+Monitorování a zlepšování
+– Měřící a zkušební zařízení
+– Měření a vyhodnocování a využití výsledků ke zlepšování
+– Zjišťování spokojenosti zákazníků
+– PDCA cyklus
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+32
+
+Základní principy řízení kvality - III
+• založeny na dokumentování a standardizaci postupů, jejich stabilizaci a
+zlepšování formou nápravných a preventivních opatření (udržují se
+záznamy o tom, že se činnost provádí tak, jak byla zdokumentovaná)
+• podstatou systému managementu kvality je vytvořit a udržovat
+mechanismy, které jsou schopny zabránit jeho nežádoucímu chování
+• udržování systému, jeho zlepšování a ověřování schopnosti dosáhnout
+stanovených cílů se provádí interními audity
+• ověření důvěryhodnosti naplňovat požadavky zákazníků se provádí
+externími audity
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+33
+
+Demingův PDCA Cyklus
+• Metoda postupného zlepšování formou
+opakovaného provádění 4 aktivit:
+– Plan – plánování zlepšení
+– Do – realizace naplánovaného zlepšení
+– Check – ověření výsledků realizace
+– Act – úpravy na základě ověření a
+implementace do praxe
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+34
+
+Přehled ISO norem kvality
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+
+ISO 9001
+ISO 14001
+QS 9000
+VDA 6.1
+ISO TS 16 949
+AS 9000
+AQAP
+IRIS
+OHSAS 18001
+ISO 17799
+
+- základní norma,
+- EMS (životní prostředí),
+- požadavky automobilového průmyslu,
+- požadavky automobilového průmyslu,
+- QS + VDA,
+- požadavky leteckého průmyslu,
+- požadavky pro dodávku do armády,
+- požadavky pro dodávky do železniční průmysl,
+- bezpečnost a ochrana zdraví při práci,
+- informatika (ISO 27000, ISO 20000)
+
+•
+
+Pozn.: ISO 9001 + ISO 14001 + OHSAS 18001 tvoří jednotný systém řízení
+kvality, jednotnou dokumentaci kvality a jediný integrovaný audit kvality
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+35
+
+Zásady vytvoření integrovaného
+systému řízení
+➢ Identifikovat procesy (a jejich členění na klíčové, řídicí, podpůrné).
+Soustředit se na klíčové procesy
+➢ Určit posloupnost a vzájemné působení procesů
+➢ Stanovit metriky a jejich cílové hodnoty jako nástroje pro efektivní
+fungování a řízení těchto procesů
+➢ Zajišťovat dostupnost zdrojů pro fungování a monitorování procesů
+➢ Vytvořit, dokumentovat a uplatňovat pravidla
+➢ Monitorovat, měřit a analyzovat procesy
+➢ Uplatňovat opatření pro dosažení výsledků a průběžné zlepšování procesů a
+systému jako celku
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+36
+
+Total Quality Management (TQM)
+• je manažerský přístup zaměřený na kvalitu v organizaci, založený na
+zapojení všech jejích členů a zaměřený na dlouhodobý úspěch dosahovaný
+prostřednictvím uspokojení zákazníka a prospěšnosti pro všechny členy
+organizace i pro společnost.
+• Zrod v USA, uplatňování zejména v Japonsku
+• Principy – hlavní myšlenky:
+–
+–
+–
+–
+
+nutnost kontinuálního zlepšování procesů (popis, změření, zajištění opakovatelnosti)
+vše bude fungovat tak, jak se předpokládá,
+zkoumání toho, jak zákazník používá produkt, povede ke zlepšení produktu,
+produkt musí mít nejen užitnou, ale i estetickou hodnotu
+
+• Hlavní rysy:
+– zapojení všech pracovníků organizace (Total),
+– řízení kvality v celé organizaci, ve všech jejich procesech i částech (Quality),
+– principy řízení kvality se prolínají všemi úrovněmi řízení (Management).
+
+• Na rozdíl od ISO 9000 je zavedení TQM obtížnější – celostní přístup
+obohacený o měkké faktory (kulturní, sociální, ..).
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+37
+
+Model excelence EFQM - I
+• Model vyvinutý nadací European Foundation for Quality Management (EFQM)
+jako rámec pro řízení změn a zvyšování výkonnosti.
+• Model umožní organizaci provést samohodnocení s cílem identifikovat silné
+stránky a příležitosti ke zlepšení výkonosti.
+• RADAR – rámec a nástroj pro zjišťování výkonnosti organizace:
+–
+–
+–
+–
+
+Výsledky (Results) jakou součást strategie organizace,
+Vytvoření sady opatření k dosažení přístupů (Approaches) k dodání požadovaných výsledků,
+Implementace (Deploy) navržených přístupů,
+Vyhodnocení a vylepšení (Assess and Refine) nasazených přístupů.
+
+• Model obsahuje 8 základních principů:
+–
+–
+–
+–
+–
+–
+–
+
+Dosahování vyvážených výsledků
+Vytváření přidané hodnoty pro zákazníky
+Procesní řízení
+Úspěch prostřednictvím zaměstnanců
+Podpora tvůrčího a inovativního přístupu
+Budování partnerství
+Převzetí odpovědnosti za udržitelný rozvoj
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Zdroj: https://efqm.org/the-efqm-model/
+
+38
+
+Model excelence EFQM - II
+• Model obsahuje 9 kritérií/oblastí :
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+
+Vedení,
+Politiky a strategie,
+Pracovníci
+Partnerství a zdroje
+Procesy
+Výsledky směrem k zákazníkovi
+Výsledky směrem k zaměstnancům
+Výsledky vzhledem ke společnosti
+Klíčové výsledky výkonnosti
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Nastavení metrik, indikátorů a souvisejících
+výstupů pro úspěšnou implementaci strategie
+založené na potřebách a očekáváních
+– zákazníků
+– pracovníků
+– významných zúčastněných stran,
+– finančních a nefinančních výsledcích,
+které musí odpovídat potřebám
+klíčových zainteresovaných stran
+
+Zdroj: https://efqm.org/the-efqm-model/
+
+39
+
+Model CAF
+• Common Assessment Framework
+• Společný hodnoticí rámec - Zlepšování organizace pomocí sebehodnocení.
+• Nástroj řízení kvality postavený na principech TQM a EFQM vytvořený
+pro podmínky veřejné správy. Cílem je usnadnit aplikaci těchto principů.
+• Vyvíjen v rámci EU od roku 2000. Evropský institut veřejné správy.
+• Viz European CAF Center
+• Principem je sebehodnocení s cílem identifikovat aktivity vedoucí k
+trvalému zlepšování výkonnosti.
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+40
+
+Další metody, metodiky, rámce
+➢ Six Sigma
+metoda řízení zaměřená na průběžné zlepšování pomocí porozumění potřebám zákazníků,
+pomocí analýzy procesů a standardizace metod měření, zvyšování výkonnosti, redukce
+podpůrných procesů
+➢ Lean Management
+filozofie, jejíž přijetí vede k trvalému zlepšování, uspokojení potřeb zákazníka.
+➢ CorSet Framework
+sada metodik a modelů, která umožňuje jednodušší analýzu a správné nastavení klíčových
+indikátorů výkonnosti, služeb, procesů, informačního systému a celého fungování organizace.
+➢ CMM
+Capability Maturity Model – viz dále
+➢ BSC
+Balanced Scorecard – viz první přednáška
+➢ SWOT analýza
+➢ PESTEL analýza
+Political, Economical, Social, Technological, Legal, Ecological skupiny faktorů
+➢ Porterova Analýza 5 sil
+Analýza odvětví a rizik v oblastech Stávající konkurenti, Potenciální konkurenti, Dodavatelé,
+Kupující, Substituty
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+41
+
+Metodiky řízení projektů
+• MMDIS ŘÍP – nadstavba nad metodikou MMDIS (Multidimensional
+Management and Development of Information System) zaměřená na řízení
+projektů.
+• PMBOK (Project Management Body of Knowledge),
+• PRINCE2 (Projects In Controlled Environments),
+• IPMA standardy kompetencí projektového řízení,
+• RUP (Rational Unified Process), EUP (Enterprise Unified Process),
+• ČSN ISO standardy,
+• Agilní metodiky: např. Scrum, Feature Driven Development, Test Driven
+Development.
+• Škálovatelné metodiky: např. SAFe (Scaled Agile Framework), LeSS (Large
+Scale Scrum), Scrum@Scale Framework, Disciplined Agile, Spotify Model.
+• ASAP (metodika společnosti SAP pro implementaci typového ASW), CRISPDM (metodika pro řízení datově orientovaných projektů)
+• COBIT (Control Objectives for Information and related Technology),
+• Val IT - propojení podnikových cílů a procesů na procesy IS/ICT,
+• ITIL (Information Technology Infrastructure Library),
+• CMMI (Capability Maturity Model Integration),
+42
+
+Vybrané zásady agilního řízení projektů
+➢ Metodika řízení projektu se přizpůsobuje konkrétnímu projektu a ne naopak
+➢ Projekty jsou budovány kolem motivovaných jednotlivců.
+➢ Sponzoři, vývojáři i lidé z uživatelských útvarů musí spolupracovat denně po
+celou dobu projektu a v trvalém tempu.
+➢ Osobní setkání členů týmů jsou klíčová, umožní agilní a tvůrčí přístup.
+➢ Týmy se pravidelně zamýšlí nad tím, jak se stát efektivnějšími a následně
+korigují a přizpůsobují své chování a zvyklosti.
+➢ Nejlepší architektury, požadavky a návrhy vzejdou ze samo-organizujících se
+týmů.
+➢ Hlavním měřítkem pokroku je fungující software, fungující služby, fungující
+procesy, spokojený zákazník.
+➢ Sponzoři, vývojáři i uživatelé musí být schopni udržet stálé tempo.
+➢ Úpravy software, služeb jsou dodávány v menších přírůstcích a v kratších
+termínech. Např. použití cca měsíčních iterací (period, sprintů).
+➢ Změny v požadavcích jsou vítány i v pokročilejších fázích projektu.
+Zdroj: Principles behind the Agile Manifesto. In: agilemanifesto.org [online]. [cit. 2022-08-31].
+Dostupné z: https://agilemanifesto.org/principles.html.
+
+43
+
+Metodika SCRUM (1/2)
+➢ SCRUM je agilní rámec pro týmovou spolupráci a řešení problémů, pomáhá lidem a týmům
+dodávat hodnotu přírůstkovým postupem
+➢ SCRUM tým se skládá z následujících rolí:
+❖ Vlastník produktu (Product Owner) - zodpovídá za definování a prioritizaci požadavků na
+produkt (položky backlogu produktu). Vlastník produktu pracuje s týmem a zákazníky na
+tom, aby tým pracoval na nejdůležitějších úkolech.
+❖ SCRUM Master - facilitátor a týmový kouč. Pomáhá týmu dodržovat SCRUM procesy a
+zlepšovat se. SCRUM Master má za úkol odstraňovat překážky v práci týmu.
+❖ Vývojáři (Development Team): vytváří a dodávají produkt. Používá samoorganizující
+charakter - tým sám rozhoduje, jak nejlépe splnit zadané úkoly.
+
+Všechny role spolu úzce spolupracují během celého SCRUM cyklu. Každá role má své
+specifické odpovědnosti, ale všechny pracují společně na dosažení společného cíle: vytvořit a
+dodat produkt, který přináší hodnotu zákazníkovi.
+➢ Produkt je dodáván po přírůstcích, které jsou dodávány v krátkých cyklech jednoho měsíce nebo
+kratších, které se nazývají sprinty. Během sprintu probíhá neustálá zpětná vazba, která umožňuje
+inspekci a adaptaci postupu a toho, co bude dodáno.
+Zdroje:
+https://www.scrum.org/learning-series/what-is-scrum/
+https://www.scrumalliance.org/about-scrum
+
+44
+
+Metodika SCRUM (2/2)
+➢ SCRUM cyklus je iterativní proces, který se skládá z následujících kroků:
+1. Plánování sprintu (Sprint Planning): Na začátku každého sprintu se tým sejde, aby
+naplánoval, co bude v průběhu sprintu vyvinuto. Tým si vybere položky z backlogu produktu,
+které budou během sprintu zpracovány. Sprint je časově omezený interval, obvykle 2-4 týdny,
+během kterého tým pracuje na vybraných položkách z backlogu produktu.
+
+2. Denní SCRUM (Daily Stand-up): Během sprintu se tým každý den sejde na krátké schůzce,
+aby diskutoval o tom, co bylo dosaženo, co je plánováno na další den a zda existují nějaké
+překážky.
+3. Práce na úkolech: Tým pracuje na úkolech vybraných během plánování sprintu.
+4. Revize sprintu (Sprint Review): Na konci sprintu tým prezentuje svou práci zákazníkům a
+zainteresovaným stranám a získává od nich zpětnou vazbu.
+5. Retrospektiva sprintu (Sprint Retrospective): Tým se sejde, aby diskutoval o tom, co
+fungovalo dobře, co mohlo být lepší a jak se zlepšit v dalším sprintu.
+6. Aktualizace backlogu produktu: Na základě zpětné vazby a zkušeností získaných během
+sprintu se backlog produktu aktualizuje pro další sprint.
+7. Začátek dalšího sprintu: Po retrospektivě sprintu začne další sprint a celý cyklus se opakuje.
+Zdroje:
+https://www.scrum.org/learning-series/what-is-scrum/
+https://www.scrumalliance.org/about-scrum
+
+45
+
+Metodika Scaled Agile Framework
+➢ Scaled Agile Framework (SAFe) je soubor vzorů pro implementaci agilních praktik ve firmách a
+organizacích.
+➢ SAFe 6.0 byl vydán v březnu 2023.
+➢ SAFe 6.0 obsahuje znalosti, principy, praktiky a kompetencí pro agilní řízení pomocí přístupů
+Lean, Agile a DevOps.
+➢ SAFe je postaven kolem sedmi základních kompetencí, které jsou klíčové pro dosažení a udržení
+konkurenční výhody v současném digitálním světě:
+1. Lean-Agile Leadership
+2. Team and Technical Agility
+3. Agile Product Delivery
+4. Enterprise Solution Delivery
+5. Lean Portfolio Management
+6. Organizational Agility
+7. Continuous Learning Culture
+
+➢ Zvládnutí těchto sedmi základních kompetencí by mělo umožnit dosáhnout agilitu potřebnou
+k úspěšné reakci na nestabilní tržní podmínky, měnící se potřeby zákazníků a nové technologie.
+Zdroj:
+https://scaledagileframework.com/
+
+46
+
+Spotify model
+➢ Přístup pro škálování agilních metod za účelem zrychlení a zvýšení inovací a
+produktivity. Zaměřuje se na autonomnost týmů, komunikaci, odpovědnost a kvalitu
+řešení a kulturu práce v organizaci jako celku.
+➢ Poprvé implementován v 2012
+➢ Přináší změnu do organizace celé společnosti směrem k posílení agilního přístupu.
+
+➢ Spotify model rozlišuje
+❖ Squads: Squad je podobný scrum týmu. Jedná se o autonomní týmy (typicky 612 osob), které se zaměřují na jednu funkční oblast. Každý Squad má jedinečnou
+misi, agilního kouče, vlastníka produktu.
+
+❖ Tribes: sdružuje koordinuje práci více Squads ve stejné funkční oblasti. Tribes
+pomáhají budovat soulad napříč Squads a obvykle se skládají z 40 - 150 lidí.
+❖ Chapters: Chapters jsou skupiny lidí napříč Squads, kteří mají podobnou
+dovednost nebo roli, např. architekti, analytici, UI/UX návrháři.
+
+❖ Guilds: Guilds jsou volně spojené skupiny (komunity) osob napříč celou
+organizací a umožňují sdílení znalostí a nejlepších praktik.
+Zdroje:
+https://www.atlassian.com/agile/agile-at-scale/spotify
+https://blog.logrocket.com/product-management/what-is-the-spotify-model-agile
+
+47
+
+Metodiky řízení projektů
+• MMDIS ŘÍP – nadstavba nad metodikou MMDIS (Multidimensional
+Management and Development of Information System) zaměřená na řízení
+projektů.
+• PMBOK (Project Management Body of Knowledge),
+• PRINCE2 (Projects In Controlled Environments),
+• IPMA standardy kompetencí projektového řízení,
+• RUP (Rational Unified Process), EUP (Enterprise Unified Process),
+• ČSN ISO standardy,
+• Agilní metodiky: např. Scrum, Feature Driven Development, Test Driven
+Development.
+• Škálovatelné metodiky: např. SAFe (Scaled Agile Framework), LeSS (Large
+Scale Scrum), Scrum@Scale Framework, Disciplined Agile, Spotify Model.
+• ASAP (metodika společnosti SAP pro implementaci typového ASW), CRISPDM (metodika pro řízení datově orientovaných projektů)
+• COBIT (Control Objectives for Information and related Technology),
+• Val IT - propojení podnikových cílů a procesů na procesy IS/ICT,
+• ITIL (Information Technology Infrastructure Library),
+• CMMI (Capability Maturity Model Integration),
+48
+
+Ukázka metodiky ASAP
+příklad metodiky s kombinací řídícího a věcného postupu
+typ projektu „Implementace TAPV“
+
+Zdroj: SAP ČR
+
+49
+
+CRISP-DM
+➢
+➢
+
+➢
+
+Cross-Industry Standard Process for Data Mining (CRISP-DM). Popisuje postupy pro řešení datově
+orientovaných projektů. Metodiku proto označujeme jako metodiku věcného postupu.
+Metodika definuje 6 fází:
+1. Porozumění obsahu (Business Understanding):
+➢ Stanovení byznys cílů na základě pochopení potřeb uživatelů. Popis podmínek a požadavků
+projektu, včetně rizik a odhadu nákladů. Stanovení cílů v oblasti zpracování dat. Sestavení
+projektového plánu, včetně určení použitých nástrojů
+2. Porozumění datům (Data Understanding):
+➢ Identifikace dat. Popis dat. Prozkoumání dat a modelování jejich vazeb. Ověření kvality dat.
+3. Příprava dat (Data Preparation) – většinou cca 80 % času na projektu:
+➢ Výběr a získání dat. Čištění a zajištění kvality dat. Zpracování dat, včetně odvozování potřebných
+atributů. Integrace dat z různých zdrojů do cílových datových sad. Formátování dat.
+4. Modelování (Modeling):
+➢ Výběr vhodných analytických postupů a metod. Příprava (trénovacích, testovacích, ověřovacích)
+dat. Návrh a modelu a zpravování.
+5. Hodnocení (Evaluation):
+➢ Zhodnocení výsledků, postupu a návrh dalších kroků
+6. Nasazení (Deployment):
+➢ Nasazení do provozu, zpřístupnění zúčastněným stranám.
+CRISP-DM byl publikován v roce 1999 s cílem standardizovat procesy v oblasti práce s daty a data miningu. V
+současné době se používá v kombinaci s agilními přístupy k řízení projektů.
+
+Zdroje:
+https://www.datascience-pm.com/crisp-dm-2/
+https://www.kde.cs.uni-kassel.de/wp-content/uploads/lehre/ws2012-13/kdd/files/CRISPWP-0800.pdf
+
+50
+
+Metodiky řízení projektů
+• MMDIS ŘÍP – nadstavba nad metodikou MMDIS (Multidimensional
+Management and Development of Information System) zaměřená na řízení
+projektů.
+• PMBOK (Project Management Body of Knowledge),
+• PRINCE2 (Projects In Controlled Environments),
+• IPMA standardy kompetencí projektového řízení,
+• RUP (Rational Unified Process), EUP (Enterprise Unified Process),
+• ČSN ISO standardy,
+• Agilní metodiky: např. Scrum, Feature Driven Development, Test Driven
+Development.
+• Škálovatelné metodiky: např. SAFe (Scaled Agile Framework), LeSS (Large
+Scale Scrum), Scrum@Scale Framework, Disciplined Agile, Spotify Model.
+• ASAP (metodika společnosti SAP pro implementaci typového ASW), CRISPDM (metodika pro řízení datově orientovaných projektů)
+• COBIT (Control Objectives for Information and related Technology),
+• Val IT - propojení podnikových cílů a procesů na procesy IS/ICT,
+• ITIL (Information Technology Infrastructure Library),
+• CMMI (Capability Maturity Model Integration),
+51
+
+COBIT
+•
+
+•
+•
+
+•
+•
+•
+•
+•
+•
+
+COBIT (Control Objectives for Information and related Technology) byl vyvinut jako
+všeobecně použitelný a přijímaný standard pro správné postupy řízení informačních
+technologií (řízení, vedení, kontrola a audit IS/IT). Je založen na cílech řízení
+vypracovaných ISACF (Information Systems Audit and Control Foundation).
+ISACA (Information Systems Audit and Control Association) je profesní asociace
+zaměřená na oblast uditu, řízení, kontroly a bezpečnosti informačních systémů.
+Tato metodika rozděluje IS/ICT na jednotlivé funkční domény (plánování,
+implementace, provoz, monitoring) a v nich jednotlivé procesy poměřuje sedmi kriterii,
+(efektivnost, výkonnost, důvěryhodnost, integrita, dostupnost, přizpůsobivost,
+spolehlivost). Výsledná zjištění přiřazuje 5 zdrojům, (personál, aplikace, technologie,
+vybavenost, data).
+Výsledkem je normovaný pohled na způsob řízení podnikové informatiky a dosaženou
+úroveň služeb IS/ICT.
+Verze
+COBIT 4
+COBIT 5 (2012) - významné změny
+COBIT 5 for RISK (2013)
+Poslední verze COBIT 2019
+52
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Procesy metodiky COBIT
+
+53
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+zdroj: ITGI
+
+Proces PO10 Manage projects metodiky COBIT
+
+54
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+zdroj: ITGI
+
+Struktura popisu procesu v metodice COBIT 5
+
+55
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+zdroj: ISACA
+
+Procesy metodiky COBIT 5 - referenční model
+
+56
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+zdroj: ISACA
+
+Procesy metodiky COBIT 5 - referenční model
+
+57
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+zdroj: ISACA
+
+Procesy metodiky COBIT 5 - referenční model
+
+58
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+zdroj: ISACA
+
+Procesy metodiky COBIT 5 - referenční model
+
+59
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+zdroj: ISACA
+
+COBIT 4.1 a 5.0 Různé pohledy na procesy
+
+60
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+zdroj: J. Fanta, L. Novák: Enabling Processes & Implementation, ISACA
+
+COBIT 2019
+
+61
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+zdroj: ISACA
+
+COBIT
+Kritérium
+1. Zaměření metodiky
+
+Hodnocení
+řízení projektu IS/ICT
+řízení provozu IS/ICT
+globální
+
+2. Rozsah metodiky
+2.1 Klíčový pohled
+
+2.2 Skupiny procesů
+
+2.3 Fáze životního
+cyklu
+
+2.4 Dimenze
+
+2.5 Role
+3. Váha metodiky
+4. Doména
+5. Typ řešení
+6. Přístup k řešení
+7. Vydavatel metodiky
+8. Dostupnost a podpora
+9. Certifikace
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+MAN-Manažer
+AUD-Auditor
+AKV-Procesy pořizování
+DEL-Procesy dodávání
+PRJ-Projektové procesy
+RPR-Řízení procesů
+JAK-Řízení jakosti
+BEZ-Řízení bezpečnosti
+PPR-Podpůrné (ostatní) procesy
+GST-Globální (podniková) strategie
+IST-Informační strategie
+PUR-Provoz a údržby
+PRO-Procesy a funkce
+ORG-Organizační a legislativní
+MNG-Řízení
+MET-Metodologická
+DOK-Dokumenty
+KOM-Znalostí a kompetencí
+MRP-Manažer rozvoje a provozu IS/ICT
+OPS-Obchodník s ICT produkty a službami
+SAI-Správce aplikací a ICT infrastruktury
+HM – těžká metodika
+není zaměřena na konkrétní doménu
+nezávislá na typu řešení
+nezávislá na přístupu k řešení
+ITGI (ISACA)
+zdarma ke stažení řada publikací
+ano,
+CISA – Certified Information Systém Auditor
+CISM – Certified Information Security Manager
+
+62
+zdroj: ITGI
+
+ISACA certifikace
+Certifikace CISA
+Certified Information Systems Auditor ® (CISA), který je mezinárodně uznávanou
+certifikací v oblasti auditu, kontroly, řízení a bezpečnosti informačních technologií.
+Certifikace CISA ® dává záruku odbornosti absolventa v dané oblasti.
+Certifikace CISM
+Certified Information Security Manager (CISM). Tato mezinárodně uznávaná certifikace je
+určena zkušeným manažerům informační bezpečnosti a těm, kteří jsou odpovědni za řízení
+informační bezpečnosti ve společnosti. Certifikace CISM je navržena tak, aby poskytla
+výkonnému managementu jistotu, že jeho držitelé mají požadované znalosti a zkušenosti pro
+vykonávání efektivního managementu bezpečnosti.
+Certifikace CGEIT
+Certified in the Governance of Enterprise IT (CGEIT).
+Certifikace CRISC
+The Certified in Risk and Information Systems Control (CRISC).
+63
+Zdroje: http://www.isaca.cz/ a https://www.isaca.org/
+
+Metodiky řízení projektů
+• MMDIS ŘÍP – nadstavba nad metodikou MMDIS (Multidimensional
+Management and Development of Information System) zaměřená na řízení
+projektů.
+• PMBOK (Project Management Body of Knowledge),
+• PRINCE2 (Projects In Controlled Environments),
+• IPMA standardy kompetencí projektového řízení,
+• RUP (Rational Unified Process), EUP (Enterprise Unified Process),
+• ČSN ISO standardy,
+• Agilní metodiky: např. Scrum, Feature Driven Development, Test Driven
+Development.
+• Škálovatelné metodiky: např. SAFe (Scaled Agile Framework), LeSS (Large
+Scale Scrum), Scrum@Scale Framework, Disciplined Agile, Spotify Model.
+• ASAP (metodika společnosti SAP pro implementaci typového ASW), CRISPDM (metodika pro řízení datově orientovaných projektů)
+• COBIT (Control Objectives for Information and related Technology),
+• Val IT - propojení podnikových cílů a procesů na procesy IS/ICT,
+• ITIL (Information Technology Infrastructure Library),
+• CMMI (Capability Maturity Model Integration),
+64
+
+Val IT
+
+IT Governance Institute: Enterprise Value: Governance Of IT Investments
+- The Val IT Framework 2.0, IT Governance Institute. Rolling Meadows.
+2008. 116 s. ISBN: ISBN: 978-1-60420-066-9.
+www.itgi.org [Staženo: 15.6.2008]
+
+65
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Val IT
+vztah mezi procesy a praktikami
+
+66
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Zdroj: viz předchozí snímek.
+
+Val IT
+vztah mezi procesy a praktikami
+Kritérium
+1. Zaměření metodiky
+
+Hodnocení
+řízení projektu IS/ICT
+globální
+
+2. Rozsah metodiky
+2.1 Klíčový pohled
+
+2.2 Skupiny procesů
+2.3 Fáze životního
+cyklu
+
+2.4 Dimenze
+
+2.5 Role
+3. Váha metodiky
+4. Doména
+5. Typ řešení
+6. Přístup k řešení
+7. Vydavatel metodiky
+8. Dostupnost a podpora
+9. Certifikace
+
+NAK-Nakupující
+DOD-Dodavatel
+MAN-Manažer
+AKV-Procesy pořizování
+DEL-Procesy dodávání
+PRJ-Projektové procesy
+PPR-Podpůrné (ostatní) procesy
+GST-Globální (podniková) strategie
+IST-Informační strategie
+INF-Data a informace
+PRO-Procesy a funkce
+EKO-Ekonomické a finanční aspekty
+MNG-Řízení
+ORG-Organizační a legislativní
+DOK-Dokumenty
+MRP-Manažer rozvoje a provozu IS/ICT
+MM – středně těžká,
+není zaměřena na konkrétní doménu
+nezávislá na typu řešení
+nezávislá na přístupu k řešení
+ITGI
+zdarma
+ne
+
+67
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Metodiky řízení projektů
+• MMDIS ŘÍP – nadstavba nad metodikou MMDIS (Multidimensional
+Management and Development of Information System) zaměřená na řízení
+projektů.
+• PMBOK (Project Management Body of Knowledge),
+• PRINCE2 (Projects In Controlled Environments),
+• IPMA standardy kompetencí projektového řízení,
+• RUP (Rational Unified Process), EUP (Enterprise Unified Process),
+• ČSN ISO standardy,
+• Agilní metodiky: např. Scrum, Feature Driven Development, Test Driven
+Development.
+• Škálovatelné metodiky: např. SAFe (Scaled Agile Framework), LeSS (Large
+Scale Scrum), Scrum@Scale Framework, Disciplined Agile, Spotify Model.
+• ASAP (metodika společnosti SAP pro implementaci typového ASW), CRISPDM (metodika pro řízení datově orientovaných projektů)
+• COBIT (Control Objectives for Information and related Technology),
+• Val IT - propojení podnikových cílů a procesů na procesy IS/ICT,
+• ITIL (Information Technology Infrastructure Library),
+• CMMI (Capability Maturity Model Integration),
+68
+
+ITIL v4
+• ITIL je rámec pro řízení IT služeb.
+• V oblasti IT služeb ITIL představuje soubor dobré praxe, jak
+tyto služby řídit.
+• ITIL je postupně rozvíjen od 80. let 20. století.
+• Zatímco verze 2 byla organizována okolo procesů, verze 3 byla
+postavena na životním cyklu služeb.
+• Verze 4 reflektuje aktuální trendy, jako jsou například agilní
+(Agile) a štíhlé (Lean) přístupy v informatice, nebo DevOps.
+• ITIL v4 vymezuje tři typy praktik pro řízení IT služeb: praktiky
+obecného managementu, praktiky řízení služeb a praktiky řízení
+v oblasti technologií.
+
+Zdroj: Introductory Overview of ITIL 4. In: itSMF UK [online]. [cit. 2022-08-30].
+Dostupné z: https://www.itsmf.co.uk/wp-content/uploads/2020/11/Introductory-Overview-of-ITIL4.pdf.
+
+69
+
+Metodiky řízení projektů
+• MMDIS ŘÍP – nadstavba nad metodikou MMDIS (Multidimensional
+Management and Development of Information System) zaměřená na řízení
+projektů.
+• PMBOK (Project Management Body of Knowledge),
+• PRINCE2 (Projects In Controlled Environments),
+• IPMA standardy kompetencí projektového řízení,
+• RUP (Rational Unified Process), EUP (Enterprise Unified Process),
+• ČSN ISO standardy,
+• Agilní metodiky: např. Scrum, Feature Driven Development, Test Driven
+Development.
+• Škálovatelné metodiky: např. SAFe (Scaled Agile Framework), LeSS (Large
+Scale Scrum), Scrum@Scale Framework, Disciplined Agile, Spotify Model.
+• ASAP (metodika společnosti SAP pro implementaci typového ASW), CRISPDM (metodika pro řízení datově orientovaných projektů)
+• COBIT (Control Objectives for Information and related Technology),
+• Val IT - propojení podnikových cílů a procesů na procesy IS/ICT,
+• ITIL (Information Technology Infrastructure Library),
+• CMMI (Capability Maturity Model Integration),
+70
+
+CMMI
+•
+
+•
+
+•
+
+CMMI (Capability Maturity Model Integration) – metodika zaměřující se zlepšování procesů,
+vytvořena v Institutu pro softwarové inženýrství (Software Engineering Institute – SEI). První verze
+CMMI. Nyní již patři pod ISACA viz předchozí snímky.
+modelu byla publikována v prosinci roku 2000, v současnosti je k dispozici verze 1.3 [CMMI,
+2011], která obsahuje tyto modely:
+– CMMI pro akvizice (CMMI for Acquisition) zaměřená na zlepšení procesů při pořizování
+produktů a služeb,
+– CMMI pro vývoj (CMMI for Development ), která představuje návod na zlepšení procesů při
+vývoji produktů a služeb,
+– CMMI pro služby (CMMI for Services) určená pro zlepšení procesů při poskytování služeb,
+CMMI podporuje dva způsoby zlepšování procesů – kontinuální a stupňovitý. Kontinuální
+reprezentace umožňuje zlepšovat procesy jen v některé procesní oblasti a používá úrovně
+způsobilosti (capability level). Stupňovitá reprezentace definuje pro každou úroveň zralosti (maturity
+level) množinu procesních oblastí, které je třeba zavést.
+
+71
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+CMMI
+Procesní oblasti
+Kontinuální reprezentace CMMI
+Řízení
+procesů
+5 procesních
+oblastí
+
+Řízení
+projektů
+8 procesních
+oblastí
+
+Organizování procesního
+zaměření
+Organizování procesní
+dokumentace
+Organizování výcviku
+Organizování výkonnosti
+procesů
+Organizování inovací a jejich
+zavádění
+
+Plánování projektů
+Monitorování a řízení
+projektů
+Řízení dohod s dodavateli
+Integrované řízení projektů
+Řízení rizik
+Integrace týmů
+Integrace řízení dodavatelů
+Kvantitativní řízení projektů
+
+Inženýrství
+6 procesních
+oblastí
+
+Podpora
+6 procesních
+oblastí
+
+Řízení požadavků
+Vývoj požadavků
+Technické řešení
+Integrace produktů
+Verifikace
+Validace
+
+Řízení konfigurací
+Zajištění kvality procesů a
+produktů
+Měření a analýza
+Analýza variant a
+rozhodování
+Organizování prostředí pro
+Integraci
+Analýza a odstraňování
+příčin chyb
+
+72
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Zdroj: Mulač, V.: CMMI Cesta ke zlepšení zralosti organizace IT při budování IS, Prezentace ze semináře Role
+standardů a norem při zvyšovaní zralosti organizací IT, 2007, 17 s.
+http://www.cssi.cz/publ_si_clanek.asp?typ=3&kod=985 [Staženo: 16.6.2008]
+
+CMMI
+Procesní oblasti a úrovně zralosti
+
+73
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+CMMI
+Procesní oblasti a úrovně zralosti
+Stupňovitá reprezentace CMMI
+Stupeň vyspělosti
+2
+
+7 procesních
+oblasti
+
+Stupeň vyspělosti
+4
+2 procesní oblasti
+
+Řízení požadavků
+Plánování projektů
+Monitorování a řízení
+projektů
+Řízení dohod
+s dodavateli
+Měření a analýza
+Zajištění kvality
+procesů
+a produktů
+Řízení konfigurací
+
+Stupeň vyspělosti
+3
+
+Organizování výkonnosti
+procesů
+Kvantitativní řízení
+projektů
+
+Stupeň vyspělosti
+5
+
+14 procesních oblastí
+
+Vývoj požadavků
+Technické řešení
+Integrace produktu
+Verifikace
+Validace
+Organizování procesního
+zaměření
+Organizování procesní
+dokumentace
+Organizování výcviku
+Integrované řízení
+projektu
+Řízení rizik
+Integrace týmů
+Integrace řízení
+dodavatelů
+Analýza variant a
+rozhodování
+Organizování prostředí
+pro integraci
+Organizování inovací a
+jejich zavádění
+Analýzy a odstraňování
+příčin chyb
+
+2 procesní oblasti
+
+Zdroj: Mulač, V.: CMMI Cesta ke zlepšení zralosti organizace IT při budování IS, Prezentace ze semináře Role
+standardů a norem při zvyšovaní zralosti organizací IT, 2007, 17 s.
+http://www.cssi.cz/publ_si_clanek.asp?typ=3&kod=985 [Staženo: 16.6.2008]
+
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+74
+
+CMMI
+Kritérium
+1. Zaměření metodiky
+2. Rozsah metodiky
+
+2.1 Klíčový pohled
+
+2.2 Skupiny procesů
+
+2.3 Fáze životního
+cyklu
+
+2.4 Dimenze
+
+2.5 Role
+
+3. Váha metodiky
+4. Doména
+5. Typ řešení
+6. Přístup k řešení
+7. Vydavatel metodiky
+8. Dostupnost a podpora
+9. Certifikace
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+Hodnocení
+globální
+NAK-Nakupující
+DOD-Dodavatel
+MAN-Manažer
+PRV-Provozovatel
+UZV-Uživatel
+VYV-Vývojář
+AUD-Auditor
+AKV-Procesy pořizování
+DEL-Procesy dodávání
+TEC-Technické procesy
+PRJ-Projektové procesy
+RPR-Řízení procesů
+JAK-Řízení jakosti
+BEZ-Řízení bezpečnosti
+PPR-Podpůrné (ostatní) procesy
+N/A (jiný pohled)
+INF-Data a informace
+PRO-Procesy a funkce
+EKO-Ekonomické a finanční aspekty
+MNG-Řízení
+ORG-Organizační a legislativní
+MET-Metodologická
+DOK-Dokumenty
+BAN-Byznys analytik
+MRP-Manažer rozvoje a provozu IS/ICT
+OPS-Obchodník s ICT produkty a službami
+VIA-Vývojář IS / architekt
+SAI-Správce aplikací a ICT infrastruktury
+USR-Pokročilý uživatel ICT
+MM – středně těžká,
+není zaměřena na konkrétní doménu
+nezávislá na typu řešení
+nezávislá na přístupu k řešení
+Carnegie Mellon Software Engineering Institute (SEI).
+zdarma
+procesů
+
+75
+
+Metodiky řízení projektů
+• MMDIS ŘÍP – nadstavba nad metodikou MMDIS (Multidimensional
+Management and Development of Information System) zaměřená na řízení
+projektů.
+• PMBOK (Project Management Body of Knowledge),
+• PRINCE2 (Projects In Controlled Environments),
+• IPMA standardy kompetencí projektového řízení,
+• RUP (Rational Unified Process), EUP (Enterprise Unified Process),
+• ČSN ISO standardy,
+• Agilní metodiky: např. Scrum, Feature Driven Development, Test Driven
+Development.
+• Škálovatelné metodiky: např. SAFe (Scaled Agile Framework), LeSS (Large
+Scale Scrum), Scrum@Scale Framework, Disciplined Agile, Spotify Model.
+• ASAP (metodika společnosti SAP pro implementaci typového ASW), CRISPDM (metodika pro řízení datově orientovaných projektů)
+• COBIT (Control Objectives for Information and related Technology),
+• Val IT - propojení podnikových cílů a procesů na procesy IS/ICT,
+• ITIL (Information Technology Infrastructure Library),
+• CMMI (Capability Maturity Model Integration),
+• Ukázka implementované metodiky v prostředí veřejné správy.
+76
+
+Ukázka implementace metodiky ŘP ve VS
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Zdroj: Chlapek, D., Chocholatý, D., Kučera, J.: Návrh aktualizace Metodiky řízení projektů, MV ČR 2013
+
+Ukázka implementace metodiky ŘP ve VS
+Fáze č.2
+
+Příprava a
+naplánování
+projektu
+
+Fáze č.3
+
+Fáze č.4
+
+Identifikace
+potřeb
+Základní řídící
+dokumenty:
+
+Základní řídící
+dokumenty:
+• Karta projektu
+• Plán projektu
+• Pověření projektového
+manažera
+• Pověření předsedy
+řídícího výboru
+• Pověření rolí v
+projektu
+• Pověření ředitele
+projektu
+• Projektový záměr
+
+Základní řídící
+dokumenty:
+
+Základní řídící
+dokumenty:
+
+• Akceptační protokol
+• Pověření rolí v projektu
+• Projektová změna
+• Protokol o předání k akceptaci
+• Předávací protokol
+• Status report projektu
+• Zápis z jednání
+• Závěrečné vyhodnocení realizace
+projektu
+
+• Pověření ředitele
+projektu
+• Protokol o předání
+výstupů projektu do
+provozu
+• Zápis o uložení
+dokumentace
+projektu do archivu
+
+Fáze č.1
+
+• Podnět k
+přípravě projektu
+• Zápis z porady
+vedení
+Specifické
+dokumenty:
+• Evidence
+podnětů k
+projektu
+• Zásobník
+projektů
+
+Specifické
+dokumenty:
+• Analýza nákladů a
+přínosů (CBA)
+• Dynamická Cost /
+Benefit analýza
+(DCBA)
+• Investiční záměr
+• Právní akt přidělení
+dotace
+• Referátník
+• Rozpis rozpočtu
+projektu
+• Studie proveditelnosti
+• Žádost o finanční
+podporu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Realizace
+projektu
+
+Ukončení
+projektu
+
+Specifické
+dokumenty:
+Specifické dokumenty:
+• Analýza nákladů a
+přínosů (CBA)
+• Fotodokumentace
+• Monitorovací
+zpráva
+• Monitorovací
+zpráva o
+udržitelnosti
+projektu
+• Platební poukaz
+• Protokol o zařazení
+majetku do užívání
+• Registrační list
+• Rozpočtové
+opatření
+• Smlouvy pro
+zajištění realizace
+projektu
+
+• Technická
+specifikace
+• Testovací scénář
+• Zadávací
+dokumentace
+• Zápis z předběžné
+řídící kontroly
+• Záznam o výběru
+dodavatele/ů
+• Zpráva o čerpání
+finančních
+prostředků
+• Zpráva z pilotního
+provozu
+• Žádost o platbu
+
+• Analýza nákladů a
+přínosů (CBA)
+• Dynamická Cost /
+Benefit analýza
+(DCBA)
+• Monitorovací zpráva
+• Náměty na úpravy
+Metodiky ŘÍP
+• Závěrečná
+monitorovací zpráva
+• Záznam v databázi
+produktů MPSV
+
+Fáze č.5
+
+Monitorovaný
+provoz výstupů
+projektu po
+ukončení
+realizace
+projektu
+Základní řídící
+dokumenty:
+
+• Závěrečné vyhodnocení
+záměru a vynaložených
+prostředků
+Specifické
+dokumenty:
+• Monitorovací zpráva o
+udržitelnosti projektu
+• Potvrzení oprávněnosti
+čerpané finanční
+podpory
+
+Zdroj: Chlapek, D., Chocholatý, D., Kučera, J.: Návrh aktualizace Metodiky řízení projektů, MV ČR 2013
+
+Ukázka implementace metodiky ŘP ve VS
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Zdroj: Chlapek, D., Chocholatý, D., Kučera, J.: Návrh aktualizace Metodiky řízení projektů, MV ČR 2013
+
+Přístupy k řízení projektů
+• Vodopádové (sekvenční) – etapy na sebe navazují vazbou
+finish-start
+• Inkrementální – produkty dodávány po přírůstcích, práce
+probíhají v iteracích
+• Agilní – produkty dodávány po velmi malých přírůstcích,
+rychlým vývojem, menší důraz na rigidní postup, ale velký
+důraz na zpětnou vazbu od uživatele produktů, nejčastěji
+dodávány v režimu „čas a materiál“
+• Hybridní přístupy – kombinují vodopádový přístup spojený
+s „fix price“ na úrovni celého projektu a agilní přístupy při
+tvorbě jednotlivých produktů projektu.
+• Škálovatelné – metodiky se mohou přizpůsobovat různým
+velikostem týmů a projektů.
+80
+
+4IT414 Řízení projektů IS/ICT
+
+Šestá přednáška
+• Metodiky řízení projektů.
+• Implementace metodiky a nástrojů pro řízení projektů.
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Implementace metodiky řízení projektů IS/ICT
+Nezbytné otázky?
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+
+Na jaké úrovni zralosti jsou stávající procesy?
+Jaké kategorie metodik mají být implementovány?
+Podle jakých kritérií vybírat metodiku?
+Jakou metodiku zvolit?
+Jaké procesy implementovat?
+Jaká je cílová úroveň zralosti vybraných procesů?
+Jaké metodické vzory budou vytvořeny a jak se budou přizpůsobovat pro
+jednotlivé projekty?
+Jaké metodické prvky budou použity v jednotlivých metodických zdrojích?
+Jak bude implementovaná metodika prezentována a v jakém prostředí bude
+udržována?
+Jaké nástroje budou používány pro podporu procesů řízení a koordinace projektů
+IS/ICT?
+
+82
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Implementace metodiky řízení projektů IS/ICT
+NA JAKÉ ÚROVNI ZRALOSTI JSOU STÁVAJÍCÍ PROCESY?
+Maturity Model - Stupně zralosti procesů řízení a koordinace projektů IS/ICT
+0. Neidentifikovaný - organizace nevyžaduje identifikaci funkčních a provozních požadavků pro vývoj, implementaci nebo modifikaci řešení,
+stejně tak jako služeb, infrastruktury, software a dat. Organizace nemá povědomí o dostupném IS/ICT řešení, které by se potenciálně týkalo jejího
+podnikání.
+1. Náhodný - existuje povědomí o potřebě definovat požadavky a identifikovat IS/ICT řešení. Přístup je však nekonzistentní a není založen na
+specifické implementaci metodiky. Jednotlivé skupiny pracovníků inklinují v rámci pracovních schůzek k neformální diskusi potřeb a požadavky
+nejsou obvykle dokumentované. Řešení jsou definovaná pouze jednotlivci a založená na omezeném povědomí o trhu, nebo na nabídkách
+dodavatelů. Existuje zde malá nebo žádná strukturovaná analýza řešení.
+2. Opakovatelný ale intuitivní - formálně definované užití a implementace metodiky, ale požadavky bývají definované podobným způsobem na
+základě běžné praxe v rámci IS/ICT. Řešení jsou identifikována neformálně a založena na interních zkušenostech a znalostech IS/ICT
+pracovníků. Úspěch každého projektu závisí na odborné znalosti několika klíčových IS/ICT specialistů a kvalitě dokumentace.
+3. Formalizovaný - organizace provedla implementaci metodiky, což vyžaduje jasný a strukturovaný přístup v řízení IS/IC. Přístup vyžaduje
+zvažování variant řešení, jejich hodnocení vzhledem k uživatelským požadavkům, technologickým možnostem, ekonomické náročnosti, odhady
+rizik a další faktory. Postupy nejsou vždy dodrženy ve všech projektech a závisí na rozhodnutí jednotlivých zapojených pracovníků, rozsahu a
+prioritách původního podnikových požadavků. Typicky bývají procesy dané metodikou obcházeny nebo považovány za neproveditelné.
+4. Řízený a měřitelný - organizace provedla implementaci metodiky. Dokumentace projektu má dobrou kvalitu a v ka
+dém stupni (fázi) je řádně
+schválená. Požadavky jsou vhodně členěné a ve shodě s deklarovanými architekturami IS/ICT. Metodika vyvíjí tlak na řádné zvažování variant
+řešení a analýzy nákladů a přínosů. Metodika je jasná, definovaná, a obecně srozumitelná, výjimky mohou být snadno rozhodnuty
+managementem. Řešení odpovídá povaze uživatelských požadavků a existuje povědomí o tom, že včasná řešení mohou zlepšit podnikové
+procesy.
+5. Optimalizovaný - implementace metodiky v rámci organizace podléhá neustálému zlepšování a musí držet krok se změnami v technologii.
+Musí být flexibilní, musí dovolit zvládat rozsáhlé projekty a řešení specifických projektů v rámci organizace. Metodika je podporovaná interními a
+externími znalostními databázemi obsahujícími referenční materiály na IS/ICT řešení. Metodika sama o sobě produkuje dokumentaci založenou
+na předdefinované struktuře, a tím je její používání a údržba velmi efektivní. Organizace je schopná identifikovat nové příležitosti v IS/ICT k
+posílení konkurenceschopnosti a realizaci zlepšení podnikových procesů.
+
+83
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+upraveno na základě metodiky COBIT
+
+Implementace metodiky řízení projektů IS/ICT
+JAKÉ KATEGORIE METODIK?
+
+Metodiky budování IS/ICT
+Metodiky řízení projektů IS/ICT
+Metodiky věcného řešení projektů IS/ICT
+
+Metodiky řízení provozu IS/ICT
+
+Globální metodiky
+
+• metodiky zaměřené na budování IS/ICT (viz Buchalcevová, A.: Metodiky budování IS):
+– metodiky řízení projektu IS/ICT se zaměřují na řízení projektu bez závislosti na typu řešení,
+doméně, či způsobu řešení.
+(např. PMBOK, PRINCE 2),
+– metodiky věcného řešení projektu IS/ICT - těsnější souvislost s typem řešení, doménou a
+přístupem k řešení. Tyto metodiky kombinují softwarově inženýrské i řídicí hledisko, převážně
+však akcentují softwarově inženýrské hledisko budování IS/ICT
+(např. RUP),
+• metodiky zaměřené na řízení provozu IS/ICT, metodiky popisující procesy související s provozem
+IS/ICT a nebo dojednáním a řízením služeb IS/ICT (např. ITIL V2).
+• globální metodiky dotýkající se určitých aspektů, dimenzí budování i provozu IS/ICT
+(např. MMDIS, CMMI, COBIT, ITIL V3)
+
+84
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Implementace metodiky řízení projektů IS/ICT
+PODLE JAKÝCH VLASTNOSTÍ VYBÍRAT?
+Kategorizační hlediska:
+1. Zaměření metodiky – budování IS/ICT, řízení projektů IS/ICT, věcné řešení projektu IS/ICT.
+2. Rozsah metodiky:
+2.1 Klíčový pohled – nakupující, dodavatel, manažer, provozovatel, uživatel, vývojář, auditor
+2.2 Skupiny procesů – pořizování dodávání, technické, projektové, řízení procesů, řízení jakosti,
+řízení bezpečnosti, podpůrné,
+2.3 Fáze životního cyklu – dle MMDIS
+2.4 Dimenze – dle MMDIS
+2.5 Role – dle průzkumu byznys analytik, manažer, obchodník, vývojář, správce, pokročilý
+uživatel
+3. Váha metodiky (součin velikosti a hustoty):
+3.1 Velikost metodiky – počet prvků metodiky
+3.2 Hustota metodiky (stupeň formálnosti) – pásmové hodnocení
+4. Doména – oblast, kde chceme dosáhnout opakovatelnosti
+5. Typ řešení – vývoj nového IS, implementace TASW, integrace, ...
+6. Přístup k řešení – strukturovaný vývoj, objektový s relačním dbs, objektový s objektovým dbs, ...
+7. Vydavatel metodiky
+8. Dostupnost a podpora metodiky
+9. Certifikace
+85
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Implementace metodiky řízení projektů IS/ICT
+JAKOU METODIKU?
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+
+MMDIS ŘÍP – nadstavba nad metodikou MMDIS (Multidimensional
+Management and Development of Information System) zaměřená na řízení
+projektů.
+PMBOK (Project Management Body of Knowledge),
+PRINCE2 (Projects In Controlled Environments),
+IPMA standardy kompetencí projektového řízení,
+RUP (Rational Unified Process), EUP (Enterprise Unified Process),
+ČSN ISO standardy,
+Agilní metodiky: např. Scrum, Feature Driven Development, Test Driven
+Development.
+Škálovatelné metodiky: např. SAFe (Scaled Agile Framework), LeSS (Large
+Scale Scrum), Scrum@Scale Framework, Disciplined Agile, Spotify Model.
+ASAP (metodika společnosti SAP pro implementaci typového ASW),
+CRISP-DM (metodika pro řízení datově orientovaných projektů)
+COBIT (Control Objectives for Information and related Technology),
+Val IT - propojení podnikových cílů a procesů na procesy IS/ICT,
+ITIL (Information Technology Infrastructure Library),
+CMMI (Capability Maturity Model Integration), …
+86
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Implementace metodiky řízení projektů IS/ICT
+JAKÉ PROCESY?
+
+Definování cílů a kritérií
+výběrového řízení
+Poptávkové řízení
+
+Úvodní studie
+
+Příprava projektu
+
+Globální analýza a návrh
+
+Cílový koncept
+
+Detailní analýza a návrh
+
+Realizace
+
+Implementace
+Vyhodnocení nabídek
+VP: Výběr IS/ICT
+
+Zavedení do provozu
+VP: Vývoj IS
+
+Příprava produktivního
+provozu
+Zahájení produktivního
+provozu
+
+Skupiny procesů řízení projektů
+
+Fáze věcných postupů
+
+Zahájení
+Plánování
+Provedení
+Sledování a kontrola
+Ukončení
+
+Znalostní oblasti
+
+VP: Implementace typového IS
+
+Metodiky věcného řešení projektů IS/ICT
+
+Znalostní oblasti a skupiny procesů použity z metodiky PMBOK.
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+87
+
+Implementace metodiky řízení projektů IS/ICT
+JAKÉ PROCESY?
+
+88
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Zdroj: PMI
+
+Implementace metodiky řízení projektů IS/ICT
+JAKÁ JE CÍLOVÁ ÚROVEŇ ZRALOSTI
+VYBRANÝCH PROCESŮ?
+Stupňovitá reprezentace CMMI
+Stupeň vyspělosti
+2
+
+7 procesních
+oblasti
+
+Stupeň vyspělosti
+4
+2 procesní oblasti
+
+Řízení požadavků
+Plánování projektů
+Monitorování a řízení
+projektů
+Řízení dohod
+s dodavateli
+Měření a analýza
+Zajištění kvality
+procesů
+a produktů
+Řízení konfigurací
+
+Stupeň vyspělosti
+3
+
+Organizování výkonnosti
+procesů
+Kvantitativní řízení
+projektů
+
+Stupeň vyspělosti
+5
+
+14 procesních oblastí
+
+Vývoj požadavků
+Technické řešení
+Integrace produktu
+Verifikace
+Validace
+Organizování procesního
+zaměření
+Organizování procesní
+dokumentace
+Organizování výcviku
+Integrované řízení
+projektu
+Řízení rizik
+Integrace týmů
+Integrace řízení
+dodavatelů
+Analýza variant a
+rozhodování
+Organizování prostředí
+pro integraci
+Organizování inovací a
+jejich zavádění
+Analýzy a odstraňování
+příčin chyb
+
+2 procesní oblasti
+
+89
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+ZDROJ: SEI
+
+Implementace metodiky řízení projektů IS/ICT
+JAK SLOŽITÉ BUDOU JEDNOTLIVÉ
+METODICKÉ VZORY?
+Dimenze
+
+Princip
+
+Proces
+
+Praktika
+
+Role
+
+Kompetence
+
+Tým
+
+Metoda
+
+Metrika
+
+Fáze
+Činnost
+Nástroj
+
+Kontrolní bod
+
+Produkt
+
+Standard
+
+Vzor
+
+Věcný výstup
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Řídicí dokument
+
+Šablona
+
+Technika
+
+90
+
+Implementace metodiky řízení projektů IS/ICT
+JAKÉ METODICKÉ VZORY A JAK JE
+PŘIZPŮSOBOVAT PRO KONKRÉTNÍ PROJEKTY?
+Zaměření
+
+Skupina procesů
+
+Fáze ŽC systému
+
+Typ řešení
+
+Klíčový pohled
+
+Dimenze
+
+Skupina rolí
+
+Metodický vzor
+
+Doména
+
+Projektový metodický vzor
+
+Váha
+
+Způsob řešení
+
+Přístup k řešení
+
+Projekt IS/ICT
+
+Kategorie projektu
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Vlastnost projektu
+
+91
+
+Implementace metodiky řízení projektů IS/ICT
+JAK BUDE IMPLEMENTOVANÁ METODIKA PREZENTOVÁNA
+A V JAKÉM PROSTŘEDÍ BUDE METODIKA UDRŽOVÁNA?
+Řízení projektů
+IS/ICT
+
+Zadávání
+projektů IS/ICT
+(1)
+
+Ukončení
+projektu IS/ICT
+(2)
+
+Realizace
+projektu IS/ICT
+(9)
+Věcné výstupy
+projektu IS/ICT
+Plán projektů
+IS/ICT
+
+Seznam akcí
+neřešených
+projekty
+
+Vedení
+projektu
+Akceptační
+protokol
+
+Zhodnocení
+průběhu
+procesů
+(1)
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+Náměty na změnu
+metodického
+plánu
+
+Předávací protokol
+Vlastníci
+procesů
+
+Aktualizace
+informační
+strategie
+(1)
+
+Hodnocení
+pracovníků na
+projektu
+
+Zápis z jednání
+
+Námět na
+změnu IS/ICT
+
+Zhodnocení
+podnětů a
+požadavků ke
+stávajícím
+IS/ICT(1)
+
+Závěrečná zpráva
+z projektu
+
+Plán
+projektu/etapy Aktualizovaný
+
+Vedení
+IS/ICT
+
+Projektová
+kancelář
+
+Projektový
+tým
+Deník projektu
+
+Projektová
+kancelář
+
+Tým
+akceptace
+
+Vedení
+společnosti
+
+Řídící
+komise
+projektu
+
+Zpráva o čerpání
+zdrojů projektu
+
+Projektová
+kancelář
+
+Protokol o
+ukončení etapy
+
+Zpráva z
+průběžného
+hodnocení etapy
+
+Protokol o
+ukončení prací na
+projektu
+Zpráva z
+akceptačního
+řízení
+
+Vedení
+projektu
+
+Úprava
+metodického
+vzoru
+(2)
+
+92
+
+Implementace metodiky řízení projektů IS/ICT
+JAKÉ NÁSTROJE BUDOU POUŽITY?
+
+Zdroj: Gartner, June 2014
+
+Chlapek, D.: 4IT414 Řízení projektů IS/ICT
+
+93
+
+Postup implementace metodiky
+řízení projektů IS/ICT
+1.
+2.
+
+3.
+
+Analýza současného stavu a potřeb v oblasti metodik
+•
+Viz otázky
+Specifikace systému řízení projektů IS/ICT
+•
+Definice metodického rámce
+•
+Příprava jednotlivých metodických vzorů
+•
+Úprava, konfigurace vybraných nástrojů, propojení na ostatní aplikace IS/ICT
+•
+Návrh postupů přizpůsobení metodických vzorů pro jednotlivé projekty
+Zavedení systému řízení projektů
+•
+„Uzákonění“ metodiky formou standardu či interní řídicí dokumentace
+(např. norma, směrnice)
+•
+Pilotní ověření
+•
+Publikace metodiky
+•
+Školení
+
+Průběžné vyhodnocování a úpravy metodiky:
+•
+Analýza a vyhodnocování námětu ze stadia „Ukončení projektu“ jednotlivých
+projektů
+•
+V cca roční periodě vyhodnocení systému řízení projektů a návrh úprav
+94
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+CSF implementace metodiky
+řízení a koordinace projektů
+ID Faktor
+1. Věcná i slovní podpora vrcholového managementu
+2. Vytvoření týmu pro implementaci metodiky (jmenování koordinátora projektů)
+3. Specifikace (výběr) metodiky řízení a koordinace projektů
+4. Vytvoření vnitropodnikové legislativy - směrnice pro řízení a koordinace projektů
+5. Jmenování (ustavení) týmu pro správu aktualizaci metodiky - existence správce metodiky řízení projektů
+6. Jasné a srozumitelné vymezení pravomocí a odpovědností při použití metodiky
+7. Dostupnost metodiky
+8. Vyškolení uživatelů metodiky
+9. Dostatečné finanční zdroje na zavedení metodiky
+10. Obeznámení s principy a obsahem metodiky
+11. Zainteresovanost - motivace zaměstnanců pro použití metodiky
+12. Existence nástrojů na podporu procesů řízení projektu
+13. Zavedení (implementaci) metodiky ŘaKP realizovat formou projektu
+14. Srozumitelnost a jednoduchost metodiky a nástrojů na její podporu
+15. Nastavení metrik pro hodnocení úspěšnosti implementace metodiky
+16. Sjednocení termínů a uživatelského prostředí pro podporu metodiky
+
+Váha
+15
+13
+12
+12
+12
+12
+11
+11
+11
+10
+10
+9
+8
+8
+5
+5
+
+95
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+zdroj: školení řízení projektů, 2003, 21 vedoucích projektů z ČR a SR
+
+Příklady vedených závěrečných prací na téma implementace
+nebo zlepšení metodiky řízení projektů IS/ICT
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+
+•
+•
+•
+
+Návrh zlepšení monitoringu a kontroly v projektové kanceláři
+Vytvoření metodických vzorů a nástroje pro výběr vhodného metodického postupu
+řízení projektu
+Optimalizace procesů při řízení IT projektů v softwarové společnosti
+Proces odovzdania produktov IT projektov do prevádzky
+Návrh zlepšení procesu implementace ERP systému Microsoft Dynamics 365
+Business Central
+Návrh procesů a služeb projektové kanceláře
+Návrh zlepšení projektového řízení v softwarové společnosti
+Optimalizace procesů v oblasti řízení projektů ve společnosti poskytující ICT
+služby
+Porovnání certifikací v oblasti řízení projektů
+Rizika a zásady řízení ICT projektů s použitím agilních a klasických přístupů
+Postup a popis procesů při transformaci z klasického vodopádového řízení
+projektů na agilní způsob řízení
+Analýza a návrh softvérovej podpory riadenia projektu v T-Mobile
+Optimalizace vybraných procesů projektového řízení v IT společnosti
+Průběžné doručování produktu do cloudové platformy Salesforce
+
+96
+Chlapek, D.:4IT414 Řízení projektů IS/ICT
+
+
